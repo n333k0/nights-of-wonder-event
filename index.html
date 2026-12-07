@@ -158,11 +158,12 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
 .pol::before,.pol::after{content:"";width:clamp(1.6rem,5vw,4.5rem);height:1px;background:currentColor;opacity:.8}
 .tag{font-style:italic;font-size:clamp(1.3rem,2.1vw,1.85rem);line-height:1.12;max-width:21em;text-wrap:balance}
 .hero-cta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem}
+@media (min-width:621px) and (max-width:1260px){.hero-cta{display:grid;grid-template-columns:auto auto;justify-content:center}}
 .free{font-style:italic;font-size:1.1rem;opacity:.9}
 .hero-slot{justify-self:center;width:min(100% - var(--g)*2,56rem);min-height:18svh}
 .hero-win{position:absolute;inset:0;z-index:2;pointer-events:none;clip-path:inset(66% 22% 0 22% round 28vw 28vw 0 0)}
 .hero-win img{width:100%;height:100%;object-fit:cover;object-position:50% 58%;transform:translateY(20%) scale(1.12);will-change:transform}
-.hero-win .cap{position:absolute;right:var(--g);bottom:1rem;color:var(--cream);opacity:.85;text-shadow:0 0 .6rem rgba(0,0,0,.6)}
+.hero-win .cap{position:absolute;right:calc(var(--cr,22vw) + 1.1rem);bottom:1rem;color:var(--cream);opacity:.85;text-shadow:0 0 .6rem rgba(0,0,0,.6)}
 /* entrance, after the blanket lifts */
 .js .hin{clip-path:inset(100% -4% -4% -4%);transform:translateY(2.2rem)}
 .js.ready .hin{clip-path:inset(-8% -4% -8% -4%);transform:none;transition:clip-path 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--i,0)*90ms + .1s)}
@@ -802,6 +803,7 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
   }
   function heroDraw(y){
     var p=clamp(y/H.dist,0,1), e=p*p*(3-2*p), k=1-e, rad=H.w/2*k;
+    win.style.setProperty('--cr',(H.r*k).toFixed(1)+'px');
     win.style.clipPath='inset('+(H.t*k).toFixed(1)+'px '+(H.r*k).toFixed(1)+'px 0 '+(H.l*k).toFixed(1)+'px round '+rad.toFixed(1)+'px '+rad.toFixed(1)+'px 0 0)';
     wimg.style.transform='translateY('+(20*k).toFixed(2)+'%) scale('+(1+.12*k).toFixed(4)+')';
     copy.style.transform='translateY('+(-14*e).toFixed(2)+'svh)';
