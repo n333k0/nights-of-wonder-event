@@ -475,6 +475,14 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
   .btns .btn,.vendors .btn{width:100%}
   .foot{grid-template-columns:minmax(0,1fr)}
 }
+/* v007: two rows of gingham squares run right to left along the foot of the hero */
+.hero-chk{position:absolute;left:0;right:0;bottom:0;height:calc(var(--chk)*2);overflow:hidden;z-index:4;pointer-events:none}
+.hero-chk i{position:absolute;inset:0 calc(var(--chk)*-2) 0 0;animation:chk 2.8s linear infinite;will-change:transform}
+@keyframes chk{to{transform:translateX(calc(var(--chk)*-2))}}
+.still .hero-chk i,.reduced .hero-chk i{animation:none}
+.js .hero-chk{translate:0 100%}
+.js.ready .hero-chk{translate:0 0;transition:translate 1s var(--ease) .7s}
+.hero-copy{padding-bottom:calc(var(--chk)*2 + clamp(1.1rem,2.8svh,2rem))}
 /* v006: sections without a photo */
 .nightly{grid-template-columns:minmax(0,1fr)}
 .apres{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
@@ -582,6 +590,7 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
         </ul>
       </div>
     </div>
+    <div class="hero-chk" aria-hidden="true"><i class="gingham"></i></div>
   </div>
 </div>
 
