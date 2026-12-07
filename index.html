@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-hero="a">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -147,12 +147,7 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
 .menu-side p:not(.label){font-style:italic;font-size:1.2rem;line-height:1.3;opacity:.9}
 
 /* ---------- hero: wordmark on green, an arch window that opens to the whole screen ---------- */
-.hero{position:relative;background:var(--green)}
-.js .hero{height:calc(100svh + 90vh)}
-.hero-pin{position:sticky;top:0;height:100svh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr)}
-.hero-copy{position:relative;z-index:1;display:grid;justify-items:center;text-align:center;gap:clamp(.65rem,1.9svh,1.25rem);padding:clamp(4.7rem,11.5svh,7.2rem) var(--g) clamp(1.3rem,3.2svh,2.6rem)}
 .hero-copy .label{color:var(--gold);padding-left:.24em}
-.wordmark{width:min(74vw,33rem,48svh);filter:drop-shadow(0 .35rem .5rem rgba(8,32,25,.45))}
 .pol{display:flex;align-items:center;gap:1.1rem;color:var(--gold);font-family:var(--sans);font-stretch:125%;font-weight:600;font-size:clamp(.6rem,1vw,.85rem);letter-spacing:.42em;text-transform:uppercase;white-space:nowrap}
 .pol span{padding-left:.42em}
 .pol::before,.pol::after{content:"";width:clamp(1.6rem,5vw,4.5rem);height:1px;background:currentColor;opacity:.8}
@@ -160,15 +155,49 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
 .hero-cta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem}
 @media (min-width:621px) and (max-width:1260px){.hero-cta{display:grid;grid-template-columns:auto auto;justify-content:center}}
 .free{font-style:italic;font-size:1.1rem;opacity:.9}
-.hero-slot{justify-self:center;width:min(100% - var(--g)*2,56rem);min-height:18svh}
-.hero-win{position:absolute;inset:0;z-index:2;pointer-events:none;clip-path:inset(66% 22% 0 22% round 28vw 28vw 0 0)}
-.hero-win img{width:100%;height:100%;object-fit:cover;object-position:50% 58%;transform:translateY(20%) scale(1.12);will-change:transform}
-.hero-win .cap{position:absolute;right:calc(var(--cr,22vw) + 1.1rem);bottom:1rem;color:var(--cream);opacity:.85;text-shadow:0 0 .6rem rgba(0,0,0,.6)}
+/* hero: the photo is the ground and the words sit on it. Three alternatives, set by <html data-hero>. */
+.hero{position:relative;background:var(--green);--ax:max(var(--g),calc((100vw - 70rem)/2))}
+.hero-pin{position:relative;min-height:100svh;overflow:hidden;display:grid;align-items:end}
+.hero-stage{position:absolute;inset:0;z-index:0}
+.hero-bg{position:absolute;inset:0}
+.hb{position:absolute;inset:0;overflow:hidden}
+.hb img{width:100%;height:100%;object-fit:cover;object-position:50% 56%;transform:scale(1.06);will-change:transform}
+.hb2,.hb3,.hb4{display:none}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,40,38,.74) 0%,rgba(20,40,38,.22) 21%,rgba(20,40,38,.4) 44%,rgba(20,40,38,.9) 80%,rgba(20,40,38,.97) 100%)}
+.hero .snow{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.hero-slot{position:absolute;top:13svh;bottom:0;left:var(--ax);right:var(--ax);visibility:hidden;pointer-events:none}
+.hero-copy{position:relative;z-index:3;display:grid;justify-items:center;text-align:center;gap:clamp(.55rem,1.6svh,1.1rem);padding:clamp(5.5rem,13svh,8rem) var(--g) clamp(1.3rem,3.4svh,2.4rem)}
+.wordmark{width:min(80vw,38rem,60svh);filter:drop-shadow(0 .4rem .9rem rgba(6,22,18,.6))}
+.hero-copy::before{content:"";position:absolute;inset:6% -12% 0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 52% 56% at 50% 54%,rgba(14,30,27,.74),rgba(14,30,27,0) 72%)}
+.hero-copy .label,.hero-copy .pol,.hero-copy .tag,.hero-copy .free{text-shadow:0 0 .9rem rgba(6,22,18,.95),0 0 .3rem rgba(6,22,18,.6)}
+.seen{display:grid;justify-items:center;gap:.65rem;width:100%;margin-top:clamp(.2rem,1.2svh,.9rem);padding-top:clamp(.7rem,1.8svh,1.2rem);border-top:1px solid rgba(246,238,221,.22);max-width:44rem}
+.seen .label{color:rgba(246,238,221,.72);font-size:.5rem}
+.seen ul{display:flex;align-items:center;justify-content:center;gap:clamp(1.1rem,3vw,2.6rem)}
+.seen img{display:block;height:var(--lh);width:auto;opacity:.85}
+/* A: the picture opens from an arch to the whole screen when the page arrives */
+.js[data-hero="a"] .hero-stage{clip-path:inset(34% 32% 0 32% round 50vw 50vw 0 0)}
+.js.ready[data-hero="a"] .hero-stage{clip-path:inset(0 0 0 0 round 0 0 0 0);transition:clip-path 1.9s var(--ease) .15s}
+/* B: a tall arch holds the picture and the words; scrolling opens it to the whole screen */
+.js[data-hero="b"] .hero{height:calc(100svh + 80vh)}
+[data-hero="b"] .hero-pin{position:sticky;top:0;height:100svh;min-height:0}
+[data-hero="b"] .hero-stage{clip-path:inset(13svh var(--ax) 0 var(--ax) round 50vw 50vw 0 0)}
+[data-hero="b"] .hero-scrim{background:linear-gradient(180deg,rgba(20,40,38,.34) 0%,rgba(20,40,38,.3) 30%,rgba(20,40,38,.88) 78%,rgba(20,40,38,.96) 100%)}
+[data-hero="b"] .hero-copy{padding-inline:calc(var(--ax) + clamp(.6rem,2vw,2rem))}
+.js[data-hero="b"] .hero-stage{translate:0 34%}
+.js.ready[data-hero="b"] .hero-stage{translate:0 0;transition:translate 1.4s var(--ease) .3s}
+/* C: four arch windows, one photo each, rising one after the other */
+[data-hero="c"] .hero-bg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.5rem,1.2vw,1.4rem);padding:0 var(--g)}
+[data-hero="c"] .hb{position:relative;inset:auto;display:block;margin-top:var(--mt);border-radius:999px 999px 0 0}
+[data-hero="c"] .hb1{--mt:11svh;--n:1;order:2}
+[data-hero="c"] .hb2{--mt:19svh;--n:0;order:1}
+[data-hero="c"] .hb3{--mt:15svh;--n:2;order:3}
+[data-hero="c"] .hb4{--mt:23svh;--n:3;order:4}
+[data-hero="c"] .hero-scrim{background:linear-gradient(180deg,rgba(20,40,38,0) 0%,rgba(20,40,38,.18) 30%,rgba(20,40,38,.86) 74%,rgba(20,40,38,.97) 100%)}
+.js[data-hero="c"] .hb{clip-path:inset(100% 0 0 0 round 999px 999px 0 0)}
+.js.ready[data-hero="c"] .hb{clip-path:inset(0 0 0 0 round 999px 999px 0 0);transition:clip-path 1.5s var(--ease);transition-delay:calc(var(--n)*150ms + .2s)}
 /* entrance, after the blanket lifts */
 .js .hin{clip-path:inset(100% -4% -4% -4%);transform:translateY(2.2rem)}
 .js.ready .hin{clip-path:inset(-8% -4% -8% -4%);transform:none;transition:clip-path 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--i,0)*90ms + .1s)}
-.js .hero-win{translate:0 36%}
-.js.ready .hero-win{translate:0 0;transition:translate 1.3s var(--ease) .35s}
 
 /* ---------- facts ---------- */
 .facts{background:var(--deep);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4rem clamp(1rem,2.4vw,2.6rem);padding:clamp(1.6rem,2.8vw,2.6rem) var(--g)}
@@ -420,7 +449,6 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
   .hero-cta .btn.line{padding:.35rem 0;border:0;border-bottom:1px solid rgba(246,238,221,.5);border-radius:0;font-size:.54rem;letter-spacing:.16em;gap:.4rem}
   .hero-cta .btn.line:hover{background:none;color:var(--gold)}
   .hero-cta .btn.line.x{display:none}
-  .hero-slot{width:calc(100% - var(--g)*2)}
   .hdr-cta .xl{display:none}
   .facts{grid-template-columns:minmax(0,1fr);gap:1rem}
   .intro-body{grid-column:1/-1}
@@ -446,6 +474,27 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
   .spec div{grid-template-columns:minmax(0,1fr);gap:.4rem}
   .btns .btn,.vendors .btn{width:100%}
   .foot{grid-template-columns:minmax(0,1fr)}
+}
+/* v006: sections without a photo */
+.nightly{grid-template-columns:minmax(0,1fr)}
+.apres{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}
+.apres .sec-head{justify-items:center;max-width:none}
+.apres .discs{width:min(100%,40rem);max-width:none;margin-inline:auto}
+@media (min-width:861px){
+  .intro-body{grid-column:7/-1}
+  .nightly-in{grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);column-gap:clamp(1.6rem,4vw,4rem);align-items:start;padding:clamp(1.6rem,2.6vw,2.8rem)}
+  .nightly-in>*{grid-column:1}
+  .nightly-in>ul{grid-column:2;grid-row:1/span 3}
+  .nightly h3{font-size:2.1rem}
+}
+@media (max-width:620px){
+  [data-hero="c"] .hero-bg{left:-34vw;right:-34vw;padding:0}
+  .seen ul{gap:1rem}
+  .hero-copy .label{white-space:nowrap}
+  [data-hero="b"] .hero-copy{padding-inline:calc(var(--g) + .2rem)}
+  [data-hero="b"] .hero-copy .label{font-size:.5rem}
+  .seen img{height:calc(var(--lh)*.78)}
+  .apres .discs{width:min(100%,17rem)}
 }
 </style>
 </head>
@@ -497,9 +546,20 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
   </aside>
 </div>
 
-<!-- hero: pinned. The arch is a window onto the park; scrolling opens it to the whole screen. -->
+<!-- hero: the photo fills the screen and the wordmark, buttons and press sit on it. Snow falls over everything. -->
 <div class="hero" id="top">
   <div class="hero-pin">
+    <div class="hero-stage">
+      <div class="hero-bg">
+        <div class="hb hb1"><img src="assets/photo-plaza.webp" width="1536" height="1024" alt="A holiday market between the redwoods at the foot of the Transamerica Pyramid, with a lit fountain and people walking between the chalets" fetchpriority="high"></div>
+        <div class="hb hb2"><img src="assets/photo-fountain.webp" width="1433" height="1098" alt="" loading="lazy" decoding="async"></div>
+        <div class="hb hb3"><img src="assets/photo-stage.webp" width="1448" height="1086" alt="" loading="lazy" decoding="async"></div>
+        <div class="hb hb4"><img src="assets/photo-chalets.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"></div>
+      </div>
+      <div class="hero-scrim"></div>
+    </div>
+    <canvas class="snow" aria-hidden="true"></canvas>
+    <div class="hero-slot" aria-hidden="true"></div>
     <div class="hero-copy">
       <p class="label hin">San Francisco · December 10–27, 2026</p>
       <h1 class="hin" style="--i:1"><img class="wordmark" src="assets/wordmark-gold.webp" width="1216" height="593" alt="Nights of Wonder"></h1>
@@ -512,12 +572,16 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
         <a class="btn line" href="#participate">Become a partner <svg class="ar" aria-hidden="true"><use href="#a-right"/></svg></a>
       </div>
       <p class="free hin" style="--i:5">Free admission</p>
+      <div class="seen hin" style="--i:6">
+        <p class="label">As featured in</p>
+        <ul>
+          <li style="--lh:1.3rem"><img src="assets/press-businesswire.png" width="973" height="176" alt="Business Wire"></li>
+          <li style="--lh:.82rem"><img src="assets/press-chronicle.png" width="994" height="103" alt="San Francisco Chronicle"></li>
+          <li style="--lh:1.02rem"><img src="assets/press-morningstar.svg" width="190" height="45" alt="Morningstar"></li>
+          <li style="--lh:1.42rem"><img src="assets/press-sfist.png" width="760" height="246" alt="SFist"></li>
+        </ul>
+      </div>
     </div>
-    <div class="hero-slot" aria-hidden="true"></div>
-    <figure class="hero-win">
-      <img src="assets/photo-plaza.webp" width="1536" height="1024" alt="A holiday market between the redwoods at the foot of the Transamerica Pyramid, with a lit fountain and people walking between the chalets" fetchpriority="high">
-      <figcaption class="cap">Event concept imagery</figcaption>
-    </figure>
   </div>
 </div>
 
@@ -546,10 +610,6 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
       <p class="lede rv">Holiday lights beneath the redwoods. Music in the park. A market filled with festive discoveries. Twelve nights for families, friends and neighbors to make December their own.</p>
       <a class="btn line rv" style="--i:1" href="#program">Find your night <svg class="ar" aria-hidden="true"><use href="#a-right"/></svg></a>
     </div>
-    <figure class="fig">
-      <div class="ph arch rvp" data-par><img src="assets/photo-ornament.webp" width="922" height="1383" alt="A hand-painted Transamerica Pyramid ornament hanging on a lit tree" loading="lazy" decoding="async"></div>
-      <figcaption class="cap">Event concept imagery</figcaption>
-    </figure>
   </div>
   <div class="pillars">
     <article class="pillar">
@@ -578,7 +638,6 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
   </div>
   <div class="prog" data-view="cal">
     <aside class="nightly rv">
-      <div class="ph" data-par><img src="assets/photo-booth.webp" width="1536" height="1024" alt="A family in holiday pajamas having their portrait taken among lit trees, the Pyramid behind them" loading="lazy" decoding="async"><p class="cap">Event concept imagery</p></div>
       <div class="nightly-in">
         <p class="label">Every night</p>
         <h3>Nightly Entertainment <span class="amp">&amp;</span> Holiday Fun!</h3>
@@ -614,11 +673,6 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
   </div>
 </section>
 
-<figure class="band">
-  <div class="ph rvp" data-par><img src="assets/photo-snow.webp" width="1536" height="1024" alt="Snow falling over a crowd and lit trees, the Transamerica Pyramid glowing behind them" loading="lazy" decoding="async"></div>
-  <canvas class="snow" aria-hidden="true"></canvas>
-  <figcaption class="cap">Event concept imagery</figcaption>
-</figure>
 
 <section class="sec apres" id="lapres">
   <div class="sec-head">
@@ -629,10 +683,6 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
       <li class="rv"><b>11</b><span>Fri</span></li><li class="rv" style="--i:1"><b>12</b><span>Sat</span></li><li class="rv" style="--i:2"><b>18</b><span>Fri</span></li><li class="rv" style="--i:3"><b>19</b><span>Sat</span></li><li class="rv" style="--i:4"><b>25</b><span>Fri</span></li><li class="rv" style="--i:5"><b>26</b><span>Sat</span></li>
     </ul>
   </div>
-  <figure class="fig">
-    <div class="ph arch rvp" data-par><img src="assets/photo-lodge.webp" width="610" height="717" alt="A candle-lit lounge with deep sofas, low tables and shelves of records" loading="lazy" decoding="async"></div>
-    <figcaption class="cap">Event concept imagery</figcaption>
-  </figure>
 </section>
 
 <section class="sec vendors on-paper" id="participate">
@@ -648,7 +698,6 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
   </div>
   <figure class="fig">
     <div class="ph rvp" data-par><img src="assets/photo-chalets.webp" width="1536" height="1024" alt="Festive wooden market chalets beneath illuminated redwoods, seen from above" loading="lazy" decoding="async"></div>
-    <figcaption class="cap">Event concept imagery</figcaption>
   </figure>
 </section>
 
@@ -795,18 +844,25 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
   menu.addEventListener('click',function(e){ if(e.target.closest('a')) setMenu(false); });
   addEventListener('keydown',function(e){ if(e.key==='Escape'&&rc.contains('menu-open')){ setMenu(false); btn.focus(); } });
 
-  /* ---- hero window ---- */
-  var hero=$('.hero'), pin=$('.hero-pin'), slot=$('.hero-slot'), win=$('.hero-win'), wimg=$('img',win), copy=$('.hero-copy'), H={};
+  /* ---- hero ---- */
+  var hero=$('.hero'), pin=$('.hero-pin'), slot=$('.hero-slot'), stage=$('.hero-stage'), hbs=$$('.hb'), copy=$('.hero-copy'), HV=d.documentElement.getAttribute('data-hero')||'a', H={};
   function heroMeasure(){
     var pr=pin.getBoundingClientRect(), sr=slot.getBoundingClientRect();
-    H.t=sr.top-pr.top; H.l=sr.left-pr.left; H.r=pr.right-sr.right; H.w=sr.width; H.dist=Math.max(1,hero.offsetHeight-pin.offsetHeight);
+    H.h=pin.offsetHeight; H.t=sr.top-pr.top; H.x=sr.left-pr.left; H.w=sr.width; H.dist=Math.max(1,hero.offsetHeight-H.h);
   }
   function heroDraw(y){
-    var p=clamp(y/H.dist,0,1), e=p*p*(3-2*p), k=1-e, rad=H.w/2*k;
-    win.style.setProperty('--cr',(H.r*k).toFixed(1)+'px');
-    win.style.clipPath='inset('+(H.t*k).toFixed(1)+'px '+(H.r*k).toFixed(1)+'px 0 '+(H.l*k).toFixed(1)+'px round '+rad.toFixed(1)+'px '+rad.toFixed(1)+'px 0 0)';
-    wimg.style.transform='translateY('+(20*k).toFixed(2)+'%) scale('+(1+.12*k).toFixed(4)+')';
-    copy.style.transform='translateY('+(-14*e).toFixed(2)+'svh)';
+    if(HV==='b'){
+      var p=clamp(y/H.dist,0,1), e=p*p*(3-2*p), k=1-e, rad=H.w/2*k;
+      stage.style.clipPath='inset('+(H.t*k).toFixed(1)+'px '+(H.x*k).toFixed(1)+'px 0 '+(H.x*k).toFixed(1)+'px round '+rad.toFixed(1)+'px '+rad.toFixed(1)+'px 0 0)';
+      hbs[0].firstElementChild.style.transform='scale('+(1.03+.11*k).toFixed(4)+')';
+      copy.style.transform='translateY('+(-5*e).toFixed(2)+'svh)';
+      return;
+    }
+    if(still||reduced||y>H.h*1.15) return;
+    var q=y/H.h;
+    if(HV==='c'){ for(var i=0;i<hbs.length;i++) hbs[i].style.transform='translateY('+(-q*(i%2?10:4)).toFixed(2)+'svh)'; }
+    else hbs[0].firstElementChild.style.transform='translateY('+(q*10).toFixed(2)+'svh) scale(1.06)';
+    copy.style.transform='translateY('+(-q*8).toFixed(2)+'svh)';
   }
 
   /* ---- pictures drift inside their frames ---- */
@@ -916,8 +972,8 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
   }
   if(count()&&!still) setInterval(count,1000);
 
-  /* ---- snow over the snow picture, only while it is on screen ---- */
-  var band=$('.band'), cv=$('.snow');
+  /* ---- snow over the hero, only while it is on screen ---- */
+  var band=pin, cv=$('.snow');
   if(cv&&cv.getContext&&!reduced&&!still&&'IntersectionObserver' in window){
     var cx=cv.getContext('2d'), flakes=[], W=0, Hh=0, run=false, dpr=Math.min(2,devicePixelRatio||1), pt=0;
     function size(){ var r=band.getBoundingClientRect(); W=r.width; Hh=r.height; cv.width=W*dpr; cv.height=Hh*dpr; cx.setTransform(dpr,0,0,dpr,0,0);
