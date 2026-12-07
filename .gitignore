@@ -1,0 +1,7 @@
+# Only the site itself is published. Brief, notes, old versions and tools stay on this Mac.
+prompt.md
+design.md
+versions/
+shots/
+tools/
+.DS_Store
