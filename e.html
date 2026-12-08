@@ -523,6 +523,26 @@ html:not(.js) .tools{display:none}
   .nightly li.nt:is(:nth-child(1),:nth-child(4),:nth-child(5)){--tb:var(--burg);--tc:var(--cream);--ts:var(--gold)}
   .nightly li.nt:last-child{--tb:var(--deep);--tc:var(--cream);--ts:var(--gold)}
 }
+
+/* ---------- v010 ---------- */
+.hero-tint{opacity:.5}
+.hero-wash{background:linear-gradient(180deg,rgba(20,40,38,.66) 0%,rgba(20,40,38,.14) 26%,rgba(20,40,38,.3) 58%,rgba(20,40,38,.86) 100%)}
+.hero-copy::before{background:radial-gradient(ellipse 44% 52% at 50% 50%,rgba(14,30,27,.72),rgba(14,30,27,.35) 55%,rgba(14,30,27,0) 76%)}
+@media (max-width:620px){.foot-brand,.foot-links{justify-self:center}.foot-links{justify-items:center;text-align:center}.partners{justify-content:center}}
+:root{--hem:calc(var(--chk)/2)}
+.loader.out{transform:translateY(calc(-100% - var(--hem)*2 - 2px))}
+.ld-hem,.hero-chk,.foot-hem{--chk:var(--hem)}
+.hdr-cta{height:max(3.05rem,44px);padding-block:0}
+.foot-brand{justify-items:center;text-align:center;width:fit-content;max-width:100%}
+.tag{font-size:clamp(1.55rem,2.75vw,2.5rem);line-height:1.08;max-width:19em}
+@media (max-width:620px){.tag{font-size:clamp(1.4rem,6.4vw,1.7rem);max-width:15em}}
+
+.run{--chk:var(--hem)}
+.hero-copy{padding-bottom:calc(var(--hem)*2 + clamp(1.2rem,3.4svh,2.6rem))}
+.wordmark{width:min(56vw,26rem,36svh)}
+@media (max-width:620px){.wordmark{width:min(64vw,30svh)}}
+/* live programme: longer titles fit the phone doors */
+@media (max-width:620px){.wall[data-view="doors"] .room h3{font-size:.96rem}}
 </style>
 </head>
 <body>
@@ -659,29 +679,29 @@ html:not(.js) .tools{display:none}
     <div class="dow label" aria-hidden="true"><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
     <ol class="wall" data-view="doors">
       <li class="door" data-d="10"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 1, Thursday, December 10. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">1</b><span class="label lf-date">Thu · Dec 10</span><i class="knob"></i></button>
-        <div class="room"><div class="r-top"><span class="label r-day">Thursday</span><p class="r-date"><b>10</b><span data-wd="Thu">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-tree"/></svg><h3>Opening Ceremony</h3><p class="r-more">Tree &amp; Menorah Lighting. One Found Sound holiday orchestra.</p></div></li>
+        <div class="room"><div class="r-top"><span class="label r-day">Thursday</span><p class="r-date"><b>10</b><span data-wd="Thu">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-tree"/></svg><h3>Opening Ceremony</h3><p class="r-more">Tree &amp; Menorah Lighting. One Found Sound Live Orchestra.</p></div></li>
       <li class="door" data-d="11"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 2, Friday, December 11. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">2</b><span class="label lf-date">Fri · Dec 11</span><i class="knob"></i></button>
-        <div class="room solo"><div class="r-top"><span class="label r-day">Friday</span><p class="r-date"><b>11</b><span data-wd="Fri">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-star"/></svg><h3>Community Music Center</h3></div></li>
+        <div class="room"><div class="r-top"><span class="label r-day">Friday</span><p class="r-date"><b>11</b><span data-wd="Fri">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-star"/></svg><h3>Christmas Carols</h3><p class="r-more">Community Music Center.</p></div></li>
       <li class="door" data-d="12"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 3, Saturday, December 12. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">3</b><span class="label lf-date">Sat · Dec 12</span><i class="knob"></i></button>
-        <div class="room solo"><div class="r-top"><span class="label r-day">Saturday</span><p class="r-date"><b>12</b><span data-wd="Sat">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-moon"/></svg><h3>SF Philharmonic</h3></div></li>
+        <div class="room"><div class="r-top"><span class="label r-day">Saturday</span><p class="r-date"><b>12</b><span data-wd="Sat">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-moon"/></svg><h3>SF Philharmonic</h3><p class="r-more">Live Orchestra.</p></div></li>
       <li class="door" data-d="13"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 4, Sunday, December 13. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">4</b><span class="label lf-date">Sun · Dec 13</span><i class="knob"></i></button>
-        <div class="room solo"><div class="r-top"><span class="label r-day">Sunday</span><p class="r-date"><b>13</b><span data-wd="Sun">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-cane"/></svg><h3>Radio Gatsby Jazz Band</h3></div></li>
+        <div class="room"><div class="r-top"><span class="label r-day">Sunday</span><p class="r-date"><b>13</b><span data-wd="Sun">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-cane"/></svg><h3>Radio Gatsby</h3><p class="r-more">Live Jazz Band. Dog-Friendly Festivities.</p></div></li>
       <li class="door" data-d="17"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 5, Thursday, December 17. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">5</b><span class="label lf-date">Thu · Dec 17</span><i class="knob"></i></button>
-        <div class="room"><div class="r-top"><span class="label r-day">Thursday</span><p class="r-date"><b>17</b><span data-wd="Thu">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-star"/></svg><h3>ODC: Velveteen Rabbit</h3><p class="r-more">Dance-along performances. Velveteen Rabbit Meet &amp; Greet.</p></div></li>
+        <div class="room"><div class="r-top"><span class="label r-day">Thursday</span><p class="r-date"><b>17</b><span data-wd="Thu">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-star"/></svg><h3>ODC Dance Company</h3><p class="r-more">The Velveteen Rabbit.</p></div></li>
       <li class="door" data-d="18"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 6, Friday, December 18. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">6</b><span class="label lf-date">Fri · Dec 18</span><i class="knob"></i></button>
-        <div class="room solo"><div class="r-top"><span class="label r-day">Friday</span><p class="r-date"><b>18</b><span data-wd="Fri">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-cane"/></svg><h3>Santa Meet <span class="amp">&amp;</span> Greet</h3></div></li>
+        <div class="room"><div class="r-top"><span class="label r-day">Friday</span><p class="r-date"><b>18</b><span data-wd="Fri">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-cane"/></svg><h3>Billie Holiday Christmas</h3><p class="r-more">by Stella Heath.</p></div></li>
       <li class="door" data-d="19"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 7, Saturday, December 19. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">7</b><span class="label lf-date">Sat · Dec 19</span><i class="knob"></i></button>
-        <div class="room"><div class="r-top"><span class="label r-day">Saturday</span><p class="r-date"><b>19</b><span data-wd="Sat">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-moon"/></svg><h3>Movie Night: Home Alone</h3><p class="r-more">Santa Meet &amp; Greet.</p></div></li>
+        <div class="room"><div class="r-top"><span class="label r-day">Saturday</span><p class="r-date"><b>19</b><span data-wd="Sat">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-moon"/></svg><h3>Cinema Under the Stars: Home Alone</h3><p class="r-more">Meet Santa!</p></div></li>
       <li class="door" data-d="20"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 8, Sunday, December 20. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">8</b><span class="label lf-date">Sun · Dec 20</span><i class="knob"></i></button>
-        <div class="room solo"><div class="r-top"><span class="label r-day">Sunday</span><p class="r-date"><b>20</b><span data-wd="Sun">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-tree"/></svg><h3>Special live performance</h3></div></li>
+        <div class="room"><div class="r-top"><span class="label r-day">Sunday</span><p class="r-date"><b>20</b><span data-wd="Sun">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-tree"/></svg><h3>SF Playhouse’s Rent</h3><p class="r-more">Meet Santa!</p></div></li>
       <li class="door" data-d="24"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 9, Thursday, December 24. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">9</b><span class="label lf-date">Thu · Dec 24</span><i class="knob"></i></button>
-        <div class="room"><div class="r-top"><span class="label r-day">Thursday</span><p class="r-date"><b>24</b><span data-wd="Thu">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-moon"/></svg><h3>Christmas Eve Movie Night</h3><p class="r-more">Elf.</p></div></li>
+        <div class="room solo"><div class="r-top"><span class="label r-day">Thursday</span><p class="r-date"><b>24</b><span data-wd="Thu">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-moon"/></svg><h3>Cinema Under the Stars: Elf</h3></div></li>
       <li class="door" data-d="25"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 10, Friday, December 25. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">10</b><span class="label lf-date">Fri · Dec 25</span><i class="knob"></i></button>
-        <div class="room"><div class="r-top"><span class="label r-day">Friday</span><p class="r-date"><b>25</b><span data-wd="Fri">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-tree"/></svg><h3>Christmas Day Movie Night</h3><p class="r-more">How the Grinch Stole Christmas.</p></div></li>
+        <div class="room solo"><div class="r-top"><span class="label r-day">Friday</span><p class="r-date"><b>25</b><span data-wd="Fri">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-tree"/></svg><h3>Cinema Under the Stars: How the Grinch Stole Christmas</h3></div></li>
       <li class="door" data-d="26"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 11, Saturday, December 26. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">11</b><span class="label lf-date">Sat · Dec 26</span><i class="knob"></i></button>
-        <div class="room solo"><div class="r-top"><span class="label r-day">Saturday</span><p class="r-date"><b>26</b><span data-wd="Sat">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-star"/></svg><h3>Live band performance</h3></div></li>
+        <div class="room solo"><div class="r-top"><span class="label r-day">Saturday</span><p class="r-date"><b>26</b><span data-wd="Sat">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-star"/></svg><h3>Mitch Polzak <span class="amp">&amp;</span> The Royal Deuces</h3></div></li>
       <li class="door" data-d="27"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 12, Sunday, December 27. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">12</b><span class="label lf-date">Sun · Dec 27</span><i class="knob"></i></button>
-        <div class="room"><div class="r-top"><span class="label r-day">Sunday</span><p class="r-date"><b>27</b><span data-wd="Sun">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-cane"/></svg><h3>Closing Night Ceremony</h3><p class="r-more">Special guest performance.</p></div></li>
+        <div class="room solo"><div class="r-top"><span class="label r-day">Sunday</span><p class="r-date"><b>27</b><span data-wd="Sun">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-cane"/></svg><h3>Rob Garza from Thievery Corp</h3></div></li>
     </ol>
     <p class="sub-note rv">Programming subject to change.</p>
   </div>
@@ -689,7 +709,7 @@ html:not(.js) .tools{display:none}
     <div class="nt nt-head"><p class="label">Every night</p><h3>Nightly Entertainment <span class="amp">&amp;</span> Holiday Fun!</h3></div>
     <ul>
       <li class="nt"><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg><p>Chalet vendor village</p></li>
-      <li class="nt"><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg><p>Kids movie screenings</p></li>
+      <li class="nt"><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg><p>Live entertainment</p></li>
       <li class="nt"><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg><p>Food trucks &amp; seasonal treats</p></li>
       <li class="nt"><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg><p>Three bars and cafe</p></li>
       <li class="nt"><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg><p>Family fun activations</p></li>

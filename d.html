@@ -572,6 +572,22 @@ a:hover .ar.up use,button:hover .ar.up use{animation-name:ar-u}
   .clock-on .clock-row{display:grid}
   .fc{display:none}
 }
+
+/* ---------- v010 ---------- */
+.hero-bg::after{opacity:.45}
+@media (max-width:620px){.foot-brand,.foot-links{justify-self:center}.foot-links{justify-items:center;text-align:center}.partners{justify-content:center}}
+:root{--hem:calc(var(--chk)/2)}
+.loader.out{transform:translateY(calc(-100% - var(--hem)*2 - 2px))}
+.ld-hem,.hero-chk,.foot-hem{--chk:var(--hem)}
+.hdr-cta{height:max(3.05rem,44px);padding-block:0}
+.foot-brand{justify-items:center;text-align:center;width:fit-content;max-width:100%}
+.tag{font-size:clamp(1.55rem,2.75vw,2.5rem);line-height:1.08;max-width:19em}
+@media (max-width:620px){.tag{font-size:clamp(1.4rem,6.4vw,1.7rem);max-width:15em}}
+
+.hero-in{padding-bottom:calc(var(--hem)*2 + clamp(.9rem,2.4svh,1.8rem))}
+@media (max-width:620px){.hero-in{padding-bottom:calc(var(--hem)*2 + clamp(.6rem,1.6svh,1.1rem))}}
+/* live programme: a long next-night title shortens in the foot bar instead of running under the hours */
+.bar-next .bar-ttl{min-width:0;overflow:hidden;text-overflow:ellipsis}
 </style>
 </head>
 <body>
@@ -643,7 +659,7 @@ a:hover .ar.up use,button:hover .ar.up use{animation-name:ar-u}
         <span class="nu-top"><span class="chip" data-nu-chip>Opening night</span><svg class="sign" aria-hidden="true"><use href="#s-tree" data-nu-sign/></svg></span>
         <span class="nu-date label" data-nu-date>Thursday, December 10</span>
         <b class="nu-title" data-nu-title>Opening Ceremony</b>
-        <span class="nu-more" data-nu-more>Tree &amp; Menorah Lighting. One Found Sound holiday orchestra.</span>
+        <span class="nu-more" data-nu-more>Tree &amp; Menorah Lighting. One Found Sound Live Orchestra.</span>
         <span class="nu-foot label"><span>6:00&nbsp;PM – 9:00&nbsp;PM</span><span>Redwood Park</span></span>
       </a>
     </div>
@@ -715,18 +731,18 @@ a:hover .ar.up use,button:hover .ar.up use{animation-name:ar-u}
         <p class="lede rv">Thursday–Sunday, 6–9 PM nightly. Transamerica Pyramid Center Redwood Park.</p>
       </div>
       <ol class="tickets">
-        <li class="tk" data-d="10" data-wd="Thursday"><div class="tk-in"><div class="tk-top"><span class="label">Night 01</span><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></div><p class="tk-date"><b>10</b><span>Dec<i>Thursday</i></span></p><h3>Opening Ceremony</h3><p class="tk-more">Tree &amp; Menorah Lighting. One Found Sound holiday orchestra.</p><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
-        <li class="tk" data-d="11" data-wd="Friday"><div class="tk-in"><div class="tk-top"><span class="label">Night 02</span><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></div><p class="tk-date"><b>11</b><span>Dec<i>Friday</i></span></p><h3>Community Music Center</h3><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
-        <li class="tk" data-d="12" data-wd="Saturday"><div class="tk-in"><div class="tk-top"><span class="label">Night 03</span><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></div><p class="tk-date"><b>12</b><span>Dec<i>Saturday</i></span></p><h3>SF Philharmonic</h3><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
-        <li class="tk" data-d="13" data-wd="Sunday"><div class="tk-in"><div class="tk-top"><span class="label">Night 04</span><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></div><p class="tk-date"><b>13</b><span>Dec<i>Sunday</i></span></p><h3>Radio Gatsby Jazz Band</h3><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
-        <li class="tk" data-d="17" data-wd="Thursday"><div class="tk-in"><div class="tk-top"><span class="label">Night 05</span><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></div><p class="tk-date"><b>17</b><span>Dec<i>Thursday</i></span></p><h3>ODC: Velveteen Rabbit</h3><p class="tk-more">Dance-along performances. Velveteen Rabbit Meet &amp; Greet.</p><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
-        <li class="tk" data-d="18" data-wd="Friday"><div class="tk-in"><div class="tk-top"><span class="label">Night 06</span><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></div><p class="tk-date"><b>18</b><span>Dec<i>Friday</i></span></p><h3>Santa Meet <span class="amp">&amp;</span> Greet</h3><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
-        <li class="tk" data-d="19" data-wd="Saturday"><div class="tk-in"><div class="tk-top"><span class="label">Night 07</span><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></div><p class="tk-date"><b>19</b><span>Dec<i>Saturday</i></span></p><h3>Movie Night: Home Alone</h3><p class="tk-more">Santa Meet &amp; Greet.</p><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
-        <li class="tk" data-d="20" data-wd="Sunday"><div class="tk-in"><div class="tk-top"><span class="label">Night 08</span><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></div><p class="tk-date"><b>20</b><span>Dec<i>Sunday</i></span></p><h3>Special live performance</h3><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
-        <li class="tk" data-d="24" data-wd="Thursday"><div class="tk-in"><div class="tk-top"><span class="label">Night 09</span><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></div><p class="tk-date"><b>24</b><span>Dec<i>Thursday</i></span></p><h3>Christmas Eve Movie Night</h3><p class="tk-more">Elf.</p><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
-        <li class="tk" data-d="25" data-wd="Friday"><div class="tk-in"><div class="tk-top"><span class="label">Night 10</span><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></div><p class="tk-date"><b>25</b><span>Dec<i>Friday</i></span></p><h3>Christmas Day Movie Night</h3><p class="tk-more">How the Grinch Stole Christmas.</p><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
-        <li class="tk" data-d="26" data-wd="Saturday"><div class="tk-in"><div class="tk-top"><span class="label">Night 11</span><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></div><p class="tk-date"><b>26</b><span>Dec<i>Saturday</i></span></p><h3>Live band performance</h3><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
-        <li class="tk" data-d="27" data-wd="Sunday"><div class="tk-in"><div class="tk-top"><span class="label">Night 12</span><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></div><p class="tk-date"><b>27</b><span>Dec<i>Sunday</i></span></p><h3>Closing Night Ceremony</h3><p class="tk-more">Special guest performance.</p><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
+        <li class="tk" data-d="10" data-wd="Thursday"><div class="tk-in"><div class="tk-top"><span class="label">Night 01</span><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></div><p class="tk-date"><b>10</b><span>Dec<i>Thursday</i></span></p><h3>Opening Ceremony</h3><p class="tk-more">Tree &amp; Menorah Lighting. One Found Sound Live Orchestra.</p><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
+        <li class="tk" data-d="11" data-wd="Friday"><div class="tk-in"><div class="tk-top"><span class="label">Night 02</span><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></div><p class="tk-date"><b>11</b><span>Dec<i>Friday</i></span></p><h3>Christmas Carols</h3><p class="tk-more">Community Music Center.</p><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
+        <li class="tk" data-d="12" data-wd="Saturday"><div class="tk-in"><div class="tk-top"><span class="label">Night 03</span><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></div><p class="tk-date"><b>12</b><span>Dec<i>Saturday</i></span></p><h3>SF Philharmonic</h3><p class="tk-more">Live Orchestra.</p><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
+        <li class="tk" data-d="13" data-wd="Sunday"><div class="tk-in"><div class="tk-top"><span class="label">Night 04</span><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></div><p class="tk-date"><b>13</b><span>Dec<i>Sunday</i></span></p><h3>Radio Gatsby</h3><p class="tk-more">Live Jazz Band. Dog-Friendly Festivities.</p><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
+        <li class="tk" data-d="17" data-wd="Thursday"><div class="tk-in"><div class="tk-top"><span class="label">Night 05</span><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></div><p class="tk-date"><b>17</b><span>Dec<i>Thursday</i></span></p><h3>ODC Dance Company</h3><p class="tk-more">The Velveteen Rabbit.</p><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
+        <li class="tk" data-d="18" data-wd="Friday"><div class="tk-in"><div class="tk-top"><span class="label">Night 06</span><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></div><p class="tk-date"><b>18</b><span>Dec<i>Friday</i></span></p><h3>Billie Holiday Christmas</h3><p class="tk-more">by Stella Heath.</p><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
+        <li class="tk" data-d="19" data-wd="Saturday"><div class="tk-in"><div class="tk-top"><span class="label">Night 07</span><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></div><p class="tk-date"><b>19</b><span>Dec<i>Saturday</i></span></p><h3>Cinema Under the Stars: Home Alone</h3><p class="tk-more">Meet Santa!</p><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
+        <li class="tk" data-d="20" data-wd="Sunday"><div class="tk-in"><div class="tk-top"><span class="label">Night 08</span><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></div><p class="tk-date"><b>20</b><span>Dec<i>Sunday</i></span></p><h3>SF Playhouse’s Rent</h3><p class="tk-more">Meet Santa!</p><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
+        <li class="tk" data-d="24" data-wd="Thursday"><div class="tk-in"><div class="tk-top"><span class="label">Night 09</span><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></div><p class="tk-date"><b>24</b><span>Dec<i>Thursday</i></span></p><h3>Cinema Under the Stars: Elf</h3><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
+        <li class="tk" data-d="25" data-wd="Friday"><div class="tk-in"><div class="tk-top"><span class="label">Night 10</span><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></div><p class="tk-date"><b>25</b><span>Dec<i>Friday</i></span></p><h3>Cinema Under the Stars: How the Grinch Stole Christmas</h3><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
+        <li class="tk" data-d="26" data-wd="Saturday"><div class="tk-in"><div class="tk-top"><span class="label">Night 11</span><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></div><p class="tk-date"><b>26</b><span>Dec<i>Saturday</i></span></p><h3>Mitch Polzak <span class="amp">&amp;</span> The Royal Deuces</h3><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
+        <li class="tk" data-d="27" data-wd="Sunday"><div class="tk-in"><div class="tk-top"><span class="label">Night 12</span><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></div><p class="tk-date"><b>27</b><span>Dec<i>Sunday</i></span></p><h3>Rob Garza from Thievery Corp</h3><div class="tk-foot label"><span>6:00 PM – 9:00 PM</span></div></div></li>
       </ol>
       <div class="run-end">
         <p class="sub-note rv">Programming subject to change.</p>
@@ -749,7 +765,7 @@ a:hover .ar.up use,button:hover .ar.up use{animation-name:ar-u}
       </div>
       <ul>
         <li><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg><span>Chalet vendor village</span></li>
-        <li><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg><span>Kids movie screenings</span></li>
+        <li><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg><span>Live entertainment</span></li>
         <li><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg><span>Food trucks &amp; seasonal treats</span></li>
         <li><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg><span>Three bars and cafe</span></li>
         <li><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg><span>Family fun activations</span></li>

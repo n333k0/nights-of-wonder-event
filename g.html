@@ -522,6 +522,20 @@ html:not(.film) .hero{max-height:max(64rem,110vw)}
   .btns .btn{width:100%}
   .foot{grid-template-columns:minmax(0,1fr)}
 }
+
+/* ---------- v010 ---------- */
+@media (max-width:620px){.foot-brand,.foot-links{justify-self:center}.foot-links{justify-items:center;text-align:center}.partners{justify-content:center}}
+:root{--hem:calc(var(--chk)/2)}
+.loader.out{transform:translateY(calc(-100% - var(--hem)*2 - 2px))}
+.ld-hem,.hero-chk,.foot-hem{--chk:var(--hem)}
+.hdr-cta{height:max(3.05rem,44px);padding-block:0}
+.foot-brand{justify-items:center;text-align:center;width:fit-content;max-width:100%}
+.tag{font-size:clamp(1.55rem,2.75vw,2.5rem);line-height:1.08;max-width:19em}
+@media (max-width:620px){.tag{font-size:clamp(1.4rem,6.4vw,1.7rem);max-width:15em}}
+
+.band{--chk:var(--hem)}
+.wordmark{width:min(36vw,25rem,36svh)}
+@media (max-width:620px){.wordmark{width:min(58vw,26svh)}}
 </style>
 </head>
 <body>
@@ -686,18 +700,18 @@ html:not(.film) .hero{max-height:max(64rem,110vw)}
     </div>
     <div class="prog-body">
       <ol class="nights">
-        <li class="night" data-d="10"><p class="n-date"><b>10</b><span>Dec</span><em class="label">Thursday</em></p><div class="n-txt"><h3>Opening Ceremony</h3><p class="n-more">Tree &amp; Menorah Lighting. One Found Sound holiday orchestra.</p></div><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></li>
-        <li class="night" data-d="11"><p class="n-date"><b>11</b><span>Dec</span><em class="label">Friday</em></p><div class="n-txt"><h3>Community Music Center</h3></div><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></li>
-        <li class="night" data-d="12"><p class="n-date"><b>12</b><span>Dec</span><em class="label">Saturday</em></p><div class="n-txt"><h3>SF Philharmonic</h3></div><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></li>
-        <li class="night" data-d="13"><p class="n-date"><b>13</b><span>Dec</span><em class="label">Sunday</em></p><div class="n-txt"><h3>Radio Gatsby Jazz Band</h3></div><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></li>
-        <li class="night" data-d="17"><p class="n-date"><b>17</b><span>Dec</span><em class="label">Thursday</em></p><div class="n-txt"><h3>ODC: Velveteen Rabbit</h3><p class="n-more">Dance-along performances. Velveteen Rabbit Meet &amp; Greet.</p></div><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></li>
-        <li class="night" data-d="18"><p class="n-date"><b>18</b><span>Dec</span><em class="label">Friday</em></p><div class="n-txt"><h3>Santa Meet <span class="amp">&amp;</span> Greet</h3></div><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></li>
-        <li class="night" data-d="19"><p class="n-date"><b>19</b><span>Dec</span><em class="label">Saturday</em></p><div class="n-txt"><h3>Movie Night: Home Alone</h3><p class="n-more">Santa Meet &amp; Greet.</p></div><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></li>
-        <li class="night" data-d="20"><p class="n-date"><b>20</b><span>Dec</span><em class="label">Sunday</em></p><div class="n-txt"><h3>Special live performance</h3></div><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></li>
-        <li class="night" data-d="24"><p class="n-date"><b>24</b><span>Dec</span><em class="label">Thursday</em></p><div class="n-txt"><h3>Christmas Eve Movie Night</h3><p class="n-more">Elf.</p></div><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></li>
-        <li class="night" data-d="25"><p class="n-date"><b>25</b><span>Dec</span><em class="label">Friday</em></p><div class="n-txt"><h3>Christmas Day Movie Night</h3><p class="n-more">How the Grinch Stole Christmas.</p></div><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></li>
-        <li class="night" data-d="26"><p class="n-date"><b>26</b><span>Dec</span><em class="label">Saturday</em></p><div class="n-txt"><h3>Live band performance</h3></div><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></li>
-        <li class="night" data-d="27"><p class="n-date"><b>27</b><span>Dec</span><em class="label">Sunday</em></p><div class="n-txt"><h3>Closing Night Ceremony</h3><p class="n-more">Special guest performance.</p></div><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></li>
+        <li class="night" data-d="10"><p class="n-date"><b>10</b><span>Dec</span><em class="label">Thursday</em></p><div class="n-txt"><h3>Opening Ceremony</h3><p class="n-more">Tree &amp; Menorah Lighting. One Found Sound Live Orchestra.</p></div><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></li>
+        <li class="night" data-d="11"><p class="n-date"><b>11</b><span>Dec</span><em class="label">Friday</em></p><div class="n-txt"><h3>Christmas Carols</h3><p class="n-more">Community Music Center.</p></div><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></li>
+        <li class="night" data-d="12"><p class="n-date"><b>12</b><span>Dec</span><em class="label">Saturday</em></p><div class="n-txt"><h3>SF Philharmonic</h3><p class="n-more">Live Orchestra.</p></div><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></li>
+        <li class="night" data-d="13"><p class="n-date"><b>13</b><span>Dec</span><em class="label">Sunday</em></p><div class="n-txt"><h3>Radio Gatsby</h3><p class="n-more">Live Jazz Band. Dog-Friendly Festivities.</p></div><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></li>
+        <li class="night" data-d="17"><p class="n-date"><b>17</b><span>Dec</span><em class="label">Thursday</em></p><div class="n-txt"><h3>ODC Dance Company</h3><p class="n-more">The Velveteen Rabbit.</p></div><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></li>
+        <li class="night" data-d="18"><p class="n-date"><b>18</b><span>Dec</span><em class="label">Friday</em></p><div class="n-txt"><h3>Billie Holiday Christmas</h3><p class="n-more">by Stella Heath.</p></div><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></li>
+        <li class="night" data-d="19"><p class="n-date"><b>19</b><span>Dec</span><em class="label">Saturday</em></p><div class="n-txt"><h3>Cinema Under the Stars: Home Alone</h3><p class="n-more">Meet Santa!</p></div><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></li>
+        <li class="night" data-d="20"><p class="n-date"><b>20</b><span>Dec</span><em class="label">Sunday</em></p><div class="n-txt"><h3>SF Playhouse’s Rent</h3><p class="n-more">Meet Santa!</p></div><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></li>
+        <li class="night" data-d="24"><p class="n-date"><b>24</b><span>Dec</span><em class="label">Thursday</em></p><div class="n-txt"><h3>Cinema Under the Stars: Elf</h3></div><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></li>
+        <li class="night" data-d="25"><p class="n-date"><b>25</b><span>Dec</span><em class="label">Friday</em></p><div class="n-txt"><h3>Cinema Under the Stars: How the Grinch Stole Christmas</h3></div><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></li>
+        <li class="night" data-d="26"><p class="n-date"><b>26</b><span>Dec</span><em class="label">Saturday</em></p><div class="n-txt"><h3>Mitch Polzak <span class="amp">&amp;</span> The Royal Deuces</h3></div><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></li>
+        <li class="night" data-d="27"><p class="n-date"><b>27</b><span>Dec</span><em class="label">Sunday</em></p><div class="n-txt"><h3>Rob Garza from Thievery Corp</h3></div><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></li>
       </ol>
     </div>
     <p class="sub-note cv">Programming subject to change.</p>
@@ -713,7 +727,7 @@ html:not(.film) .hero{max-height:max(64rem,110vw)}
     </div>
     <ul>
       <li class="rv"><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg>Chalet vendor village</li>
-      <li class="rv"><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg>Kids movie screenings</li>
+      <li class="rv"><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg>Live entertainment</li>
       <li class="rv"><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg>Food trucks &amp; seasonal treats</li>
       <li class="rv"><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg>Three bars and cafe</li>
       <li class="rv"><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg>Family fun activations</li>

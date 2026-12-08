@@ -558,6 +558,28 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
   .btns .btn,.vendors .btn{width:100%}
   .foot{grid-template-columns:minmax(0,1fr)}
 }
+
+/* ---------- v010 ---------- */
+@media (max-width:620px){.foot-brand,.foot-links{justify-self:center}.foot-links{justify-items:center;text-align:center}.partners{justify-content:center}}
+.hero-copy>.label,.hero-copy .pol{text-shadow:0 0 1.1rem rgba(6,22,18,1),0 0 .35rem rgba(6,22,18,.95),0 1px 2px rgba(6,22,18,.9)}
+:root{--hem:calc(var(--chk)/2)}
+.loader.out{transform:translateY(calc(-100% - var(--hem)*2 - 2px))}
+.ld-hem,.hero-chk,.foot-hem{--chk:var(--hem)}
+.hdr-cta{height:max(3.05rem,44px);padding-block:0}
+.foot-brand{justify-items:center;text-align:center;width:fit-content;max-width:100%}
+.tag{font-size:clamp(1.55rem,2.75vw,2.5rem);line-height:1.08;max-width:19em}
+@media (max-width:620px){.tag{font-size:clamp(1.4rem,6.4vw,1.7rem);max-width:15em}}
+
+.hero{--rowh:calc((var(--svh)*100 - var(--hem)*2)/var(--rn))}
+.rows{bottom:calc(var(--hem)*2)}
+.hero-copy{padding-bottom:calc(var(--hem)*2 + clamp(.9rem,calc(var(--svh)*2.4),1.8rem))}
+.mark{width:min(40vw,26rem,calc((var(--svh)*100 - 27rem)*1.5))}
+.hero-bg .t1{opacity:.5}
+.hero-bg .t2{background:linear-gradient(180deg,rgba(20,40,38,.55),rgba(20,40,38,.12) 34%,rgba(20,40,38,.28) 66%,rgba(20,40,38,.82))}
+.row.f .mq-s{color:rgba(30,93,76,.62)}
+.row.o .mq-s{color:rgba(21,48,43,.38);-webkit-text-stroke-color:rgba(246,238,221,.4)}
+.hero-copy::before{inset:6% -4%;background:radial-gradient(ellipse 40% 50% at 50% 50%,rgba(12,27,24,.82),rgba(12,27,24,.55) 50%,rgba(12,27,24,0) 76%)}
+@media (max-width:620px){.mark{width:min(66vw,calc((var(--svh)*100 - 31rem)*1.6))}}
 </style>
 </head>
 <body>
@@ -707,29 +729,29 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
     <div class="roll" aria-hidden="true"><div class="roll-in"><span class="rd"><span class="rs" data-rt><b>0</b><b>1</b></span></span><span class="rd"><span class="rs" data-ru><b>0</b><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b><b>6</b><b>7</b><b>8</b><b>9</b></span></span></div></div>
     <ol class="nights">
       <li class="nt rv wide" data-d="10"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n10"><span class="nt-n">10</span><span class="nt-w">Thu</span><span class="nt-t">Opening Ceremony</span><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></button></h3>
-        <div class="nt-more" id="n10"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 01</span> · <span class="nw">Thursday, December 10</span> · <span class="nw">6:00 PM – 9:00 PM</span></p><p class="nt-sub">Tree &amp; Menorah Lighting. One Found Sound holiday orchestra.</p></div></div></div></li>
-      <li class="nt rv wide" data-d="11"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n11"><span class="nt-n">11</span><span class="nt-w">Fri</span><span class="nt-t">Community Music Center</span><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></button></h3>
-        <div class="nt-more" id="n11"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 02</span> · <span class="nw">Friday, December 11</span> · <span class="nw">6:00 PM – 9:00 PM</span></p></div></div></div></li>
+        <div class="nt-more" id="n10"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 01</span> · <span class="nw">Thursday, December 10</span> · <span class="nw">6:00 PM – 9:00 PM</span></p><p class="nt-sub">Tree &amp; Menorah Lighting. One Found Sound Live Orchestra.</p></div></div></div></li>
+      <li class="nt rv wide" data-d="11"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n11"><span class="nt-n">11</span><span class="nt-w">Fri</span><span class="nt-t">Christmas Carols</span><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></button></h3>
+        <div class="nt-more" id="n11"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 02</span> · <span class="nw">Friday, December 11</span> · <span class="nw">6:00 PM – 9:00 PM</span></p><p class="nt-sub">Community Music Center.</p></div></div></div></li>
       <li class="nt rv wide" data-d="12"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n12"><span class="nt-n">12</span><span class="nt-w">Sat</span><span class="nt-t">SF Philharmonic</span><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></button></h3>
-        <div class="nt-more" id="n12"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 03</span> · <span class="nw">Saturday, December 12</span> · <span class="nw">6:00 PM – 9:00 PM</span></p></div></div></div></li>
-      <li class="nt rv wide" data-d="13"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n13"><span class="nt-n">13</span><span class="nt-w">Sun</span><span class="nt-t">Radio Gatsby Jazz Band</span><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></button></h3>
-        <div class="nt-more" id="n13"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 04</span> · <span class="nw">Sunday, December 13</span> · <span class="nw">6:00 PM – 9:00 PM</span></p></div></div></div></li>
-      <li class="nt rv wide" data-d="17"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n17"><span class="nt-n">17</span><span class="nt-w">Thu</span><span class="nt-t">ODC: Velveteen Rabbit</span><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></button></h3>
-        <div class="nt-more" id="n17"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 05</span> · <span class="nw">Thursday, December 17</span> · <span class="nw">6:00 PM – 9:00 PM</span></p><p class="nt-sub">Dance-along performances. Velveteen Rabbit Meet &amp; Greet.</p></div></div></div></li>
-      <li class="nt rv wide" data-d="18"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n18"><span class="nt-n">18</span><span class="nt-w">Fri</span><span class="nt-t">Santa Meet <span class="amp">&amp;</span> Greet</span><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></button></h3>
-        <div class="nt-more" id="n18"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 06</span> · <span class="nw">Friday, December 18</span> · <span class="nw">6:00 PM – 9:00 PM</span></p></div></div></div></li>
-      <li class="nt rv wide" data-d="19"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n19"><span class="nt-n">19</span><span class="nt-w">Sat</span><span class="nt-t">Movie Night: Home Alone</span><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></button></h3>
-        <div class="nt-more" id="n19"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 07</span> · <span class="nw">Saturday, December 19</span> · <span class="nw">6:00 PM – 9:00 PM</span></p><p class="nt-sub">Santa Meet &amp; Greet.</p></div></div></div></li>
-      <li class="nt rv wide" data-d="20"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n20"><span class="nt-n">20</span><span class="nt-w">Sun</span><span class="nt-t">Special live performance</span><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></button></h3>
-        <div class="nt-more" id="n20"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 08</span> · <span class="nw">Sunday, December 20</span> · <span class="nw">6:00 PM – 9:00 PM</span></p></div></div></div></li>
-      <li class="nt rv wide" data-d="24"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n24"><span class="nt-n">24</span><span class="nt-w">Thu</span><span class="nt-t">Christmas Eve Movie Night</span><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></button></h3>
-        <div class="nt-more" id="n24"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 09</span> · <span class="nw">Thursday, December 24</span> · <span class="nw">6:00 PM – 9:00 PM</span></p><p class="nt-sub">Elf.</p></div></div></div></li>
-      <li class="nt rv wide" data-d="25"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n25"><span class="nt-n">25</span><span class="nt-w">Fri</span><span class="nt-t">Christmas Day Movie Night</span><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></button></h3>
-        <div class="nt-more" id="n25"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 10</span> · <span class="nw">Friday, December 25</span> · <span class="nw">6:00 PM – 9:00 PM</span></p><p class="nt-sub">How the Grinch Stole Christmas.</p></div></div></div></li>
-      <li class="nt rv wide" data-d="26"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n26"><span class="nt-n">26</span><span class="nt-w">Sat</span><span class="nt-t">Live band performance</span><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></button></h3>
+        <div class="nt-more" id="n12"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 03</span> · <span class="nw">Saturday, December 12</span> · <span class="nw">6:00 PM – 9:00 PM</span></p><p class="nt-sub">Live Orchestra.</p></div></div></div></li>
+      <li class="nt rv wide" data-d="13"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n13"><span class="nt-n">13</span><span class="nt-w">Sun</span><span class="nt-t">Radio Gatsby</span><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></button></h3>
+        <div class="nt-more" id="n13"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 04</span> · <span class="nw">Sunday, December 13</span> · <span class="nw">6:00 PM – 9:00 PM</span></p><p class="nt-sub">Live Jazz Band. Dog-Friendly Festivities.</p></div></div></div></li>
+      <li class="nt rv wide" data-d="17"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n17"><span class="nt-n">17</span><span class="nt-w">Thu</span><span class="nt-t">ODC Dance Company</span><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></button></h3>
+        <div class="nt-more" id="n17"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 05</span> · <span class="nw">Thursday, December 17</span> · <span class="nw">6:00 PM – 9:00 PM</span></p><p class="nt-sub">The Velveteen Rabbit.</p></div></div></div></li>
+      <li class="nt rv wide" data-d="18"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n18"><span class="nt-n">18</span><span class="nt-w">Fri</span><span class="nt-t">Billie Holiday Christmas</span><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></button></h3>
+        <div class="nt-more" id="n18"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 06</span> · <span class="nw">Friday, December 18</span> · <span class="nw">6:00 PM – 9:00 PM</span></p><p class="nt-sub">by Stella Heath.</p></div></div></div></li>
+      <li class="nt rv wide" data-d="19"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n19"><span class="nt-n">19</span><span class="nt-w">Sat</span><span class="nt-t">Cinema Under the Stars: Home Alone</span><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></button></h3>
+        <div class="nt-more" id="n19"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 07</span> · <span class="nw">Saturday, December 19</span> · <span class="nw">6:00 PM – 9:00 PM</span></p><p class="nt-sub">Meet Santa!</p></div></div></div></li>
+      <li class="nt rv wide" data-d="20"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n20"><span class="nt-n">20</span><span class="nt-w">Sun</span><span class="nt-t">SF Playhouse’s Rent</span><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></button></h3>
+        <div class="nt-more" id="n20"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 08</span> · <span class="nw">Sunday, December 20</span> · <span class="nw">6:00 PM – 9:00 PM</span></p><p class="nt-sub">Meet Santa!</p></div></div></div></li>
+      <li class="nt rv wide" data-d="24"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n24"><span class="nt-n">24</span><span class="nt-w">Thu</span><span class="nt-t">Cinema Under the Stars: Elf</span><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></button></h3>
+        <div class="nt-more" id="n24"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 09</span> · <span class="nw">Thursday, December 24</span> · <span class="nw">6:00 PM – 9:00 PM</span></p></div></div></div></li>
+      <li class="nt rv wide" data-d="25"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n25"><span class="nt-n">25</span><span class="nt-w">Fri</span><span class="nt-t">Cinema Under the Stars: How the Grinch Stole Christmas</span><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></button></h3>
+        <div class="nt-more" id="n25"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 10</span> · <span class="nw">Friday, December 25</span> · <span class="nw">6:00 PM – 9:00 PM</span></p></div></div></div></li>
+      <li class="nt rv wide" data-d="26"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n26"><span class="nt-n">26</span><span class="nt-w">Sat</span><span class="nt-t">Mitch Polzak <span class="amp">&amp;</span> The Royal Deuces</span><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></button></h3>
         <div class="nt-more" id="n26"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 11</span> · <span class="nw">Saturday, December 26</span> · <span class="nw">6:00 PM – 9:00 PM</span></p></div></div></div></li>
-      <li class="nt rv wide" data-d="27"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n27"><span class="nt-n">27</span><span class="nt-w">Sun</span><span class="nt-t">Closing Night Ceremony</span><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></button></h3>
-        <div class="nt-more" id="n27"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 12</span> · <span class="nw">Sunday, December 27</span> · <span class="nw">6:00 PM – 9:00 PM</span></p><p class="nt-sub">Special guest performance.</p></div></div></div></li>
+      <li class="nt rv wide" data-d="27"><h3><button class="nt-hd" type="button" aria-expanded="true" aria-controls="n27"><span class="nt-n">27</span><span class="nt-w">Sun</span><span class="nt-t">Rob Garza from Thievery Corp</span><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></button></h3>
+        <div class="nt-more" id="n27"><div><div class="nt-in"><p class="label nt-meta"><span class="nw">Night 12</span> · <span class="nw">Sunday, December 27</span> · <span class="nw">6:00 PM – 9:00 PM</span></p></div></div></div></li>
     </ol>
   </div>
   <p class="sub-note rv">Programming subject to change.</p>
@@ -740,7 +762,7 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
     </div>
     <ul>
       <li class="rv" style="--i:1"><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg>Chalet vendor village</li>
-      <li class="rv" style="--i:2"><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg>Kids movie screenings</li>
+      <li class="rv" style="--i:2"><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg>Live entertainment</li>
       <li class="rv" style="--i:3"><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg>Food trucks &amp; seasonal treats</li>
       <li class="rv" style="--i:4"><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg>Three bars and cafe</li>
       <li class="rv" style="--i:5"><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg>Family fun activations</li>
