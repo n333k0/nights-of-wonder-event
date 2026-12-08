@@ -653,6 +653,93 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
   .pg-act .btn{width:100%}
 }
 .fact span a{color:inherit;text-underline-offset:.2em}
+
+/* ---------- v011 h ---------- */
+/* hero: the whole block sits in the middle of the screen; free admission, dots and press stay at the foot */
+[data-hero="h"] .hero-copy{min-height:100svh;grid-template-rows:minmax(0,1fr) auto;align-items:center;row-gap:1.4rem;padding-top:clamp(6.5rem,14svh,8.5rem);padding-bottom:calc(var(--hem)*2 + clamp(1.3rem,3.2svh,2.4rem))}
+.hx-main{grid-column:1;grid-row:1/3;align-self:center;gap:clamp(.75rem,1.9svh,1.25rem);padding-bottom:clamp(1rem,4svh,3rem)}
+.hx-side{grid-column:2;grid-row:2;align-self:end}
+[data-hero="h"] .hero-cta{gap:clamp(.9rem,1.5vw,1.4rem);margin-top:clamp(.5rem,1.6svh,1.1rem)}
+/* the title: a heavy roman line, then the gold italic line set in behind a short rule */
+.hx-title{font-size:clamp(3rem,6.5vw,6.8rem);line-height:.88;letter-spacing:-.035em;display:grid;gap:.06em;text-wrap:nowrap}
+.hx-title em.ln{display:flex;align-items:center;gap:.26em;font-size:1.08em;line-height:.95;letter-spacing:-.015em}
+.hx-title em::before{content:"";flex:none;width:1.05em;height:.035em;min-height:1px;background:currentColor;opacity:.75;translate:0 .1em}
+.hx-title .wd{display:inline-block;white-space:nowrap}
+.hx-title .ch{display:inline-block}
+.js .hx-title .ch{opacity:0;transform:translateY(.55em) rotate(5deg);filter:blur(8px)}
+.js.ready .hx-title .ch{opacity:1;transform:none;filter:blur(0);transition:transform 1.15s var(--ease),opacity .7s ease,filter .9s ease;transition-delay:calc(.5s + var(--c)*32ms)}
+.js .hx-title em::before{scale:0 1;transform-origin:0 50%}
+.js.ready .hx-title em::before{scale:1 1;transition:scale 1s var(--ease) .95s}
+.still .hx-title .ch,.reduced .hx-title .ch{opacity:1;transform:none;filter:none;transition:none}
+.still .hx-title em::before,.reduced .hx-title em::before{scale:1 1}
+@media (max-width:1100px){.hx-main{grid-row:1}.hx-side{grid-column:1;grid-row:2}}
+@media (max-width:620px){
+  [data-hero="h"] .hero-copy{row-gap:1rem}
+  .hx-main{padding-bottom:0}
+  .hx-title{font-size:clamp(2.6rem,12.4vw,3.5rem)}
+  .hx-title em::before{display:none}
+  [data-hero="h"] .hero-cta{gap:.7rem}
+}
+
+/* calendar: the main page's colour blocks, deep and cream squares in a checkerboard */
+.pg-grid,.pg-grid>*{border:0}
+.pg-off{background:none;color:rgba(246,238,221,.26)}
+.pg-day{background:var(--deep);gap:.5rem}
+.pg-day.c{background:var(--cream);color:var(--ink)}
+.pg-day .pg-n{font-family:var(--serif);font-weight:900;font-size:clamp(1.9rem,2.7vw,2.9rem);line-height:.8;letter-spacing:-.03em}
+.pg-day.c .pg-n,.pg-day.c .pg-it small{color:var(--burg)}
+.pg-sg{position:absolute;right:clamp(.6rem,.9vw,.9rem);bottom:clamp(.6rem,.9vw,.9rem);width:1rem;height:1rem;color:var(--gold);transition:rotate .6s var(--ease),color .3s}
+.pg-day.c .pg-sg{color:var(--burg)}
+.pg-day[aria-pressed="true"]{background:var(--burg);color:var(--cream)}
+.pg-day[aria-pressed="true"] .pg-n,.pg-day[aria-pressed="true"] .pg-sg,.pg-day[aria-pressed="true"] .pg-it small{color:var(--gold)}
+@media (hover:hover){
+  .pg-day:hover,.pg-day.c:hover{background:var(--gold);color:var(--deep)}
+  .pg-day:hover .pg-n,.pg-day:hover .pg-sg,.pg-day:hover .pg-it small{color:var(--burg)}
+  .pg-day:hover .pg-sg{rotate:90deg}
+}
+.pg-cal-label{color:var(--gold);margin-bottom:-.6rem}
+
+/* the list of nights sits on top: a pointer over a night fills its row with gold and a photo follows */
+.pg-lineup{margin-bottom:clamp(3.4rem,7vw,7rem)}
+.pg-lineup .pg-list{display:block}
+.pg-lineup .pg-row{isolation:isolate}
+.pg-lineup .pg-row::before{content:"";position:absolute;inset:0 calc(var(--g)*-.35);z-index:-1;background:var(--gold);transform:scaleY(0);transform-origin:50% 100%;transition:transform .55s var(--ease)}
+.pg-lineup .pg-what{transition:translate .6s var(--ease)}
+.pg-lineup .pg-when span{transition:color .3s}
+@media (hover:hover) and (pointer:fine){
+  .pg-lineup .pg-row:hover::before{transform:none;transform-origin:50% 0}
+  .pg-lineup .pg-row:hover{color:var(--deep)}
+  .pg-lineup .pg-row:hover .pg-it b{color:var(--deep)}
+  .pg-lineup .pg-row:hover .pg-when b,.pg-lineup .pg-row:hover .pg-it small{color:var(--burg)}
+  .pg-lineup .pg-row:hover .pg-what{translate:1.4rem 0}
+  .pg-lineup .pg-row:hover .pg-save{border-color:rgba(20,40,38,.5);color:var(--deep)}
+  .pg-lineup .pg-row:hover .pg-save:hover{background:var(--deep);border-color:var(--deep);color:var(--gold)}
+}
+.pg-float{position:fixed;left:0;top:0;z-index:70;width:clamp(15rem,19vw,20rem);aspect-ratio:5/4;padding:.4rem;background:var(--cream);pointer-events:none;clip-path:inset(50% 50% 50% 50%);transition:clip-path .55s var(--ease);will-change:transform;box-shadow:0 1.6rem 3rem rgba(6,22,18,.35)}
+.pg-float.on{clip-path:inset(0 0 0 0)}
+.pg-float img{position:absolute;inset:.4rem;width:calc(100% - .8rem);height:calc(100% - .8rem);object-fit:cover;opacity:0;scale:1.2;transition:opacity .4s ease,scale 1.1s var(--ease)}
+.pg-float img.on{opacity:1;scale:1}
+
+/* f.html's running RSVP band crowns the footer */
+.rsvp-band{grid-column:1/-1;position:relative;isolation:isolate;display:block;overflow:hidden;margin:calc(-1*clamp(3.4rem,7vw,7rem)) calc(var(--g)*-1) clamp(.6rem,2vw,2rem);padding:.16em 0 .2em;background:var(--gold);color:var(--deep);text-decoration:none;font-family:var(--serif);font-weight:900;font-size:clamp(3rem,9.6vw,12rem);line-height:1.02;letter-spacing:-.02em;transition:color .3s}
+.rsvp-band::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--burg);transform:translateY(101%);transition:transform .5s var(--ease)}
+.rsvp-band:hover{color:var(--cream)}
+.rsvp-band:hover::before{transform:none}
+.rb-t{display:flex;width:max-content;will-change:transform;transition:scale .15s ease-out}
+.rb-s{display:flex;align-items:center;flex:none;gap:.3em;padding-right:.3em;white-space:nowrap}
+.rsvp-band .sign{width:.4em;height:.4em;color:var(--burg);transition:rotate .9s var(--ease),color .3s}
+.rsvp-band:hover .sign{color:var(--gold);rotate:180deg}
+.rsvp-band:active .rb-t{scale:.97}
+.rsvp-band:focus-visible{outline:3px solid var(--cream);outline-offset:-6px}
+
+/* a star trails the pointer (desktop only): gold on dark ground, burgundy on light */
+.cur,.cur-t{position:fixed;left:0;top:0;z-index:140;pointer-events:none;width:1.45rem;height:1.45rem;margin:-.72rem 0 0 -.72rem;color:var(--gold);will-change:transform}
+.cur svg,.cur-t svg{width:100%;height:100%;display:block}
+.cur svg{scale:0;transition:scale .35s var(--pop,cubic-bezier(.34,1.56,.64,1))}
+.cur.on svg{scale:1}
+.cur.on.big svg{scale:2.1}
+.cur.dk,.cur-t.dk{color:var(--burg)}
+.cur-t{opacity:0}
 </style>
 </head>
 <body>
@@ -721,7 +808,7 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
       <div class="hx-main">
         <p class="label hin">December 10–27, 2026 · San Francisco</p>
         <p class="hx-brand hin" style="--i:1"><img class="wordmark" src="assets/wordmark-gold.webp" width="1216" height="593" alt="Nights of Wonder"><span>Pyramid of Light</span></p>
-        <h1 class="hx-title hin" style="--i:2"><span class="ln">Twelve nights.</span> <em class="ln">So much wonder.</em></h1>
+        <h1 class="hx-title"><span class="ln">Twelve nights.</span> <em class="ln">So much wonder.</em></h1>
         <p class="hx-meta hin" style="--i:3">Thursday–Sunday · 6 - 9 pm nightly<br>Transamerica Pyramid Center Redwood Park</p>
         <div class="hero-cta hin" style="--i:4">
           <a class="btn gold" href="https://nightsofwonder.rasa.fyi/pyramid-of-lights/nowweb" target="_blank" rel="noopener">RSVP to attend <svg class="ar up" aria-hidden="true"><use href="#a-up"/></svg></a>
@@ -793,18 +880,19 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
     <p class="label rv">Programming calendar</p>
     <h2 class="h2" data-split><span class="ln">December 2026</span></h2>
     <p class="lede rv">6 - 9 pm / nightly · Thursday–Sunday · Transamerica Pyramid Center Redwood Park</p>
-    <div class="seg rv" data-v="cal" role="group" aria-label="Show the programming as">
-      <button type="button" data-v="cal" aria-pressed="true">Calendar</button><button type="button" data-v="list" aria-pressed="false">List</button>
-    </div>
+  </div>
+  <div class="pg-lineup">
+    <ol class="pg-list"><li class="pg-row rv" data-d="10" data-img="assets/photo-fountain.webp" style="--i:0"><p class="pg-when"><b>Thu</b><span>Dec 10</span></p><p class="pg-what"><span class="pg-it"><b>Opening Ceremony</b><span>Tree &amp; Menorah Lighting</span><span>One Found Sound Live Orchestra</span></span></p><button type="button" class="pg-save" data-ics="10" aria-label="Save Thursday, December 10 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="11" data-img="assets/photo-stage.webp" style="--i:1"><p class="pg-when"><b>Fri</b><span>Dec 11</span></p><p class="pg-what"><span class="pg-it"><b>Christmas Carols</b><span>Community Music Center</span></span></p><button type="button" class="pg-save" data-ics="11" aria-label="Save Friday, December 11 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="12" data-img="assets/photo-plaza.webp" style="--i:2"><p class="pg-when"><b>Sat</b><span>Dec 12</span></p><p class="pg-what"><span class="pg-it"><b>SF Philharmonic</b><span>Live Orchestra</span></span></p><button type="button" class="pg-save" data-ics="12" aria-label="Save Saturday, December 12 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="13" data-img="assets/photo-chalets.webp" style="--i:3"><p class="pg-when"><b>Sun</b><span>Dec 13</span></p><p class="pg-what"><span class="pg-it"><b>Radio Gatsby</b><span>Live Jazz Band</span></span><span class="pg-it"><b>Dog-Friendly Festivities</b></span></p><button type="button" class="pg-save" data-ics="13" aria-label="Save Sunday, December 13 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="17" data-img="assets/photo-stage.webp" style="--i:0"><p class="pg-when"><b>Thu</b><span>Dec 17</span></p><p class="pg-what"><span class="pg-it"><b>ODC Dance Company</b><span>The Velveteen Rabbit</span></span></p><button type="button" class="pg-save" data-ics="17" aria-label="Save Thursday, December 17 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="18" data-img="assets/photo-fountain.webp" style="--i:1"><p class="pg-when"><b>Fri</b><span>Dec 18</span></p><p class="pg-what"><span class="pg-it"><b>Billie Holiday Christmas</b><span>by Stella Heath</span></span></p><button type="button" class="pg-save" data-ics="18" aria-label="Save Friday, December 18 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="19" data-img="assets/photo-chalets.webp" style="--i:2"><p class="pg-when"><b>Sat</b><span>Dec 19</span></p><p class="pg-what"><span class="pg-it"><b>Meet Santa!</b></span><span class="pg-it"><small>Cinema Under the Stars:</small><b>Home Alone</b></span></p><button type="button" class="pg-save" data-ics="19" aria-label="Save Saturday, December 19 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="20" data-img="assets/photo-plaza.webp" style="--i:3"><p class="pg-when"><b>Sun</b><span>Dec 20</span></p><p class="pg-what"><span class="pg-it"><b>Meet Santa!</b></span><span class="pg-it"><b>SF Playhouse’s Rent</b></span></p><button type="button" class="pg-save" data-ics="20" aria-label="Save Sunday, December 20 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="24" data-img="assets/photo-fountain.webp" style="--i:0"><p class="pg-when"><b>Thu</b><span>Dec 24</span></p><p class="pg-what"><span class="pg-it"><small>Cinema Under the Stars:</small><b>Elf</b></span></p><button type="button" class="pg-save" data-ics="24" aria-label="Save Thursday, December 24 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="25" data-img="assets/photo-plaza.webp" style="--i:1"><p class="pg-when"><b>Fri</b><span>Dec 25</span></p><p class="pg-what"><span class="pg-it"><small>Cinema Under the Stars:</small><b>How the Grinch Stole Christmas</b></span></p><button type="button" class="pg-save" data-ics="25" aria-label="Save Friday, December 25 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="26" data-img="assets/photo-stage.webp" style="--i:2"><p class="pg-when"><b>Sat</b><span>Dec 26</span></p><p class="pg-what"><span class="pg-it"><b>Mitch Polzak</b><span>&amp; The Royal Deuces</span></span></p><button type="button" class="pg-save" data-ics="26" aria-label="Save Saturday, December 26 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="27" data-img="assets/photo-chalets.webp" style="--i:3"><p class="pg-when"><b>Sun</b><span>Dec 27</span></p><p class="pg-what"><span class="pg-it"><b>Rob Garza</b><span>from Thievery Corp</span></span></p><button type="button" class="pg-save" data-ics="27" aria-label="Save Sunday, December 27 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li></ol>
   </div>
   <div class="pg" data-view="cal">
     <aside class="pg-card rv">
       <h3>Nightly Entertainment <span class="amp">&amp;</span> Holiday Fun!</h3>
       <ul><li><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg>Chalet vendor village</li><li><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg>Live entertainment</li><li><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg>Food trucks &amp; seasonal treats</li><li><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg>Three bars and cafe</li><li><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg>Family fun activations</li><li><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg>Festive photo booths</li><li><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg>....and Music all night long</li></ul>
     </aside>
+    <p class="label pg-cal-label rv">Calendar</p>
     <div class="pg-cal">
       <div class="pg-dow label" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
-      <div class="pg-grid"><span class="pg-off" aria-hidden="true"><span class="pg-n">7</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">8</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">9</span></span><button type="button" class="pg-day rv" data-d="10" style="--i:0" aria-label="Thursday, December 10: Opening Ceremony Tree &amp; Menorah Lighting One Found Sound Live Orchestra"><span class="pg-n">10</span><span class="pg-what"><span class="pg-it"><b>Opening Ceremony</b><span>Tree &amp; Menorah Lighting</span><span>One Found Sound Live Orchestra</span></span></span></button><button type="button" class="pg-day rv" data-d="11" style="--i:1" aria-label="Friday, December 11: Christmas Carols Community Music Center"><span class="pg-n">11</span><span class="pg-what"><span class="pg-it"><b>Christmas Carols</b><span>Community Music Center</span></span></span></button><button type="button" class="pg-day rv" data-d="12" style="--i:2" aria-label="Saturday, December 12: SF Philharmonic Live Orchestra"><span class="pg-n">12</span><span class="pg-what"><span class="pg-it"><b>SF Philharmonic</b><span>Live Orchestra</span></span></span></button><button type="button" class="pg-day rv" data-d="13" style="--i:3" aria-label="Sunday, December 13: Radio Gatsby Live Jazz Band · Dog-Friendly Festivities"><span class="pg-n">13</span><span class="pg-what"><span class="pg-it"><b>Radio Gatsby</b><span>Live Jazz Band</span></span><span class="pg-it"><b>Dog-Friendly Festivities</b></span></span></button><span class="pg-off" aria-hidden="true"><span class="pg-n">14</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">15</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">16</span></span><button type="button" class="pg-day rv" data-d="17" style="--i:0" aria-label="Thursday, December 17: ODC Dance Company The Velveteen Rabbit"><span class="pg-n">17</span><span class="pg-what"><span class="pg-it"><b>ODC Dance Company</b><span>The Velveteen Rabbit</span></span></span></button><button type="button" class="pg-day rv" data-d="18" style="--i:1" aria-label="Friday, December 18: Billie Holiday Christmas by Stella Heath"><span class="pg-n">18</span><span class="pg-what"><span class="pg-it"><b>Billie Holiday Christmas</b><span>by Stella Heath</span></span></span></button><button type="button" class="pg-day rv" data-d="19" style="--i:2" aria-label="Saturday, December 19: Meet Santa! · Cinema Under the Stars: Home Alone"><span class="pg-n">19</span><span class="pg-what"><span class="pg-it"><b>Meet Santa!</b></span><span class="pg-it"><small>Cinema Under the Stars:</small><b>Home Alone</b></span></span></button><button type="button" class="pg-day rv" data-d="20" style="--i:3" aria-label="Sunday, December 20: Meet Santa! · SF Playhouse’s Rent"><span class="pg-n">20</span><span class="pg-what"><span class="pg-it"><b>Meet Santa!</b></span><span class="pg-it"><b>SF Playhouse’s Rent</b></span></span></button><span class="pg-off" aria-hidden="true"><span class="pg-n">21</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">22</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">23</span></span><button type="button" class="pg-day rv" data-d="24" style="--i:0" aria-label="Thursday, December 24: Cinema Under the Stars: Elf"><span class="pg-n">24</span><span class="pg-what"><span class="pg-it"><small>Cinema Under the Stars:</small><b>Elf</b></span></span></button><button type="button" class="pg-day rv" data-d="25" style="--i:1" aria-label="Friday, December 25: Cinema Under the Stars: How the Grinch Stole Christmas"><span class="pg-n">25</span><span class="pg-what"><span class="pg-it"><small>Cinema Under the Stars:</small><b>How the Grinch Stole Christmas</b></span></span></button><button type="button" class="pg-day rv" data-d="26" style="--i:2" aria-label="Saturday, December 26: Mitch Polzak &amp; The Royal Deuces"><span class="pg-n">26</span><span class="pg-what"><span class="pg-it"><b>Mitch Polzak</b><span>&amp; The Royal Deuces</span></span></span></button><button type="button" class="pg-day rv" data-d="27" style="--i:3" aria-label="Sunday, December 27: Rob Garza from Thievery Corp"><span class="pg-n">27</span><span class="pg-what"><span class="pg-it"><b>Rob Garza</b><span>from Thievery Corp</span></span></span></button><span class="pg-off" aria-hidden="true"><span class="pg-n">28</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">29</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">30</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">31</span></span><span class="pg-off pg-x" aria-hidden="true"></span><span class="pg-off pg-x" aria-hidden="true"></span><span class="pg-off pg-x" aria-hidden="true"></span></div>
+      <div class="pg-grid"><span class="pg-off" aria-hidden="true"><span class="pg-n">7</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">8</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">9</span></span><button type="button" class="pg-day c rv" data-d="10" style="--i:0" aria-label="Thursday, December 10: Opening Ceremony Tree &amp; Menorah Lighting One Found Sound Live Orchestra"><span class="pg-n">10</span><svg class="pg-sg" aria-hidden="true"><use href="#s-star"/></svg><span class="pg-what"><span class="pg-it"><b>Opening Ceremony</b><span>Tree &amp; Menorah Lighting</span><span>One Found Sound Live Orchestra</span></span></span></button><button type="button" class="pg-day rv" data-d="11" style="--i:1" aria-label="Friday, December 11: Christmas Carols Community Music Center"><span class="pg-n">11</span><svg class="pg-sg" aria-hidden="true"><use href="#s-moon"/></svg><span class="pg-what"><span class="pg-it"><b>Christmas Carols</b><span>Community Music Center</span></span></span></button><button type="button" class="pg-day c rv" data-d="12" style="--i:2" aria-label="Saturday, December 12: SF Philharmonic Live Orchestra"><span class="pg-n">12</span><svg class="pg-sg" aria-hidden="true"><use href="#s-tree"/></svg><span class="pg-what"><span class="pg-it"><b>SF Philharmonic</b><span>Live Orchestra</span></span></span></button><button type="button" class="pg-day rv" data-d="13" style="--i:3" aria-label="Sunday, December 13: Radio Gatsby Live Jazz Band · Dog-Friendly Festivities"><span class="pg-n">13</span><svg class="pg-sg" aria-hidden="true"><use href="#s-cane"/></svg><span class="pg-what"><span class="pg-it"><b>Radio Gatsby</b><span>Live Jazz Band</span></span><span class="pg-it"><b>Dog-Friendly Festivities</b></span></span></button><span class="pg-off" aria-hidden="true"><span class="pg-n">14</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">15</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">16</span></span><button type="button" class="pg-day rv" data-d="17" style="--i:0" aria-label="Thursday, December 17: ODC Dance Company The Velveteen Rabbit"><span class="pg-n">17</span><svg class="pg-sg" aria-hidden="true"><use href="#s-star"/></svg><span class="pg-what"><span class="pg-it"><b>ODC Dance Company</b><span>The Velveteen Rabbit</span></span></span></button><button type="button" class="pg-day c rv" data-d="18" style="--i:1" aria-label="Friday, December 18: Billie Holiday Christmas by Stella Heath"><span class="pg-n">18</span><svg class="pg-sg" aria-hidden="true"><use href="#s-moon"/></svg><span class="pg-what"><span class="pg-it"><b>Billie Holiday Christmas</b><span>by Stella Heath</span></span></span></button><button type="button" class="pg-day rv" data-d="19" style="--i:2" aria-label="Saturday, December 19: Meet Santa! · Cinema Under the Stars: Home Alone"><span class="pg-n">19</span><svg class="pg-sg" aria-hidden="true"><use href="#s-tree"/></svg><span class="pg-what"><span class="pg-it"><b>Meet Santa!</b></span><span class="pg-it"><small>Cinema Under the Stars:</small><b>Home Alone</b></span></span></button><button type="button" class="pg-day c rv" data-d="20" style="--i:3" aria-label="Sunday, December 20: Meet Santa! · SF Playhouse’s Rent"><span class="pg-n">20</span><svg class="pg-sg" aria-hidden="true"><use href="#s-cane"/></svg><span class="pg-what"><span class="pg-it"><b>Meet Santa!</b></span><span class="pg-it"><b>SF Playhouse’s Rent</b></span></span></button><span class="pg-off" aria-hidden="true"><span class="pg-n">21</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">22</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">23</span></span><button type="button" class="pg-day c rv" data-d="24" style="--i:0" aria-label="Thursday, December 24: Cinema Under the Stars: Elf"><span class="pg-n">24</span><svg class="pg-sg" aria-hidden="true"><use href="#s-star"/></svg><span class="pg-what"><span class="pg-it"><small>Cinema Under the Stars:</small><b>Elf</b></span></span></button><button type="button" class="pg-day rv" data-d="25" style="--i:1" aria-label="Friday, December 25: Cinema Under the Stars: How the Grinch Stole Christmas"><span class="pg-n">25</span><svg class="pg-sg" aria-hidden="true"><use href="#s-moon"/></svg><span class="pg-what"><span class="pg-it"><small>Cinema Under the Stars:</small><b>How the Grinch Stole Christmas</b></span></span></button><button type="button" class="pg-day c rv" data-d="26" style="--i:2" aria-label="Saturday, December 26: Mitch Polzak &amp; The Royal Deuces"><span class="pg-n">26</span><svg class="pg-sg" aria-hidden="true"><use href="#s-tree"/></svg><span class="pg-what"><span class="pg-it"><b>Mitch Polzak</b><span>&amp; The Royal Deuces</span></span></span></button><button type="button" class="pg-day rv" data-d="27" style="--i:3" aria-label="Sunday, December 27: Rob Garza from Thievery Corp"><span class="pg-n">27</span><svg class="pg-sg" aria-hidden="true"><use href="#s-cane"/></svg><span class="pg-what"><span class="pg-it"><b>Rob Garza</b><span>from Thievery Corp</span></span></span></button><span class="pg-off" aria-hidden="true"><span class="pg-n">28</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">29</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">30</span></span><span class="pg-off" aria-hidden="true"><span class="pg-n">31</span></span><span class="pg-off pg-x" aria-hidden="true"></span><span class="pg-off pg-x" aria-hidden="true"></span><span class="pg-off pg-x" aria-hidden="true"></span></div>
       <div class="pg-detail" aria-live="polite">
         <div class="pg-detail-in">
           <p class="label" data-when>Thu · December 10</p>
@@ -816,7 +904,6 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
         </div>
       </div>
     </div>
-    <ol class="pg-list"><li class="pg-row rv" data-d="10" style="--i:0"><p class="pg-when"><b>Thu</b><span>Dec 10</span></p><p class="pg-what"><span class="pg-it"><b>Opening Ceremony</b><span>Tree &amp; Menorah Lighting</span><span>One Found Sound Live Orchestra</span></span></p><button type="button" class="pg-save" data-ics="10" aria-label="Save Thursday, December 10 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="11" style="--i:1"><p class="pg-when"><b>Fri</b><span>Dec 11</span></p><p class="pg-what"><span class="pg-it"><b>Christmas Carols</b><span>Community Music Center</span></span></p><button type="button" class="pg-save" data-ics="11" aria-label="Save Friday, December 11 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="12" style="--i:2"><p class="pg-when"><b>Sat</b><span>Dec 12</span></p><p class="pg-what"><span class="pg-it"><b>SF Philharmonic</b><span>Live Orchestra</span></span></p><button type="button" class="pg-save" data-ics="12" aria-label="Save Saturday, December 12 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="13" style="--i:3"><p class="pg-when"><b>Sun</b><span>Dec 13</span></p><p class="pg-what"><span class="pg-it"><b>Radio Gatsby</b><span>Live Jazz Band</span></span><span class="pg-it"><b>Dog-Friendly Festivities</b></span></p><button type="button" class="pg-save" data-ics="13" aria-label="Save Sunday, December 13 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="17" style="--i:0"><p class="pg-when"><b>Thu</b><span>Dec 17</span></p><p class="pg-what"><span class="pg-it"><b>ODC Dance Company</b><span>The Velveteen Rabbit</span></span></p><button type="button" class="pg-save" data-ics="17" aria-label="Save Thursday, December 17 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="18" style="--i:1"><p class="pg-when"><b>Fri</b><span>Dec 18</span></p><p class="pg-what"><span class="pg-it"><b>Billie Holiday Christmas</b><span>by Stella Heath</span></span></p><button type="button" class="pg-save" data-ics="18" aria-label="Save Friday, December 18 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="19" style="--i:2"><p class="pg-when"><b>Sat</b><span>Dec 19</span></p><p class="pg-what"><span class="pg-it"><b>Meet Santa!</b></span><span class="pg-it"><small>Cinema Under the Stars:</small><b>Home Alone</b></span></p><button type="button" class="pg-save" data-ics="19" aria-label="Save Saturday, December 19 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="20" style="--i:3"><p class="pg-when"><b>Sun</b><span>Dec 20</span></p><p class="pg-what"><span class="pg-it"><b>Meet Santa!</b></span><span class="pg-it"><b>SF Playhouse’s Rent</b></span></p><button type="button" class="pg-save" data-ics="20" aria-label="Save Sunday, December 20 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="24" style="--i:0"><p class="pg-when"><b>Thu</b><span>Dec 24</span></p><p class="pg-what"><span class="pg-it"><small>Cinema Under the Stars:</small><b>Elf</b></span></p><button type="button" class="pg-save" data-ics="24" aria-label="Save Thursday, December 24 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="25" style="--i:1"><p class="pg-when"><b>Fri</b><span>Dec 25</span></p><p class="pg-what"><span class="pg-it"><small>Cinema Under the Stars:</small><b>How the Grinch Stole Christmas</b></span></p><button type="button" class="pg-save" data-ics="25" aria-label="Save Friday, December 25 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="26" style="--i:2"><p class="pg-when"><b>Sat</b><span>Dec 26</span></p><p class="pg-what"><span class="pg-it"><b>Mitch Polzak</b><span>&amp; The Royal Deuces</span></span></p><button type="button" class="pg-save" data-ics="26" aria-label="Save Saturday, December 26 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li><li class="pg-row rv" data-d="27" style="--i:3"><p class="pg-when"><b>Sun</b><span>Dec 27</span></p><p class="pg-what"><span class="pg-it"><b>Rob Garza</b><span>from Thievery Corp</span></span></p><button type="button" class="pg-save" data-ics="27" aria-label="Save Sunday, December 27 to calendar"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 3v3M17 3v3M4 9h16M5 5h14v15H5z M12 12v6M9 15h6"/></svg>Save to calendar</button></li></ol>
     <p class="sub-note rv">Programming subject to change.</p>
   </div>
 </section>
@@ -918,6 +1005,7 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
 </main>
 
 <footer class="foot">
+  <a class="rsvp-band" href="https://nightsofwonder.rasa.fyi/pyramid-of-lights/nowweb" target="_blank" rel="noopener" aria-label="RSVP to attend"><span class="rb-t" aria-hidden="true"><span class="rb-s">RSVP to attend <svg class="sign"><use href="#s-star"/></svg> Free admission <svg class="sign"><use href="#s-tree"/></svg> December 10–27 <svg class="sign"><use href="#s-moon"/></svg></span><span class="rb-s">RSVP to attend <svg class="sign"><use href="#s-star"/></svg> Free admission <svg class="sign"><use href="#s-tree"/></svg> December 10–27 <svg class="sign"><use href="#s-moon"/></svg></span></span></a>
   <div class="foot-brand">
     <img src="assets/wordmark-gold-sm.webp" width="480" height="234" alt="Nights of Wonder" loading="lazy" decoding="async">
     <p class="label">Pyramid of Light</p>
@@ -959,6 +1047,20 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
       } else if(n.nodeType===1){ split(n); }
     });
   }
+  (function(){
+    var h=$('.hx-title'); if(!h) return; var c=0;
+    h.setAttribute('aria-label',h.textContent.replace(/\s+/g,' ').trim());
+    $$('.ln',h).forEach(function(ln){
+      var words=ln.textContent.trim().split(/\s+/); ln.textContent=''; ln.setAttribute('aria-hidden','true');
+      words.forEach(function(w,wi){
+        if(wi) ln.appendChild(d.createTextNode(' '));
+        var wd=d.createElement('span'); wd.className='wd';
+        w.split('').forEach(function(ch){ var e=d.createElement('span'); e.className='ch'; e.style.setProperty('--c',c++); e.textContent=ch; wd.appendChild(e); });
+        ln.appendChild(wd);
+      });
+      c+=4;
+    });
+  })();
   $$('[data-split]').forEach(function(h){ wi=0; h.setAttribute('aria-label',h.textContent.replace(/\s+/g,' ').trim()); split(h); });
 
   /* ---- loading ---- */
@@ -1022,6 +1124,8 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
   }
 
   /* ---- marquee: repeats to cover any width, drifts, and picks up speed from the scroll ---- */
+  var rbT=$('.rb-t'), rbx=0, rbOn=false;
+  if(rbT&&'IntersectionObserver' in window) new IntersectionObserver(function(es){ rbOn=es[0].isIntersecting; }).observe(rbT.parentNode);
   var track=$('.mq-track'), set=$('.mq-set'), setW=0, mx=0, vel=0, lastY=scrollY, lastT=0;
   function mqBuild(){
     setW=set.getBoundingClientRect().width; if(!setW) return;
@@ -1033,6 +1137,7 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
     var y=scrollY, dy=y-lastY; lastY=y;
     vel+=(clamp(Math.abs(dy),0,80)*.9-vel)*.08;
     if(setW&&!reduced&&!still){ mx-=(.045+vel*.012)*dt; if(mx<-setW) mx+=setW; track.style.transform='translate3d('+mx.toFixed(1)+'px,0,0)'; }
+    if(rbT&&!reduced&&!still&&rbOn){ var rw=rbT.firstElementChild.offsetWidth; if(rw){ rbx-=(.11+vel*.02)*dt; if(rbx<-rw) rbx+=rw; rbT.style.transform='translate3d('+rbx.toFixed(1)+'px,0,0) skewX('+(-clamp(vel*.09,0,7)).toFixed(2)+'deg)'; } }
     requestAnimationFrame(tick);
   }
 
@@ -1081,19 +1186,9 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
   }
 
   /* ---- programming: calendar or list, a night's detail, save to calendar ---- */
-  var seg=$('.seg'), pg=$('.pg'), det=$('.pg-detail'), dWhen=$('[data-when]',det), dWhat=$('[data-what]',det), dIcs=$('[data-ics]',det);
+  var pg=$('.pg'), det=$('.pg-detail'), dWhen=$('[data-when]',det), dWhat=$('[data-what]',det), dIcs=$('[data-ics]',det);
   var WDN={Thu:'Thu',Fri:'Fri',Sat:'Sat',Sun:'Sun'}, NIGHT={};
   $$('.pg-row').forEach(function(r){ NIGHT[r.dataset.d]={wd:$('.pg-when b',r).textContent,what:$('.pg-what',r).innerHTML,text:Array.prototype.map.call($$('.pg-it',r),function(it){ return Array.prototype.map.call(it.children,function(c){ return c.textContent; }).join(' '); }).join(' · ')}; });
-  function setView(v){
-    seg.dataset.v=v; pg.dataset.view=v;
-    $$('button',seg).forEach(function(b){ b.setAttribute('aria-pressed',b.dataset.v===v); });
-  }
-  seg.addEventListener('click',function(e){
-    var b=e.target.closest('button'); if(!b||b.dataset.v===pg.dataset.view) return;
-    setView(b.dataset.v);
-    if(!still&&!reduced){ var els=$$(b.dataset.v==='list'?'.pg-row':'.pg-day'); els.forEach(function(n,i){ clearTimeout(n._t); n.style.transition='none'; n.classList.add('rv'); n.classList.remove('in'); n.style.setProperty('--i',i*.5); }); void pg.offsetWidth; els.forEach(function(n){ n.style.transition=''; show(n); }); }
-  });
-  if(innerWidth<=620) setView('list');
   function pick(day,anim){
     var n=NIGHT[day]; if(!n) return;
     $$('.pg-day').forEach(function(b){ b.setAttribute('aria-pressed',b.dataset.d==day); });
@@ -1126,6 +1221,59 @@ body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;op
     $$('.pg-day[data-d="'+day+'"],.pg-row[data-d="'+day+'"]').forEach(function(h){ var c=d.createElement('span'); c.className='pg-chip'; c.textContent=txt; h.appendChild(c); });
     pick(day);
   })();
+
+  /* ---- the list: a photo follows the pointer and changes with the night ---- */
+  var fine=window.matchMedia&&matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var lineup=$('.pg-lineup .pg-list');
+  if(fine&&!reduced&&!still&&lineup){
+    var fl=d.createElement('div'); fl.className='pg-float'; fl.setAttribute('aria-hidden','true');
+    var fimg={}, fcur=null;
+    $$('.pg-row[data-img]',lineup).forEach(function(r){ var u=r.dataset.img; if(fimg[u]) return; var im=new Image(); im.alt=''; im.decoding='async'; im.src=u; fl.appendChild(im); fimg[u]=im; });
+    d.body.appendChild(fl);
+    var fx=0, fy=0, ftx=0, fty=0, frot=0, fon=false, frun=false;
+    function faim(e){ var w=fl.offsetWidth, h=fl.offsetHeight, x=e.clientX+42; if(x+w>innerWidth-16) x=e.clientX-42-w; ftx=x; fty=clamp(e.clientY-h*.5,12,innerHeight-h-12); }
+    function ftick(){
+      fx+=(ftx-fx)*.15; fy+=(fty-fy)*.15; frot+=(clamp((ftx-fx)*.045,-7,7)-frot)*.14;
+      fl.style.transform='translate3d('+fx.toFixed(1)+'px,'+fy.toFixed(1)+'px,0) rotate('+frot.toFixed(2)+'deg)';
+      if(fon||Math.abs(ftx-fx)>.4||Math.abs(frot)>.04) requestAnimationFrame(ftick); else frun=false;
+    }
+    lineup.addEventListener('pointermove',function(e){
+      if(e.pointerType!=='mouse') return; faim(e);
+      if(!fon){ fon=true; if(!frun){ fx=ftx; fy=fty; } fl.classList.add('on'); }
+      var r=e.target.closest('.pg-row'), u=r&&r.dataset.img;
+      if(u&&u!==fcur){ if(fcur) fimg[fcur].classList.remove('on'); fimg[u].classList.add('on'); fcur=u; }
+      if(!frun){ frun=true; requestAnimationFrame(ftick); }
+    });
+    lineup.addEventListener('pointerleave',function(){ fon=false; fl.classList.remove('on'); });
+    addEventListener('scroll',function(){ if(fon&&!lineup.matches(':hover')){ fon=false; fl.classList.remove('on'); } },{passive:true});
+  }
+
+  /* ---- a star trails the pointer and turns burgundy over light ground (desktop only) ---- */
+  if(fine&&!reduced&&!still){
+    var star='<svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 1c.9 6.5 4.5 10.1 11 11-6.5.9-10.1 4.5-11 11-.9-6.5-4.5-10.1-11-11 6.5-.9 10.1-4.5 11-11z"/></svg>';
+    var cur=d.createElement('div'); cur.className='cur'; cur.setAttribute('aria-hidden','true'); cur.innerHTML=star; d.body.appendChild(cur);
+    var pool=[], pi=0;
+    for(var q=0;q<14;q++){ var tr=d.createElement('div'); tr.className='cur-t'; tr.setAttribute('aria-hidden','true'); tr.innerHTML=star; d.body.appendChild(tr); pool.push(tr); }
+    var ccx=0, ccy=0, ctx2=0, cty=0, crot=0, ctr=0, clx=0, cly=0, cacc=0, cseen=false, crun=false;
+    var DK='.on-paper,.btn.gold,.hdr-cta,.pg-day,.pg-card,.pg-lineup .pg-row,.fact';
+    function ctick(){
+      ccx+=(ctx2-ccx)*.2; ccy+=(cty-ccy)*.2; crot+=(ctr-crot)*.08;
+      cur.style.transform='translate3d('+ccx.toFixed(1)+'px,'+ccy.toFixed(1)+'px,0) rotate('+crot.toFixed(1)+'deg)';
+      if(Math.abs(ctx2-ccx)>.3||Math.abs(cty-ccy)>.3||Math.abs(ctr-crot)>.3) requestAnimationFrame(ctick); else crun=false;
+    }
+    addEventListener('pointermove',function(e){
+      if(e.pointerType&&e.pointerType!=='mouse') return;
+      var x=e.clientX+15, y=e.clientY+17;
+      if(!cseen){ cseen=true; ccx=x; ccy=y; clx=x; cly=y; cur.classList.add('on'); }
+      var dx=x-clx, dy=y-cly; clx=x; cly=y; cacc+=Math.sqrt(dx*dx+dy*dy); ctr+=dx*.8; ctx2=x; cty=y;
+      var tg=e.target&&e.target.closest?e.target:null, dk=!!(tg&&tg.closest(DK)), hot=!!(tg&&tg.closest('a,button'));
+      cur.classList.toggle('dk',dk); cur.classList.toggle('big',hot);
+      if(cacc>58){ cacc=0; var t=pool[pi++%pool.length]; t.classList.toggle('dk',dk);
+        t.animate([{opacity:1,transform:'translate3d('+x+'px,'+y+'px,0) scale(.8) rotate('+ctr+'deg)'},{opacity:1,transform:'translate3d('+(x+Math.random()*36-18)+'px,'+(y+38)+'px,0) scale(0) rotate('+(ctr+170)+'deg)'}],{duration:950,easing:'cubic-bezier(.22,1,.36,1)',fill:'forwards'}); }
+      if(!crun){ crun=true; requestAnimationFrame(ctick); }
+    },{passive:true});
+    d.documentElement.addEventListener('mouseleave',function(){ cseen=false; cur.classList.remove('on'); });
+  }
 
   /* ---- snow over the hero, only while it is on screen ---- */
   var band=pin, cv=$('.snow');
