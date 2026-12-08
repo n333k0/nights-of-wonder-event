@@ -1,0 +1,1341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nights of Wonder: Pyramid of Light · San Francisco · December 10–27, 2026</title>
+<meta name="description" content="San Francisco’s new holiday tradition, right under the Pyramid. A holiday market and twelve nights of music, movies and lights in Redwood Park at the Transamerica Pyramid Center. December 10–27, 2026, Thursday–Sunday, 6–9 PM. Free admission.">
+<meta name="theme-color" content="#1e5d4c">
+<!-- Preview link: kept out of search engines until RASA approves. Delete this line at launch. -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231e5d4c'/%3E%3Cpath fill='%23dcbb6c' d='M16 4c.9 7 4.9 11.1 12 12-7.1.9-11.1 4.9-12 12-.9-7.1-4.9-11.1-12-12 7.1-.9 11.1-4.9 12-12z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,600;125,800&family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Fraunces:opsz,wght@9..144,700;9..144,900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/wordmark-gold.webp">
+<link rel="preload" as="image" href="assets/photo-plaza.webp">
+<script>
+/* js: scripting is on. still: ?still, everything in its final state. reduced: the visitor asked for less motion.
+   anim: the moving version. loading: the wall of squares is still closed. */
+(function(){var h=document.documentElement,c=h.classList;c.add('js');
+var s=/[?&]still\b/.test(location.search),r=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(s)c.add('still');if(r)c.add('reduced');if(!s&&!r)c.add('anim','loading');
+setTimeout(function(){if(!window.__now)c.remove('anim','loading');},5000);})();
+</script>
+<style>
+:root{
+  --green:#1e5d4c; --deep:#142826; --burg:#6e1324; --cream:#f6eedd; --paper:#fbf5e6;
+  --gold:#dcbb6c; --gold-lo:#b6913f; --mint:#c4e6d5; --ink:#17332d;
+  --g:clamp(20px,5vw,128px);
+  --chk:calc(100vw/32);
+  --serif:"Fraunces",Georgia,serif;
+  --ital:"Cormorant Garamond",Georgia,serif;
+  --sans:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --ease:cubic-bezier(.19,1,.22,1);
+  --snap:cubic-bezier(.7,0,.2,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:clamp(15px,.55vw + 9.5px,23px);-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:0}
+html.js{scroll-behavior:auto}
+html.loading,html.menu-open{overflow:hidden}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-stopped{overflow:hidden}
+body{margin:0;background:var(--deep);color:var(--cream);font-family:var(--ital);font-size:1.3rem;line-height:1.35;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg,canvas{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.skip{position:fixed;left:1rem;top:-5rem;z-index:200;background:var(--cream);color:var(--ink);padding:.7rem 1rem;border-radius:99px;font-family:var(--sans);font-size:.7rem}
+.skip:focus{top:1rem}
+/* paper grain over everything, one fixed layer */
+body::after{content:"";position:fixed;inset:0;z-index:150;pointer-events:none;opacity:.3;mix-blend-mode:soft-light;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='1.6 0 0 0 -.3 1.6 0 0 0 -.3 1.6 0 0 0 -.3 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* ---------- type and small parts ---------- */
+.label{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;line-height:1.3}
+.h2{font-family:var(--serif);font-weight:900;font-size:clamp(2.5rem,6.2vw,5.6rem);line-height:.98;letter-spacing:-.015em}
+.h2 .ln,.big .ln{display:block;text-wrap:balance}
+.gold{color:var(--gold)}
+.lede{font-style:italic;font-size:clamp(1.3rem,1.9vw,1.75rem);line-height:1.3;text-wrap:pretty}
+.sec{position:relative;padding:clamp(4.2rem,9vw,9rem) var(--g);background:var(--bg)}
+.pad-edge{padding-bottom:calc(clamp(4.2rem,9vw,9rem) + var(--chk)*2)}
+.sec-head{display:grid;gap:1.1rem;margin-bottom:clamp(2.2rem,4.5vw,4.5rem);max-width:46rem}
+.sign{width:1em;height:1em;flex:none}
+.amp{font-family:var(--ital);font-style:italic;font-weight:500;font-size:1.12em;line-height:0}
+.ar{width:.85em;height:.85em;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:translate .25s var(--ease)}
+.gingham{background:conic-gradient(var(--burg) 25%,var(--cream) 0 50%,var(--burg) 0 75%,var(--cream) 0) 0 0/calc(var(--chk)*2) calc(var(--chk)*2)}
+
+.btn{position:relative;isolation:isolate;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:.7rem;font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;white-space:nowrap;padding:1.1rem 1.5rem;border-radius:99px;background:var(--green);color:var(--cream);--fill:var(--burg);transition:color .3s var(--snap),border-color .3s,scale .15s ease-out}
+/* hover: a fill slides in from the left, the arrow nudges, the button presses in when clicked */
+.btn::before{content:"";position:absolute;inset:-1px;z-index:-1;background:var(--fill);clip-path:inset(0 100% 0 0 round 99px);transition:clip-path .5s var(--snap)}
+.btn:hover::before{clip-path:inset(0 0 0 0 round 99px)}
+.btn:active{scale:.97}
+.btn .ar{transition:translate .35s var(--snap)}
+.btn:hover .ar{translate:.25em 0}
+.btn:hover .ar.up{translate:.2em -.2em}
+.btn.gold{background:var(--gold);color:var(--deep);--fill:var(--cream)}
+.btn.line{background:none;border:1px solid rgba(246,238,221,.45);color:var(--cream);--fill:var(--cream)}
+.btn.line:hover{border-color:var(--cream);color:var(--deep)}
+.on-paper .btn.line{border-color:rgba(23,51,45,.4);color:var(--ink);--fill:var(--green)}
+.on-paper .btn.line:hover{border-color:var(--green);color:var(--cream)}
+.on-paper .btn.gold{--fill:var(--burg)}
+.on-paper .btn.gold:hover{color:var(--cream)}
+/* a small square that carries a sign */
+.tl{display:grid;place-items:center;width:2.3rem;height:2.3rem;flex:none;background:var(--gold);color:var(--deep);font-size:1.05rem}
+
+/* photos */
+.ph{position:relative;overflow:hidden;background:var(--deep)}
+.ph img{width:100%;height:100%;object-fit:cover;transform:scale(1.14);will-change:transform}
+.ph-t{position:absolute;inset:0;z-index:1;pointer-events:none}
+.ph-t i{position:absolute;display:block;background:var(--bg)}
+.ph-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;display:grid;gap:.6rem;padding:clamp(3rem,7vw,6rem) clamp(1rem,1.8vw,1.8rem) clamp(1rem,1.8vw,1.8rem);background:linear-gradient(180deg,rgba(20,40,38,0),rgba(20,40,38,.62) 38%,rgba(20,40,38,.94) 82%)}
+
+/* ---------- the wall of squares: closed while the page loads, and again for a moment on every jump ---------- */
+.veil,.ld{display:none}
+.js.anim .veil{display:block;position:fixed;inset:0;z-index:120;pointer-events:none;overflow:hidden}
+.js.loading .veil{background:var(--green);pointer-events:auto}
+.veil i{position:absolute;display:block;will-change:transform}
+.js.loading .ld{display:grid;position:fixed;inset:0;z-index:121;place-items:center;pointer-events:none}
+.ld-in{display:grid;justify-items:center;gap:1.4rem;text-align:center;padding:0 var(--g);visibility:hidden}
+.ld-mark,.ld-lab{clip-path:inset(-4% -10%)}
+.ld-mark img{width:min(62vw,19rem)}
+.ld-sq{display:flex;gap:clamp(.25rem,.8vw,.4rem)}
+.ld-sq i{display:block;width:clamp(.85rem,2.6vw,1.15rem);height:clamp(.85rem,2.6vw,1.15rem);background:rgba(246,238,221,.16)}
+.ld .label{color:var(--cream);padding-left:.24em}
+
+/* ---------- header: open at the top, a floating circle once you scroll ---------- */
+.hdr{position:fixed;z-index:90;top:0;left:0;right:0;display:flex;align-items:center;gap:.6rem;padding:max(.9rem,env(safe-area-inset-top)) var(--g) .9rem;pointer-events:none}
+.hdr>*{pointer-events:auto}
+.hdr-logo{flex:none;display:block;width:clamp(5.6rem,7.4vw,7.6rem);transition:translate .6s var(--ease)}
+.hdr-logo img{width:100%;filter:drop-shadow(0 .15rem .25rem rgba(8,32,25,.4))}
+.hdr-nav{margin-left:auto;display:flex}
+.hdr-nav a{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;color:var(--cream);padding:.9rem .75rem;white-space:nowrap;background:linear-gradient(currentColor,currentColor) no-repeat 100% calc(100% + .3rem)/0 1px;background-origin:content-box;transition:translate .6s var(--ease),color .2s,background-size .45s var(--snap);transition-delay:calc(var(--i,0)*35ms),0s,0s}
+.hdr-nav a:hover{color:var(--gold);background-position:0 calc(100% + .3rem);background-size:100% 1px}
+.hdr-cta{padding:.95rem 1.25rem;font-size:.58rem;box-shadow:0 .3rem .9rem rgba(8,24,20,.22);transition:background-color .2s,color .2s,translate .6s var(--ease),scale .15s ease-out}
+.hdr-btn{position:absolute;right:var(--g);top:max(.9rem,env(safe-area-inset-top));width:3.05rem;height:3.05rem;min-width:44px;min-height:44px;border-radius:50%;background:var(--cream);color:var(--deep);display:grid;place-items:center;box-shadow:0 .3rem .9rem rgba(8,24,20,.22);translate:0 -220%;scale:.9;transition:translate .6s var(--ease),scale .6s var(--ease),background-color .2s}
+.hdr-btn:hover{background:var(--gold)}
+.hdr.on-light .hdr-btn{background:var(--green);color:var(--cream)}
+.hdr.on-light .hdr-btn:hover{background:var(--burg)}
+.menu-open .hdr.on-light .hdr-btn{background:var(--cream);color:var(--deep)}
+.hdr-btn:active{scale:.95}
+.burger{position:relative;width:1.15rem;height:.5rem}
+.burger i{position:absolute;left:0;right:0;height:2px;border-radius:2px;background:currentColor;transition:top .3s var(--ease),rotate .3s var(--ease)}
+.burger i:first-child{top:0}.burger i:last-child{top:calc(100% - 2px)}
+.menu-open .burger i{top:calc(50% - 1px)}
+.menu-open .burger i:first-child{rotate:45deg}.menu-open .burger i:last-child{rotate:-45deg}
+.hdr.compact .hdr-logo{translate:0 -260%}
+.hdr.compact .hdr-nav a,.menu-open .hdr-nav a{translate:0 -420%}
+.hdr.compact .hdr-btn,.menu-open .hdr-btn{translate:0 0;scale:1}
+.hdr.compact .hdr-cta,.menu-open .hdr-cta{translate:calc(-1*max(3.05rem,44px) - .5rem) 0}
+.menu-open .hdr .hdr-logo{translate:0 0}
+.js.anim:not(.ready) .hdr{visibility:hidden}
+
+/* scroll progress: twelve squares down the right edge (a twelve-part bar along the top on phones) */
+.pm{display:none}
+.js.anim .pm{display:grid;position:fixed;z-index:85;right:calc(var(--g)/2 - .25rem);top:50%;translate:0 -50%;gap:.42rem;pointer-events:none}
+.pm i{display:block;width:.5rem;height:.5rem;background:rgba(220,187,108,.28);transition:background-color .3s,rotate .6s var(--snap),scale .6s var(--snap)}
+.pm i.on{background:var(--gold);rotate:45deg;scale:1.15}
+.menu-open .pm{visibility:hidden}
+
+/* the menu opens out of the circle */
+.menu{position:fixed;inset:0;z-index:80;background:var(--deep);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(2rem,6vw,7rem);align-items:center;padding:6.5rem var(--g) clamp(2rem,5vh,4rem);overflow:auto;
+  clip-path:circle(0 at var(--mx,100%) var(--my,0%));visibility:hidden;transition:clip-path .65s var(--ease),visibility 0s .65s}
+.menu-open .menu{clip-path:circle(150vmax at var(--mx,100%) var(--my,0%));visibility:visible;transition:clip-path .9s var(--ease)}
+.menu-snap .menu,.menu-snap .menu *{transition:none!important}
+.menu-nav{display:grid;gap:.15rem}
+.menu-nav a{display:block;text-decoration:none;clip-path:inset(-8% -4% -14% -4%)}
+.menu-nav .mi{display:flex;align-items:center;gap:.45em;font-family:var(--serif);font-weight:900;font-size:clamp(2.2rem,min(5.2vw,8.6vh),4.8rem);line-height:1.08;letter-spacing:-.015em;transform:translateY(125%);transition:transform .5s var(--ease),color .2s}
+.menu-open .menu-nav .mi{transform:none;transition:transform .9s var(--ease) calc(var(--i)*55ms + .12s),color .2s}
+.menu-nav .mi .sign{font-size:.34em;color:var(--gold);scale:.9;translate:-.8em 0;clip-path:inset(0 100% 0 0);transition:translate .35s var(--ease),clip-path .35s var(--ease)}
+.menu-nav a:hover .mi{color:var(--gold)}
+.menu-nav a:hover .mi .sign{translate:0 0;clip-path:inset(0)}
+.menu-side{display:grid;gap:1.1rem;justify-items:start;max-width:22rem;justify-self:end;transform:translateY(3rem);clip-path:inset(100% -4% -4% -4%);transition:transform .5s var(--ease),clip-path .5s var(--ease)}
+.menu-open .menu-side{transform:none;clip-path:inset(-4%);transition:transform .9s var(--ease) .3s,clip-path .9s var(--ease) .3s}
+.menu-side img{width:min(100%,15rem);border-radius:50% 50% 0 0/43% 43% 0 0;-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}
+.menu-side .label{color:var(--gold)}
+.menu-side p:not(.label){font-style:italic;font-size:1.2rem;line-height:1.3;opacity:.9}
+
+/* ---------- hero: the plaza behind a green wash, squares everywhere ---------- */
+.hero{position:relative;background:var(--deep);overflow:hidden}
+.hero-in{position:relative;min-height:100svh;overflow:hidden;display:grid;place-items:center}
+.hero-bg{position:absolute;inset:0;overflow:hidden}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 56%;transform:scale(1.06);will-change:transform}
+.hero-tint{position:absolute;inset:0;background:var(--green);mix-blend-mode:multiply}
+.hero-wash{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,40,38,.8) 0%,rgba(20,40,38,.34) 26%,rgba(20,40,38,.5) 58%,rgba(20,40,38,.92) 100%)}
+.hgrid{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hgrid i{position:absolute;display:block;will-change:transform}
+.hero .snow{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+.hero-copy{position:relative;z-index:3;display:grid;justify-items:center;text-align:center;gap:clamp(.7rem,2.1svh,1.35rem);padding:clamp(5rem,11svh,7rem) var(--g) calc(var(--chk)*2 + clamp(1.2rem,3.4svh,2.6rem))}
+.hero-copy::before{content:"";position:absolute;inset:8% -10% 4%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse 50% 54% at 50% 50%,rgba(14,30,27,.6),rgba(14,30,27,0) 72%)}
+.hero-copy .label{color:var(--gold);padding-left:.24em}
+.wordmark{width:min(80vw,44rem,64svh);filter:drop-shadow(0 .4rem .9rem rgba(6,22,18,.6))}
+.pol{display:flex;align-items:center;gap:1.1rem;color:var(--gold);font-family:var(--sans);font-stretch:125%;font-weight:600;font-size:clamp(.6rem,1vw,.85rem);letter-spacing:.42em;text-transform:uppercase;white-space:nowrap}
+.pol span{padding-left:.42em}
+.pol::before,.pol::after{content:"";width:clamp(1.6rem,5vw,4.5rem);height:1px;background:currentColor;opacity:.8}
+.tag{font-style:italic;font-size:clamp(1.3rem,2.1vw,1.85rem);line-height:1.12;max-width:21em;text-wrap:balance}
+.hero-cta{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem}
+@media (min-width:621px) and (max-width:1260px){.hero-cta{display:grid;grid-template-columns:auto auto;justify-content:center}}
+.free{font-style:italic;font-size:1.1rem;opacity:.9}
+.hero-copy .label,.hero-copy .pol,.hero-copy .tag,.hero-copy .free{text-shadow:0 0 .9rem rgba(6,22,18,.95),0 0 .3rem rgba(6,22,18,.6)}
+.js.anim:not(.ready) .hin,.js.anim:not(.ready) .hero-run{visibility:hidden}
+/* ?still is the screenshot mode: in a very tall window the hero keeps a normal height so the rest of the page fits under it */
+.still .hero-in{min-height:min(100svh,60rem)}
+/* rows of squares that run right to left; without JS a still gingham */
+.run{position:relative;height:calc(var(--chk)*2);overflow:hidden}
+.run-js{background:none}
+.run-t{position:absolute;inset:0;will-change:transform}
+.run-t i{position:absolute;display:block}
+.hero-run{position:absolute;left:0;right:0;bottom:0;z-index:4}
+
+/* ---------- facts and the countdown ---------- */
+.facts{position:relative;background:var(--deep);display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.45fr);gap:1.6rem clamp(1rem,2.4vw,2.6rem);padding:clamp(1.8rem,3vw,3rem) var(--g);align-items:center}
+.fact{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.2rem .9rem;align-items:start;min-width:0}
+.fact .tl{grid-row:1/span 2}
+.fact b{font-family:var(--serif);font-weight:700;font-size:clamp(1.12rem,1.45vw,1.4rem);line-height:1.15;text-wrap:balance}
+.fact span{font-style:italic;font-size:1.08rem;line-height:1.2;opacity:.85}
+.fact .label{font-style:normal;font-size:.56rem;opacity:1;color:var(--gold)}
+.fact.count{grid-template-columns:minmax(0,1fr);gap:.6rem;justify-items:start;border-left:1px solid rgba(246,238,221,.2);padding-left:clamp(1rem,2.4vw,2.6rem)}
+.cd{display:flex;gap:clamp(.4rem,.9vw,.8rem);font-variant-numeric:tabular-nums lining-nums}
+.cu{display:grid;gap:.3rem;justify-items:start}
+.cg{display:flex;gap:.16rem}
+.cg i{display:grid;place-items:center;width:clamp(2rem,2.9vw,2.9rem);height:clamp(2rem,2.9vw,2.9rem);background:var(--cream);color:var(--deep);font-family:var(--serif);font-style:normal;font-weight:900;font-size:clamp(1.25rem,1.9vw,1.9rem);line-height:1}
+.cu:last-child .cg i{background:var(--gold)}
+.cu em{font-family:var(--ital);font-style:italic;font-weight:400;font-size:.95rem;line-height:1;opacity:.8}
+
+/* ---------- words that keep walking ---------- */
+.mq{background:var(--burg);overflow:hidden;padding:clamp(.8rem,1.3vw,1.2rem) 0}
+.mq-track{display:flex;width:max-content;will-change:transform}
+.mq-set{display:flex;align-items:center;flex:none;gap:clamp(1.1rem,2vw,2rem);padding-right:clamp(1.1rem,2vw,2rem);font-family:var(--serif);font-weight:900;font-size:clamp(1.7rem,3.4vw,3.1rem);line-height:1;letter-spacing:-.015em;white-space:nowrap}
+.mq-set .sign{font-size:.42em;color:var(--gold)}
+
+/* ---------- the season ---------- */
+.season{--bg:var(--deep)}
+.intro{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(1rem,2vw,2rem);row-gap:clamp(1.4rem,2.6vw,2.6rem);align-items:start}
+.intro .label{grid-column:1/-1;display:flex;align-items:center;gap:.9rem;color:var(--gold)}
+.intro .label::before{content:"";width:.7rem;height:.7rem;background:currentColor}
+.big{grid-column:1/11;font-family:var(--serif);font-weight:900;font-size:clamp(2.6rem,6.6vw,7.2rem);line-height:.98;letter-spacing:-.018em}
+.intro-body{grid-column:1/7;display:grid;gap:1.6rem;justify-items:start}
+.intro-body .lede{color:rgba(246,238,221,.86)}
+/* a little board of nine squares that keep turning */
+.board{grid-column:10/-1;grid-row:3;justify-self:end;display:grid;grid-template-columns:repeat(3,calc(var(--chk)*1.5));grid-auto-rows:calc(var(--chk)*1.5)}
+.board i{display:grid;place-items:center;background:var(--burg);color:var(--gold);font-size:calc(var(--chk)*.6)}
+.board i:nth-child(even){background:var(--cream);color:var(--burg)}
+.pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.2rem,3vw,3.4rem);margin-top:clamp(3.5rem,7vw,7.5rem);align-items:start}
+.pillar{display:grid;gap:1rem;min-width:0}
+.pillar:nth-child(2){margin-top:clamp(2rem,7vw,8rem)}
+.pillar .ph{aspect-ratio:4/3}
+.pillar .label{color:var(--gold)}
+.pillar h3{font-family:var(--serif);font-weight:900;font-size:clamp(1.7rem,3vw,2.9rem);line-height:1;letter-spacing:-.015em;text-wrap:balance}
+.pillar>p{font-style:italic;font-size:clamp(1.2rem,1.5vw,1.45rem);line-height:1.25;opacity:.88;max-width:26rem;text-wrap:pretty}
+
+/* ---------- programming: twelve doors ---------- */
+.program{--bg:var(--green)}
+.program .sec-head{max-width:none;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:2rem}
+.program .sec-head>*{grid-column:1}
+.program .sec-head .label{color:var(--gold)}
+.tools{grid-column:2!important;grid-row:1/span 3;align-self:end;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:flex-end}
+.tools .btn{padding:.95rem 1.2rem;font-size:.58rem}
+.seg{position:relative;display:inline-grid;grid-template-columns:1fr 1fr;padding:.28rem;border-radius:99px;background:rgba(20,40,38,.5)}
+.seg button{position:relative;z-index:1;font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;padding:.85rem 1.2rem;border-radius:99px;color:var(--cream);transition:color .25s}
+.seg button[aria-pressed="true"]{color:var(--deep)}
+.seg::before{content:"";position:absolute;top:.28rem;bottom:.28rem;left:.28rem;width:calc(50% - .28rem);border-radius:99px;background:var(--gold);transition:translate .45s var(--ease)}
+.seg[data-v="list"]::before{translate:100% 0}
+html:not(.js) .tools{display:none}
+.dow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:clamp(.35rem,.6vw,.6rem);margin-bottom:.7rem;color:var(--gold)}
+.dow span{padding-left:.2rem}
+.prog[data-view="list"] .dow{display:none}
+.wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--rg) var(--cg);--rg:clamp(1.1rem,2vw,2rem);--cg:clamp(.35rem,.6vw,.6rem);--open:-76;--sl:27%;--num:9.4vw;--numg:6.2vw}
+.door{position:relative;aspect-ratio:6/5;min-width:0}
+/* behind the door: the night */
+.room{position:absolute;inset:0;display:flex;flex-direction:column;align-items:flex-start;gap:.35rem;padding:clamp(.8rem,1.15vw,1.25rem);padding-left:calc(var(--sl) + .7rem);background:var(--deep);color:var(--cream);overflow:hidden}
+.room::before{content:"";position:absolute;inset:0 auto 0 0;width:52%;background:linear-gradient(90deg,rgba(4,12,10,.72),rgba(4,12,10,0));pointer-events:none}
+.room>*{position:relative}
+.r-top{display:flex;flex-wrap:wrap;gap:.1rem .55em;color:var(--gold);padding-right:1.6rem}
+.r-date{display:flex;gap:.35em;font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;line-height:1.3}
+.r-date b{font-weight:800}
+.r-sign{position:absolute!important;right:clamp(.8rem,1.15vw,1.25rem);top:clamp(.75rem,1.1vw,1.2rem);font-size:1.15rem;color:var(--gold)}
+.room h3{margin-top:auto;font-family:var(--serif);font-weight:900;font-size:clamp(1.1rem,1.5vw,1.6rem);line-height:1.04;letter-spacing:-.008em;text-wrap:balance}
+.r-more{font-style:italic;font-size:clamp(1rem,1.15vw,1.2rem);line-height:1.14;opacity:.9;text-wrap:pretty}
+.chip{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:.5rem;letter-spacing:.18em;text-transform:uppercase;padding:.36rem .55rem .32rem;border-radius:99px;background:var(--burg);color:var(--cream);white-space:nowrap}
+.room .chip{margin-top:.2rem}
+/* the door: open by default so the night can always be read; the moving version shuts them first */
+.leaf{position:absolute;inset:0;z-index:2;display:grid;grid-template-rows:auto minmax(0,1fr) auto;justify-items:start;text-align:left;padding:var(--lpad,clamp(.8rem,1.15vw,1.25rem));background:var(--lbg,var(--cream));color:var(--lc,var(--green));transform-origin:0 50%;transform:perspective(2400px) rotateY(calc(var(--open)*1deg));will-change:transform;-webkit-tap-highlight-color:transparent}
+.leaf::before{content:var(--pc,none);position:absolute;inset:var(--pin,0);background:var(--cream)}
+.leaf::after{content:"";position:absolute;inset:var(--ln,.45rem);border:1px solid rgba(110,19,36,.4);pointer-events:none}
+.leaf>*{position:relative}
+.door.shut .leaf,.js.anim .leaf{transform:none}
+.lf-top{display:flex;align-items:center;gap:.5rem;min-height:1.2rem}
+.lf-k{color:var(--burg)}
+.lf-k.chip{color:var(--cream);letter-spacing:.18em}
+.lf-num{place-self:center;font-family:var(--serif);font-weight:900;font-size:var(--lnum,var(--num));line-height:.78;letter-spacing:-.045em;font-variant-numeric:lining-nums;transition:scale .15s ease-out}
+.leaf:active .lf-num{scale:.97}
+.lf-date{color:var(--burg);font-size:.56rem;white-space:nowrap}
+.knob{position:absolute!important;right:var(--kr,.75rem);top:50%;width:.95rem;height:.95rem;margin-top:-.475rem;border-radius:50%;background:var(--gold);box-shadow:inset 0 0 0 .16rem var(--gold-lo);transition:scale .2s var(--ease)}
+.door:hover .knob{scale:1.25}
+.door.next .leaf{--lc:var(--burg)}
+.door.next .leaf::before{background:var(--gold)}
+.door.next:not(.gh-x) .leaf{background:var(--lbg,var(--gold))}
+/* list view: the same nights as rows */
+.wall[data-view="list"]{grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid rgba(246,238,221,.28)}
+.wall[data-view="list"] .door{aspect-ratio:auto}
+.wall[data-view="list"] .leaf{display:none}
+.wall[data-view="list"] .room{position:relative;inset:auto;display:grid;grid-template-columns:clamp(6.5rem,11vw,10rem) minmax(0,1fr) auto;column-gap:clamp(1rem,2vw,2rem);row-gap:.15rem;align-items:center;background:none;padding:1.05rem 0;border-bottom:1px solid rgba(246,238,221,.28);overflow:visible}
+.wall[data-view="list"] .room::before{content:none}
+.wall[data-view="list"] .r-top{display:contents}
+.wall[data-view="list"] .r-date{grid-column:1;grid-row:1;align-items:baseline;gap:.4rem;font-family:var(--serif);font-stretch:100%;font-weight:700;font-size:1.05rem;letter-spacing:0;text-transform:none;color:var(--gold)}
+.wall[data-view="list"] .r-date b{font-weight:900;font-size:clamp(2rem,3vw,2.9rem);line-height:.8;letter-spacing:-.03em}
+.wall[data-view="list"] .r-day{grid-column:1;grid-row:2;color:var(--cream);opacity:.75}
+.wall[data-view="list"] .r-sign{position:relative!important;right:auto;top:auto;grid-column:3;grid-row:1/span 2;justify-self:end}
+.wall[data-view="list"] .room h3{grid-column:2;grid-row:1;margin:0;font-size:clamp(1.25rem,1.9vw,1.8rem);align-self:end}
+.wall[data-view="list"] .room.solo h3{grid-row:1/span 2;align-self:center}
+.wall[data-view="list"] .r-more{grid-column:2;grid-row:2;align-self:start;font-size:1.15rem}
+.wall[data-view="list"] .room .chip{grid-column:3;grid-row:1/span 2;justify-self:start;margin:0 2.2rem 0 0}
+@media (hover:hover){.wall[data-view="list"] .door:hover h3{color:var(--gold)}}
+.sub-note{margin-top:1.3rem;font-style:italic;font-size:1.1rem;opacity:.8}
+/* every night: a board of eight tiles */
+.nightly{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(2.6rem,5vw,5rem)}
+.nightly ul{display:contents}
+.nt{display:flex;flex-direction:column;justify-content:space-between;gap:.8rem;aspect-ratio:16/9;min-width:0;padding:clamp(1rem,1.5vw,1.6rem);background:var(--tb,var(--cream));color:var(--tc,var(--ink));transition:background-color .25s,color .25s}
+.nt .sign{font-size:1.35rem;color:var(--ts,var(--burg));transition:rotate .6s var(--ease),color .25s}
+.nt p:not(.label){font-family:var(--serif);font-weight:700;font-size:clamp(1.12rem,1.55vw,1.6rem);line-height:1.06;text-wrap:balance}
+.nt-head .label{color:var(--burg)}
+.nt-head h3{font-family:var(--serif);font-weight:900;font-size:clamp(1.3rem,1.95vw,2.05rem);line-height:1.02;letter-spacing:-.01em;color:var(--green);text-wrap:balance}
+@media (hover:hover){li.nt:hover{background:var(--gold);color:var(--deep)}li.nt:hover .sign{rotate:90deg;color:var(--deep)}}
+
+/* ---------- L'Après ---------- */
+.apres{--bg:var(--burg);display:grid;justify-items:center;text-align:center}
+.apres .sec-head{margin:0;justify-items:center;max-width:none}
+.apres .label{color:var(--gold)}
+.apres .h2{font-size:min(8.6vw,11rem);white-space:nowrap}
+.discs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));width:min(100%,44rem);margin:.9rem auto 0}
+.discs li{position:relative;aspect-ratio:1/1;display:grid;place-items:center;background:rgba(246,238,221,.07);clip-path:inset(0 -1px)}
+.discs li:nth-child(even){background:rgba(20,10,12,.2)}
+.disc{width:80%;height:80%;border-radius:50%;background:var(--cream);color:var(--burg);display:grid;place-content:center;justify-items:center;gap:.1rem;transition:background-color .2s}
+.disc b{font-family:var(--serif);font-weight:900;font-size:clamp(1.3rem,2.5vw,2.5rem);line-height:.85;letter-spacing:-.02em}
+.disc span{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:.46rem;letter-spacing:.16em;text-transform:uppercase;padding-left:.16em}
+@media (hover:hover){.discs li:hover .disc{background:var(--gold)}}
+
+/* ---------- vendors and brands ---------- */
+.vendors{--bg:var(--paper);color:var(--ink);display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(2rem,5vw,6rem);align-items:center}
+.vendors .sec-head{margin:0}
+.vendors .label{color:var(--burg)}
+.vendors .h2{color:var(--green)}
+.vendors .h2 .gold{color:var(--burg)}
+.vendors .sec-head .btn{justify-self:start;margin-top:.5rem}
+.v-side{display:grid;min-width:0}
+.vendors .ph{aspect-ratio:3/2}
+.roles{position:relative;z-index:2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin:clamp(-5.5rem,-6vw,-3rem) clamp(.7rem,1.4vw,1.4rem) 0}
+.role{display:grid;gap:.5rem;align-content:start;padding:1.15rem 1.2rem 1.25rem;background:var(--cream);border:1px solid rgba(23,51,45,.4);text-decoration:none;transition:background-color .25s,color .25s,border-color .25s}
+.role h3{display:flex;justify-content:space-between;align-items:center;gap:.6rem;font-family:var(--serif);font-weight:900;font-size:1.35rem;line-height:1.05;color:var(--green);transition:color .25s}
+.role p{font-style:italic;font-size:1.15rem;line-height:1.2;text-wrap:pretty}
+.role{position:relative;isolation:isolate}
+.role::before{content:"";position:absolute;inset:-1px;z-index:-1;background:var(--green);clip-path:inset(100% 0 0 0);transition:clip-path .5s var(--snap)}
+.role:hover::before{clip-path:inset(0)}
+.role:hover{border-color:var(--green);color:var(--cream)}
+.role:hover h3{color:var(--gold)}
+.role:hover .ar{translate:.15em -.15em}
+
+/* ---------- press: five tiles that turn over ---------- */
+.press{--bg:var(--deep)}
+.press .sec-head .label{color:var(--gold)}
+.press-list{display:grid;gap:.5rem}
+.pr{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr) auto;gap:clamp(1.2rem,3.5vw,4.5rem);align-items:center;padding:clamp(1.2rem,1.9vw,2rem) clamp(1rem,1.9vw,2rem);background:rgba(246,238,221,.06);text-decoration:none;transform-origin:50% 0;transition:background-color .25s}
+.pr{position:relative;isolation:isolate}
+.pr::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--green);clip-path:inset(0 100% 0 0);transition:clip-path .55s var(--snap)}
+.pr:hover::before{clip-path:inset(0)}
+.pr-logo img{width:auto;max-width:100%;height:var(--lh,2rem);object-fit:contain;object-position:left center}
+.pr-text{font-style:italic;font-size:clamp(1.15rem,1.4vw,1.4rem);line-height:1.28;opacity:.9;max-width:44rem;text-wrap:pretty}
+.pr-go{display:flex;align-items:center;gap:.6rem;color:var(--gold);white-space:nowrap}
+.pr:hover .ar{translate:.2em -.2em}
+
+/* ---------- about RASA ---------- */
+.about{--bg:var(--green);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,6vw,7rem);align-items:center}
+.about .sec-head{margin:0}
+.about .label{color:var(--gold)}
+.about-body{display:grid;gap:1.6rem;justify-items:start}
+.about-body .lede{font-style:normal;font-family:var(--ital);font-weight:500}
+/* the RASA tile inside a ring of squares that chase like marquee lights */
+.chase{display:grid;grid-template-columns:repeat(5,var(--cs));grid-template-rows:repeat(5,var(--cs));--cs:clamp(1.5rem,2.2vw,2.2rem)}
+.chase>i{display:block;background:var(--cream)}
+.chase>i:nth-child(even){background:var(--burg)}
+.about-logo{grid-area:2/2/5/5;display:grid;place-items:center;padding:18%;background:var(--deep)}
+
+/* ---------- visit ---------- */
+.visit{--bg:var(--paper);color:var(--ink);display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(2rem,6vw,7rem);align-items:start}
+.visit .sec-head{margin:0}
+.visit .label{color:var(--burg)}
+.visit .h2{color:var(--green)}
+.spec{border-top:1px solid rgba(23,51,45,.3)}
+.spec>div{display:grid;grid-template-columns:1.1rem 7.6rem minmax(0,1fr);gap:1rem;align-items:baseline;padding:1.05rem 0;border-bottom:1px solid rgba(23,51,45,.3)}
+.spec>div::before{content:"";width:.7rem;height:.7rem;background:var(--burg);align-self:center}
+.spec>div:nth-child(even)::before{background:var(--green)}
+.spec dt{font-family:var(--sans);font-stretch:125%;font-weight:800;font-size:.58rem;letter-spacing:.22em;text-transform:uppercase;color:var(--burg)}
+.spec dd{font-family:var(--serif);font-weight:700;font-size:clamp(1.25rem,1.7vw,1.6rem);line-height:1.12;text-wrap:balance}
+.spec dd small{display:block;font-family:var(--ital);font-style:italic;font-weight:400;font-size:1.15rem;line-height:1.25;margin-top:.25rem;opacity:.85}
+.btns{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.6rem}
+
+/* ---------- footer ---------- */
+.strip{display:flex;overflow:hidden;background:var(--paper)}
+.strip span{flex:none;display:grid;place-items:center;width:calc(var(--chk)*2);height:calc(var(--chk)*2);background:var(--green);color:var(--gold);font-size:calc(var(--chk)*.8)}
+.strip span:nth-child(even){background:var(--cream);color:var(--burg)}
+.foot{background:var(--deep);padding:clamp(3.4rem,7vw,7rem) var(--g) 0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.7fr) minmax(0,1fr);gap:2.4rem clamp(1.5rem,4vw,4rem);align-items:start}
+.foot-brand{display:grid;gap:1rem;justify-items:start}
+.foot-brand img{width:min(64vw,15rem)}
+.foot-brand .label{color:var(--gold)}
+.foot-brand p:not(.label){font-style:italic;font-size:1.12rem;line-height:1.3;opacity:.8}
+.foot-links{display:grid;gap:.2rem;justify-items:start}
+.foot-links a{font-family:var(--serif);font-weight:700;font-size:1.25rem;text-decoration:none;padding:.3rem 0;background:linear-gradient(currentColor,currentColor) 100% 88%/0 2px no-repeat;transition:color .2s,background-size .45s var(--snap)}
+.foot-links a:hover{color:var(--gold);background-position:0 88%;background-size:100% 2px}
+.partners{display:flex;align-items:center;justify-content:flex-end;gap:1.2rem;flex-wrap:wrap}
+.partners a{display:block}
+.partners img{height:2.5rem;width:auto}
+.partners img.wide{height:1.7rem}
+.partners span{font-family:var(--sans);font-size:.8rem;opacity:.7}
+.foot-run{grid-column:1/-1;margin:clamp(1rem,3vw,3rem) calc(var(--g)*-1) 0}
+
+/* ---------- gingham hems between sections: two rows of squares that stand up as the next section arrives ---------- */
+.edge{position:absolute;left:0;right:0;bottom:calc(100% - 1px);height:calc(var(--chk)*2);overflow-x:clip;pointer-events:none}
+.edge i{position:absolute;display:block;left:calc(var(--chk)*var(--c));bottom:calc(var(--chk)*var(--r));width:calc(var(--chk) + .6px);height:calc(var(--chk) + .6px);background:var(--bg);will-change:transform}
+
+/* ---------- motion: rise from below, turn over, no fades; everything is visible without JS ---------- */
+.js.anim .rv{clip-path:inset(100% -4% -4% -4%);transform:translateY(2.2rem)}
+.js.anim .rv.in{clip-path:inset(-8% -4% -8% -4%);transform:none;transition:clip-path .9s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i,0)*70ms)}
+.js.anim .rv:not(.in) .tl{transform:scaleY(0)}
+.js.anim .rv.in .tl{transition:transform .6s var(--ease) calc(var(--i,0)*70ms + .35s)}
+/* headlines come up word by word; the masks only cut above and below */
+.w{display:inline-block;clip-path:inset(-.16em -.6em -.2em -.6em)}
+.wi,.ci{display:inline-block}
+.ci{transform-origin:0 100%}
+.js.anim [data-split]:not(.in) .ci{transform:translateY(118%) rotate(7deg)}
+.js.anim [data-split].in .ci{transition:transform .95s var(--ease);transition-delay:calc(var(--ci,0)*22ms)}
+/* a tile that turns over from its top edge */
+.js.anim .turn:not(.in)>*{transform:perspective(900px) rotateX(-90deg)}
+.js.anim .turn.in>*{transition:transform 1s var(--ease) calc(var(--i,0)*90ms),background-color .25s}
+.still *,.still *::before,.reduced *,.reduced *::before{transition:none!important}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ph img{transform:none}
+}
+
+/* ---------- breakpoints ---------- */
+@media (min-width:861px){
+  .intro-body{grid-column:6/10;grid-row:3}
+  .door:is(:nth-child(8n+1),:nth-child(8n+3),:nth-child(8n+6),:nth-child(8n+8)){--lbg:conic-gradient(var(--burg) 25%,var(--cream) 0 50%,var(--burg) 0 75%,var(--cream) 0) 0 0/33.334% 40%;--lpad:calc(16.667% + .55rem);--pc:"";--pin:20% 16.667%;--ln:calc(16.667% + .3rem);--lnum:var(--numg);--lc:var(--burg);--kr:calc(8.333% - .475rem)}
+}
+@media (max-width:1180px){
+  .hdr-nav{display:none}
+  .hdr-cta{margin-left:auto;translate:calc(-1*max(3.05rem,44px) - .5rem) 0}
+  .hdr-btn{translate:0 0;scale:1}
+}
+@media (max-width:1100px){
+  :root{--chk:calc(100vw/24)}
+  .facts{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .fact.count{grid-column:1/-1;border-left:0;padding-left:0;border-top:1px solid rgba(246,238,221,.2);padding-top:1.4rem;grid-template-columns:auto auto;justify-content:start;align-items:center;column-gap:1.4rem}
+  .foot{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .partners{grid-column:1/-1;justify-content:flex-start}
+  .program .sec-head{grid-template-columns:minmax(0,1fr)}
+  .tools{grid-column:1!important;grid-row:auto;justify-content:flex-start;margin-top:.6rem}
+}
+@media (max-width:860px){
+  .js.anim .pm{top:0;left:0;right:0;translate:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:2px}
+  .pm i{width:auto;height:3px}
+  .pm i.on{rotate:none;scale:1}
+  .menu{grid-template-columns:minmax(0,1fr);align-content:center;justify-items:center;text-align:center;gap:2rem}
+  .menu-nav{justify-items:center}
+  .menu-nav .mi .sign{display:none}
+  .menu-side{justify-self:center;justify-items:center;max-width:none}
+  .menu-side img{display:none}
+  .big{grid-column:1/-1}
+  .intro-body{grid-column:1/9}
+  .board{grid-column:9/-1;grid-row:3}
+  .vendors,.about,.visit{grid-template-columns:minmax(0,1fr)}
+  .dow{display:none}
+  .wall{grid-template-columns:repeat(3,minmax(0,1fr));--open:-78;--sl:24%;--num:13vw;--numg:9.6vw}
+  .door{aspect-ratio:4/5}
+  .door:nth-child(odd){--lbg:conic-gradient(var(--burg) 25%,var(--cream) 0 50%,var(--burg) 0 75%,var(--cream) 0) 0 0/25% 20%;--lpad:calc(12.5% + .4rem);--pc:"";--pin:10% 12.5%;--ln:calc(12.5% + .25rem);--lnum:var(--numg);--lc:var(--burg);--kr:calc(6.25% - .475rem)}
+  .nightly{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .pr{grid-template-columns:minmax(0,1fr);gap:.9rem}
+  .pr-logo img{height:calc(var(--lh,2rem)*.82)}
+}
+@media (max-width:620px){
+  :root{--chk:calc(100vw/12)}
+  body{font-size:1.25rem}
+  .h2{font-size:12vw}
+  .big{font-size:12.4vw}
+  .program .h2{font-size:9.7vw}
+  .apres .h2{font-size:10.4vw}
+  .hero-copy{gap:clamp(.55rem,1.5svh,1rem);padding-top:clamp(4.4rem,10svh,6rem)}
+  .wordmark{width:min(74vw,36svh)}
+  .hero-copy .label{white-space:nowrap}
+  .hero-cta{display:grid;grid-template-columns:minmax(0,1fr);width:min(100%,19.5rem);gap:.45rem}
+  .hero-cta .btn{padding:.92rem 1.2rem}
+  .hdr-cta .xl{display:none}
+  .facts{grid-template-columns:minmax(0,1fr);gap:1rem}
+  .fact.count{grid-template-columns:minmax(0,1fr);row-gap:.7rem}
+  .cg i{width:2.25rem;height:2.25rem;font-size:1.4rem}
+  .intro-body{grid-column:1/-1}
+  .board{grid-column:1/-1;grid-row:auto;justify-self:start;grid-template-columns:repeat(3,calc(var(--chk)*1.5))}
+  .pillars{grid-template-columns:minmax(0,1fr);gap:2.6rem}
+  .pillar:nth-child(2){margin-top:0}
+  .wall{grid-template-columns:repeat(2,minmax(0,1fr));--open:-80;--sl:19%;--num:20vw;--numg:14.5vw}
+  .door:nth-child(n){--lbg:initial;--lpad:initial;--pc:initial;--pin:initial;--ln:initial;--lnum:initial;--lc:initial;--kr:initial}
+  .door:is(:nth-child(4n+1),:nth-child(4n)){--lbg:conic-gradient(var(--burg) 25%,var(--cream) 0 50%,var(--burg) 0 75%,var(--cream) 0) 0 0/25% 20%;--lpad:calc(12.5% + .4rem);--pc:"";--pin:10% 12.5%;--ln:calc(12.5% + .25rem);--lnum:var(--numg);--lc:var(--burg);--kr:calc(6.25% - .475rem)}
+  .door.next .leaf{--lc:var(--burg)}
+  .room{padding:.7rem .6rem .7rem calc(var(--sl) + .5rem);gap:.25rem}
+  .room h3{font-size:1.06rem}
+  .r-more{font-size:.98rem}
+  .r-sign{display:none}
+  .r-top{padding-right:0}
+  .r-date,.r-day{font-size:.5rem;letter-spacing:.16em}
+  .lf-date{font-size:.48rem;letter-spacing:.16em}
+  .lf-k{font-size:.5rem;letter-spacing:.18em}
+  .knob{width:.8rem;height:.8rem;margin-top:-.4rem}
+  .wall[data-view="list"] .room{grid-template-columns:4.3rem minmax(0,1fr) auto;column-gap:.8rem;padding:.9rem 0}
+  .wall[data-view="list"] .room h3{font-size:1.14rem}
+  .wall[data-view="list"] .r-date{grid-row:1/span 2;flex-direction:column;align-items:flex-start;gap:.2rem}
+  .wall[data-view="list"] .r-date span{font-size:.9rem;order:-1}
+  .wall[data-view="list"] .r-date span::before{content:attr(data-wd) " · "}
+  .wall[data-view="list"] .r-day{display:none}
+  .wall[data-view="list"] .room .chip{grid-column:2;grid-row:3;margin:.35rem 0 0}
+  .nt{aspect-ratio:auto;min-height:7.4rem;padding:.9rem}
+  .nt-head,.nightly li.nt:last-child{grid-column:1/-1;min-height:0}
+  .discs{grid-template-columns:repeat(3,minmax(0,1fr));width:min(100%,19rem)}
+  .roles{grid-template-columns:minmax(0,1fr);margin-top:-2.6rem}
+  .spec>div{grid-template-columns:1.1rem minmax(0,1fr);gap:.3rem .6rem}
+  .spec dd{grid-column:2}
+  .btns .btn,.vendors .sec-head .btn{width:100%}
+  .foot{grid-template-columns:minmax(0,1fr)}
+}
+/* every night: which tiles are burgundy, per column count */
+.nightly li.nt:is(:nth-child(1),:nth-child(3),:nth-child(4),:nth-child(6)){--tb:var(--burg);--tc:var(--cream);--ts:var(--gold)}
+@media (max-width:860px){
+  .nightly li.nt:nth-child(n){--tb:initial;--tc:initial;--ts:initial}
+  .nightly li.nt:is(:nth-child(1),:nth-child(4),:nth-child(5)){--tb:var(--burg);--tc:var(--cream);--ts:var(--gold)}
+  .nightly li.nt:last-child{--tb:var(--deep);--tc:var(--cream);--ts:var(--gold)}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="s-star" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1c.9 6.5 4.5 10.1 11 11-6.5.9-10.1 4.5-11 11-.9-6.5-4.5-10.1-11-11 6.5-.9 10.1-4.5 11-11z"/></symbol>
+  <symbol id="s-moon" viewBox="0 0 24 24"><path fill="currentColor" d="M15.6 2.2a10.2 10.2 0 1 0 6.5 15.9A8.3 8.3 0 0 1 15.6 2.2z"/></symbol>
+  <symbol id="s-tree" viewBox="0 0 24 24"><path fill="currentColor" d="M12 1.5l4.800 6.800h-2.500l4.600 6.300h-3.100l4.700 6.100h-7.300v2.300h-2.400v-2.300H3.500l4.700-6.100H5.100l4.600-6.300H7.200z"/></symbol>
+  <symbol id="s-cane" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3.4" d="M15.500 2.500v12.800a5 5 0 0 1-10 0"/></symbol>
+  <symbol id="a-up" viewBox="0 0 12 12"><path d="M3 9 9 3M4.200 3H9v4.800"/></symbol>
+  <symbol id="a-right" viewBox="0 0 12 12"><path d="M1.500 6h9M7 2.500 10.500 6 7 9.500"/></symbol>
+</svg>
+
+<!-- the wall of squares: closed while the page loads, twelve small squares light up, then every square opens like a door -->
+<div class="veil" aria-hidden="true"></div>
+<div class="ld" aria-hidden="true">
+  <div class="ld-in">
+    <div class="ld-mark"><img src="assets/wordmark-gold-sm.webp" width="480" height="234" alt=""></div>
+    <div class="ld-sq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="ld-lab"><p class="label">Twelve nights · December 10–27</p></div>
+  </div>
+</div>
+
+<!-- how far down the page: twelve squares, one per night, turn gold -->
+<div class="pm" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<header class="hdr">
+  <a class="hdr-logo" href="#top" aria-label="Nights of Wonder, back to the top"><img src="assets/wordmark-gold-sm.webp" width="480" height="234" alt="Nights of Wonder"></a>
+  <nav class="hdr-nav" aria-label="Sections">
+    <a href="#program" style="--i:0">Programming</a><a href="#season" style="--i:1">The season</a><a href="#lapres" style="--i:2">L’Après</a><a href="#participate" style="--i:3">Vendors &amp; brands</a><a href="#press" style="--i:4">Press</a><a href="#visit" style="--i:5">Visit</a>
+  </nav>
+  <a class="btn gold hdr-cta" href="https://nightsofwonder.rasa.fyi/pyramid-of-lights/nowweb" target="_blank" rel="noopener"><span>RSVP<span class="xl"> to attend</span></span> <svg class="ar up" aria-hidden="true"><use href="#a-up"/></svg></a>
+  <button class="hdr-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span class="burger"><i></i><i></i></span></button>
+</header>
+
+<div class="menu" id="menu" inert data-lenis-prevent>
+  <nav class="menu-nav" aria-label="Menu">
+    <a href="#program"><span class="mi" style="--i:0">Programming <svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></span></a>
+    <a href="#season"><span class="mi" style="--i:1">The season <svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg></span></a>
+    <a href="#lapres"><span class="mi" style="--i:2">L’Après Sessions <svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></span></a>
+    <a href="#participate"><span class="mi" style="--i:3"><span>Vendors <span class="amp">&amp;</span> brands</span> <svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg></span></a>
+    <a href="#press"><span class="mi" style="--i:4">Press <svg class="sign" aria-hidden="true"><use href="#s-star"/></svg></span></a>
+    <a href="#visit"><span class="mi" style="--i:5">Visit <svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg></span></a>
+  </nav>
+  <aside class="menu-side">
+    <img src="assets/arch.jpg" width="660" height="588" alt="The Transamerica Pyramid in gold among redwoods, under a crescent moon and stars" loading="lazy" decoding="async">
+    <p class="label">December 10–27, 2026</p>
+    <p>Thursday–Sunday, 6:00 PM – 9:00 PM<br>Redwood Park, Transamerica Pyramid Center</p>
+    <a class="btn gold" href="https://nightsofwonder.rasa.fyi/pyramid-of-lights/nowweb" target="_blank" rel="noopener">RSVP to attend <svg class="ar up" aria-hidden="true"><use href="#a-up"/></svg></a>
+  </aside>
+</div>
+
+<!-- hero: the plaza behind a green wash, the wordmark on it, snow, and two rows of gingham running along the foot -->
+<div class="hero" id="top">
+  <div class="hero-in">
+    <div class="hero-bg"><img src="assets/photo-plaza.webp" width="1536" height="1024" alt="A holiday market between the redwoods at the foot of the Transamerica Pyramid, with a lit fountain and people walking between the chalets" fetchpriority="high"></div>
+    <div class="hero-tint"></div>
+    <div class="hero-wash"></div>
+    <div class="hgrid" aria-hidden="true"></div>
+    <canvas class="snow" aria-hidden="true"></canvas>
+    <div class="hero-copy">
+      <p class="label hin">San Francisco · December 10–27, 2026</p>
+      <h1 class="hin"><img class="wordmark" src="assets/wordmark-gold.webp" width="1216" height="593" alt="Nights of Wonder"></h1>
+      <p class="pol hin"><span>Pyramid of Light</span></p>
+      <p class="tag hin">San Francisco’s new holiday tradition, right under the Pyramid.</p>
+      <div class="hero-cta hin">
+        <a class="btn gold" href="https://nightsofwonder.rasa.fyi/pyramid-of-lights/nowweb" target="_blank" rel="noopener">RSVP to attend <svg class="ar up" aria-hidden="true"><use href="#a-up"/></svg></a>
+        <a class="btn line" href="#program">Explore the programming <svg class="ar" aria-hidden="true"><use href="#a-right"/></svg></a>
+        <a class="btn line" href="https://nightsofwonder.rasa.fyi/pyramid-of-lights/nowweb" target="_blank" rel="noopener">Sign up for updates <svg class="ar up" aria-hidden="true"><use href="#a-up"/></svg></a>
+        <a class="btn line" href="#participate">Become a partner <svg class="ar" aria-hidden="true"><use href="#a-right"/></svg></a>
+      </div>
+      <p class="free hin">Free admission</p>
+    </div>
+    <div class="run hero-run gingham" data-run aria-hidden="true"></div>
+  </div>
+</div>
+
+<main id="main">
+
+<section class="facts" aria-label="At a glance">
+  <div class="fact rv"><span class="tl" aria-hidden="true"><svg class="sign"><use href="#s-star"/></svg></span><b>December 10–27, 2026</b><span>12 nights · Thursday–Sunday</span></div>
+  <div class="fact rv" style="--i:1"><span class="tl" aria-hidden="true"><svg class="sign"><use href="#s-moon"/></svg></span><b>6:00 PM – 9:00 PM</b><span>L’Après: Fri &amp; Sat · 10 PM – 2 AM · 21+</span></div>
+  <div class="fact rv" style="--i:2"><span class="tl" aria-hidden="true"><svg class="sign"><use href="#s-tree"/></svg></span><b>Redwood Park</b><span>Transamerica Pyramid Center · San Francisco</span></div>
+  <div class="fact count rv" style="--i:3" id="count"><span class="label" data-count-label>Opening night</span><b data-count>Thursday, December 10</b></div>
+</section>
+
+<div class="mq" aria-hidden="true">
+  <div class="mq-track">
+    <div class="mq-set">Tree lighting <svg class="sign"><use href="#s-tree"/></svg> Live music <svg class="sign"><use href="#s-star"/></svg> Movie nights <svg class="sign"><use href="#s-moon"/></svg> Holiday shopping <svg class="sign"><use href="#s-cane"/></svg> Warm treats <svg class="sign"><use href="#s-star"/></svg> Santa <svg class="sign"><use href="#s-tree"/></svg> The First Snow in San Francisco <svg class="sign"><use href="#s-moon"/></svg></div>
+    <div class="mq-set">Tree lighting <svg class="sign"><use href="#s-tree"/></svg> Live music <svg class="sign"><use href="#s-star"/></svg> Movie nights <svg class="sign"><use href="#s-moon"/></svg> Holiday shopping <svg class="sign"><use href="#s-cane"/></svg> Warm treats <svg class="sign"><use href="#s-star"/></svg> Santa <svg class="sign"><use href="#s-tree"/></svg> The First Snow in San Francisco <svg class="sign"><use href="#s-moon"/></svg></div>
+    <div class="mq-set">Tree lighting <svg class="sign"><use href="#s-tree"/></svg> Live music <svg class="sign"><use href="#s-star"/></svg> Movie nights <svg class="sign"><use href="#s-moon"/></svg> Holiday shopping <svg class="sign"><use href="#s-cane"/></svg> Warm treats <svg class="sign"><use href="#s-star"/></svg> Santa <svg class="sign"><use href="#s-tree"/></svg> The First Snow in San Francisco <svg class="sign"><use href="#s-moon"/></svg></div>
+  </div>
+</div>
+
+<section class="sec season pad-edge" id="season">
+  <div class="intro">
+    <p class="label rv">A season to come together</p>
+    <h2 class="big" data-split><span class="ln">A little magic.</span> <span class="ln gold">A whole lot of wonder.</span></h2>
+    <div class="intro-body">
+      <p class="lede rv">Holiday lights beneath the redwoods. Music in the park. A market filled with festive discoveries. Twelve nights for families, friends and neighbors to make December their own.</p>
+      <a class="btn line rv" style="--i:1" href="#program">Find your night <svg class="ar" aria-hidden="true"><use href="#a-right"/></svg></a>
+    </div>
+    <div class="board" aria-hidden="true"><i><svg class="sign"><use href="#s-moon"/></svg></i><i></i><i><svg class="sign"><use href="#s-star"/></svg></i><i></i><i><svg class="sign"><use href="#s-tree"/></svg></i><i></i><i><svg class="sign"><use href="#s-cane"/></svg></i><i></i><i><svg class="sign"><use href="#s-star"/></svg></i></div>
+  </div>
+  <div class="pillars">
+    <article class="pillar">
+      <div class="ph" data-tiles data-par><img src="assets/photo-fountain.webp" width="1433" height="1098" alt="An illuminated Transamerica Pyramid above a festive fountain and holiday market" loading="lazy" decoding="async">
+        <div class="ph-cap"><p class="label rv">01 / The market</p><h3 class="rv" style="--i:1">Little gifts. Big holiday spirit.</h3></div></div>
+      <p class="rv">Holiday shopping, warm treats, Santa and festive moments.</p>
+    </article>
+    <article class="pillar">
+      <div class="ph" data-tiles data-par><img src="assets/photo-stage.webp" width="1448" height="1086" alt="A holiday performance stage beneath the redwoods" loading="lazy" decoding="async">
+        <div class="ph-cap"><p class="label rv">02 / The evenings</p><h3 class="rv" style="--i:1">Something to gather around.</h3></div></div>
+      <p class="rv">Tree lighting, live music, movie nights and the First Snow in San Francisco.</p>
+    </article>
+  </div>
+</section>
+
+<!-- programming: twelve doors. Each door is a button; behind it, the night. -->
+<section class="sec program pad-edge" id="program" data-edge>
+  <div class="sec-head">
+    <p class="label rv">December 10–27, 2026</p>
+    <h2 class="h2" data-split><span class="ln">Twelve nights.</span> <span class="ln gold">So much wonder.</span></h2>
+    <p class="lede rv">Thursday–Sunday, 6–9 PM nightly. Transamerica Pyramid Center Redwood Park.</p>
+    <div class="tools rv">
+      <button class="btn line" type="button" data-all aria-pressed="false">Open every door</button>
+      <div class="seg" data-v="doors" role="group" aria-label="Show the programming as">
+        <button type="button" data-v="doors" aria-pressed="true">Doors</button><button type="button" data-v="list" aria-pressed="false">List</button>
+      </div>
+    </div>
+  </div>
+  <div class="prog" data-view="doors">
+    <div class="dow label" aria-hidden="true"><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>
+    <ol class="wall" data-view="doors">
+      <li class="door" data-d="10"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 1, Thursday, December 10. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">1</b><span class="label lf-date">Thu · Dec 10</span><i class="knob"></i></button>
+        <div class="room"><div class="r-top"><span class="label r-day">Thursday</span><p class="r-date"><b>10</b><span data-wd="Thu">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-tree"/></svg><h3>Opening Ceremony</h3><p class="r-more">Tree &amp; Menorah Lighting. One Found Sound holiday orchestra.</p></div></li>
+      <li class="door" data-d="11"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 2, Friday, December 11. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">2</b><span class="label lf-date">Fri · Dec 11</span><i class="knob"></i></button>
+        <div class="room solo"><div class="r-top"><span class="label r-day">Friday</span><p class="r-date"><b>11</b><span data-wd="Fri">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-star"/></svg><h3>Community Music Center</h3></div></li>
+      <li class="door" data-d="12"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 3, Saturday, December 12. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">3</b><span class="label lf-date">Sat · Dec 12</span><i class="knob"></i></button>
+        <div class="room solo"><div class="r-top"><span class="label r-day">Saturday</span><p class="r-date"><b>12</b><span data-wd="Sat">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-moon"/></svg><h3>SF Philharmonic</h3></div></li>
+      <li class="door" data-d="13"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 4, Sunday, December 13. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">4</b><span class="label lf-date">Sun · Dec 13</span><i class="knob"></i></button>
+        <div class="room solo"><div class="r-top"><span class="label r-day">Sunday</span><p class="r-date"><b>13</b><span data-wd="Sun">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-cane"/></svg><h3>Radio Gatsby Jazz Band</h3></div></li>
+      <li class="door" data-d="17"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 5, Thursday, December 17. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">5</b><span class="label lf-date">Thu · Dec 17</span><i class="knob"></i></button>
+        <div class="room"><div class="r-top"><span class="label r-day">Thursday</span><p class="r-date"><b>17</b><span data-wd="Thu">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-star"/></svg><h3>ODC: Velveteen Rabbit</h3><p class="r-more">Dance-along performances. Velveteen Rabbit Meet &amp; Greet.</p></div></li>
+      <li class="door" data-d="18"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 6, Friday, December 18. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">6</b><span class="label lf-date">Fri · Dec 18</span><i class="knob"></i></button>
+        <div class="room solo"><div class="r-top"><span class="label r-day">Friday</span><p class="r-date"><b>18</b><span data-wd="Fri">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-cane"/></svg><h3>Santa Meet <span class="amp">&amp;</span> Greet</h3></div></li>
+      <li class="door" data-d="19"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 7, Saturday, December 19. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">7</b><span class="label lf-date">Sat · Dec 19</span><i class="knob"></i></button>
+        <div class="room"><div class="r-top"><span class="label r-day">Saturday</span><p class="r-date"><b>19</b><span data-wd="Sat">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-moon"/></svg><h3>Movie Night: Home Alone</h3><p class="r-more">Santa Meet &amp; Greet.</p></div></li>
+      <li class="door" data-d="20"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 8, Sunday, December 20. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">8</b><span class="label lf-date">Sun · Dec 20</span><i class="knob"></i></button>
+        <div class="room solo"><div class="r-top"><span class="label r-day">Sunday</span><p class="r-date"><b>20</b><span data-wd="Sun">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-tree"/></svg><h3>Special live performance</h3></div></li>
+      <li class="door" data-d="24"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 9, Thursday, December 24. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">9</b><span class="label lf-date">Thu · Dec 24</span><i class="knob"></i></button>
+        <div class="room"><div class="r-top"><span class="label r-day">Thursday</span><p class="r-date"><b>24</b><span data-wd="Thu">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-moon"/></svg><h3>Christmas Eve Movie Night</h3><p class="r-more">Elf.</p></div></li>
+      <li class="door" data-d="25"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 10, Friday, December 25. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">10</b><span class="label lf-date">Fri · Dec 25</span><i class="knob"></i></button>
+        <div class="room"><div class="r-top"><span class="label r-day">Friday</span><p class="r-date"><b>25</b><span data-wd="Fri">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-tree"/></svg><h3>Christmas Day Movie Night</h3><p class="r-more">How the Grinch Stole Christmas.</p></div></li>
+      <li class="door" data-d="26"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 11, Saturday, December 26. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">11</b><span class="label lf-date">Sat · Dec 26</span><i class="knob"></i></button>
+        <div class="room solo"><div class="r-top"><span class="label r-day">Saturday</span><p class="r-date"><b>26</b><span data-wd="Sat">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-star"/></svg><h3>Live band performance</h3></div></li>
+      <li class="door" data-d="27"><button class="leaf" type="button" aria-expanded="true" aria-label="Night 12, Sunday, December 27. Open or close the door"><span class="lf-top"><span class="label lf-k">Night</span></span><b class="lf-num">12</b><span class="label lf-date">Sun · Dec 27</span><i class="knob"></i></button>
+        <div class="room"><div class="r-top"><span class="label r-day">Sunday</span><p class="r-date"><b>27</b><span data-wd="Sun">Dec</span></p></div><svg class="sign r-sign" aria-hidden="true"><use href="#s-cane"/></svg><h3>Closing Night Ceremony</h3><p class="r-more">Special guest performance.</p></div></li>
+    </ol>
+    <p class="sub-note rv">Programming subject to change.</p>
+  </div>
+  <aside class="nightly" aria-label="Every night">
+    <div class="nt nt-head"><p class="label">Every night</p><h3>Nightly Entertainment <span class="amp">&amp;</span> Holiday Fun!</h3></div>
+    <ul>
+      <li class="nt"><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg><p>Chalet vendor village</p></li>
+      <li class="nt"><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg><p>Kids movie screenings</p></li>
+      <li class="nt"><svg class="sign" aria-hidden="true"><use href="#s-cane"/></svg><p>Food trucks &amp; seasonal treats</p></li>
+      <li class="nt"><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg><p>Three bars and cafe</p></li>
+      <li class="nt"><svg class="sign" aria-hidden="true"><use href="#s-tree"/></svg><p>Family fun activations</p></li>
+      <li class="nt"><svg class="sign" aria-hidden="true"><use href="#s-moon"/></svg><p>Festive photo booths</p></li>
+      <li class="nt"><svg class="sign" aria-hidden="true"><use href="#s-star"/></svg><p>…and music all night long</p></li>
+    </ul>
+  </aside>
+</section>
+
+<section class="sec apres pad-edge" id="lapres" data-edge>
+  <div class="sec-head">
+    <p class="label rv">After the market</p>
+    <h2 class="h2" data-split>L’Après Sessions</h2>
+    <p class="lede rv">Friday &amp; Saturday, 10:00 PM – 2:00 AM. 21+.</p>
+    <ul class="discs" aria-label="L’Après dates in December">
+      <li><div class="disc"><b>11</b><span>Fri</span></div></li><li><div class="disc"><b>12</b><span>Sat</span></div></li><li><div class="disc"><b>18</b><span>Fri</span></div></li><li><div class="disc"><b>19</b><span>Sat</span></div></li><li><div class="disc"><b>25</b><span>Fri</span></div></li><li><div class="disc"><b>26</b><span>Sat</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec vendors on-paper pad-edge" id="participate" data-edge>
+  <div class="sec-head">
+    <p class="label rv">Vendors &amp; brand partners</p>
+    <h2 class="h2" data-split><span class="ln">Be part of</span> <span class="ln gold">the wonder.</span></h2>
+    <p class="lede rv">Bring your products, your holiday spirit or an original brand experience to Nights of Wonder.</p>
+    <a class="btn rv" style="--i:1" href="https://www.nightsofwonder.com/participate" target="_blank" rel="noopener">Register your interest <svg class="ar up" aria-hidden="true"><use href="#a-up"/></svg></a>
+  </div>
+  <div class="v-side">
+    <div class="ph" data-tiles data-par><img src="assets/photo-chalets.webp" width="1536" height="1024" alt="Festive wooden market chalets beneath illuminated redwoods, seen from above" loading="lazy" decoding="async"></div>
+    <div class="roles">
+      <a class="role rv" href="https://www.nightsofwonder.com/participate" target="_blank" rel="noopener"><h3>Market vendor <svg class="ar" aria-hidden="true"><use href="#a-up"/></svg></h3><p>Get your own chalet and share your products.</p></a>
+      <a class="role rv" style="--i:1" href="https://www.nightsofwonder.com/participate" target="_blank" rel="noopener"><h3>Brand partner <svg class="ar" aria-hidden="true"><use href="#a-up"/></svg></h3><p>Tell us about the brand experience you have in mind.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec press pad-edge" id="press" data-edge>
+  <div class="sec-head">
+    <p class="label rv">In the news</p>
+    <h2 class="h2" data-split>Press</h2>
+  </div>
+  <ul class="press-list">
+    <li class="turn"><a class="pr" href="https://www.businesswire.com/news/home/20261030465661/en/A-New-Holiday-Tradition-Is-Coming-to-San-Francisco-The-Transamerica-Pyramid-Center-and-RASA-World-Partner-to-Create-a-Spectacular-Holiday-Market" target="_blank" rel="noopener">
+      <span class="pr-logo" style="--lh:2.5rem"><img src="assets/press-businesswire.png" width="973" height="176" alt="Business Wire" loading="lazy" decoding="async"></span>
+      <span class="pr-text">A new holiday tradition beneath the Pyramid. The announcement introduces a festive Redwood Park market with local vendors, seasonal food and twelve nights of performances and holiday programming.</span>
+      <span class="pr-go label">Read article <svg class="ar" aria-hidden="true"><use href="#a-up"/></svg></span></a></li>
+    <li class="turn" style="--i:1"><a class="pr" href="https://www.sfchronicle.com/sf/article/transamerica-pyramid-holiday-market-san-francisco-22506434.php" target="_blank" rel="noopener">
+      <span class="pr-logo" style="--lh:1.55rem"><img src="assets/press-chronicle.png" width="994" height="103" alt="San Francisco Chronicle" loading="lazy" decoding="async"></span>
+      <span class="pr-text">The Chronicle previews the holiday market’s December 10 opening and tree-lighting celebration. Its coverage explores how the festivities will bring new evening life to the Transamerica complex.</span>
+      <span class="pr-go label">Read article <svg class="ar" aria-hidden="true"><use href="#a-up"/></svg></span></a></li>
+    <li class="turn" style="--i:2"><a class="pr" href="https://www.morningstar.com/news/business-wire/20261105470878/rasa-world-debuts-monuments-a-new-global-series-transforming-iconic-landmarks-into-immersive-cultural-experiences" target="_blank" rel="noopener">
+      <span class="pr-logo" style="--lh:1.9rem"><img src="assets/press-morningstar.svg" width="190" height="45" alt="Morningstar" loading="lazy" decoding="async"></span>
+      <span class="pr-text">Beyond the holiday market, RASA World introduces MONUMENTS, a series of cultural experiences at iconic landmarks. This separate company announcement spotlights a planned San Francisco event at the Palace of Fine Arts.</span>
+      <span class="pr-go label">Read article <svg class="ar" aria-hidden="true"><use href="#a-up"/></svg></span></a></li>
+    <li class="turn" style="--i:3"><a class="pr" href="https://sfist.com/2026/11/02/transamerica-complex-to-host-festive-holiday-night-market/" target="_blank" rel="noopener">
+      <span class="pr-logo" style="--lh:2.7rem"><img src="assets/press-sfist.png" width="760" height="246" alt="SFist" loading="lazy" decoding="async"></span>
+      <span class="pr-text">SFist takes a look at the festive night market coming to Redwood Park. Expect vendor booths, live music, Santa appearances and holiday movie screenings across twelve nights of family programming.</span>
+      <span class="pr-go label">Read article <svg class="ar" aria-hidden="true"><use href="#a-up"/></svg></span></a></li>
+    <li class="turn" style="--i:4"><a class="pr" href="https://www.eagletribune.com/region/a-new-holiday-tradition-is-coming-to-san-francisco-the-transamerica-pyramid-center-and-rasa/article_fc721f59-221d-52a4-b40d-cc191a07b76a.html" target="_blank" rel="noopener">
+      <span class="pr-logo" style="--lh:1.5rem"><img src="assets/press-eagle-tribune.png" width="190" height="33" alt="The Eagle-Tribune" loading="lazy" decoding="async"></span>
+      <span class="pr-text">A new holiday tradition is coming to San Francisco. The linked announcement introduces the Transamerica Pyramid Center and RASA World’s plans for a spectacular holiday market.</span>
+      <span class="pr-go label">Read article <svg class="ar" aria-hidden="true"><use href="#a-up"/></svg></span></a></li>
+  </ul>
+</section>
+
+<section class="sec about pad-edge" id="about" data-edge>
+  <div class="sec-head">
+    <p class="label rv">The people behind the wonder</p>
+    <h2 class="h2" data-split>About <span class="gold">RASA</span></h2>
+  </div>
+  <div class="about-body">
+    <div class="chase rv"><i style="grid-area:1/1"></i><i style="grid-area:1/2"></i><i style="grid-area:1/3"></i><i style="grid-area:1/4"></i><i style="grid-area:1/5"></i><i style="grid-area:2/5"></i><i style="grid-area:3/5"></i><i style="grid-area:4/5"></i><i style="grid-area:5/5"></i><i style="grid-area:5/4"></i><i style="grid-area:5/3"></i><i style="grid-area:5/2"></i><i style="grid-area:5/1"></i><i style="grid-area:4/1"></i><i style="grid-area:3/1"></i><i style="grid-area:2/1"></i><div class="about-logo"><img src="assets/logo-rasa.png" width="876" height="533" alt="RASA" loading="lazy" decoding="async"></div></div>
+    <p class="lede rv" style="--i:1">RASA designs live brand experiences, from targeted activations to full productions, powered by our own creative playbook, production expertise, and VC-backed technology. Our mission: create moments people remember, and stay accountable for strategy, venues, execution, and ROI.</p>
+    <a class="btn gold rv" style="--i:2" href="https://rasaworld.com/" target="_blank" rel="noopener">Discover RASA <svg class="ar up" aria-hidden="true"><use href="#a-up"/></svg></a>
+  </div>
+</section>
+
+<section class="sec visit on-paper" id="visit" data-edge>
+  <div class="sec-head">
+    <p class="label rv">Visit</p>
+    <h2 class="h2" data-split>Find <span style="white-space:nowrap">your way.</span></h2>
+    <p class="lede rv">Redwood Park sits at the foot of the Transamerica Pyramid, in downtown San Francisco.</p>
+  </div>
+  <div>
+    <dl class="spec">
+      <div class="rv"><dt>Where</dt><dd>Redwood Park<small>Transamerica Pyramid Center</small></dd></div>
+      <div class="rv" style="--i:1"><dt>Address</dt><dd>600 Montgomery St, San Francisco</dd></div>
+      <div class="rv" style="--i:2"><dt>When</dt><dd>December 10–27, 2026<small>12 nights, Thursday–Sunday</small></dd></div>
+      <div class="rv" style="--i:3"><dt>Hours</dt><dd>6:00 PM – 9:00 PM<small>L’Après: Friday &amp; Saturday, 10 PM – 2 AM, 21+</small></dd></div>
+      <div class="rv" style="--i:4"><dt>Admission</dt><dd>Free<small>RSVP to attend</small></dd></div>
+    </dl>
+    <div class="btns rv" style="--i:5">
+      <a class="btn gold" href="https://nightsofwonder.rasa.fyi/pyramid-of-lights/nowweb" target="_blank" rel="noopener">RSVP to attend <svg class="ar up" aria-hidden="true"><use href="#a-up"/></svg></a>
+      <a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=Redwood+Park+Transamerica+Pyramid+Center+San+Francisco" target="_blank" rel="noopener">Open in Maps <svg class="ar up" aria-hidden="true"><use href="#a-up"/></svg></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="strip" aria-hidden="true">
+  <span><svg class="sign"><use href="#s-moon"/></svg></span><span><svg class="sign"><use href="#s-star"/></svg></span><span><svg class="sign"><use href="#s-tree"/></svg></span><span><svg class="sign"><use href="#s-cane"/></svg></span><span><svg class="sign"><use href="#s-moon"/></svg></span><span><svg class="sign"><use href="#s-star"/></svg></span><span><svg class="sign"><use href="#s-tree"/></svg></span><span><svg class="sign"><use href="#s-cane"/></svg></span><span><svg class="sign"><use href="#s-moon"/></svg></span><span><svg class="sign"><use href="#s-star"/></svg></span><span><svg class="sign"><use href="#s-tree"/></svg></span><span><svg class="sign"><use href="#s-cane"/></svg></span><span><svg class="sign"><use href="#s-moon"/></svg></span><span><svg class="sign"><use href="#s-star"/></svg></span><span><svg class="sign"><use href="#s-tree"/></svg></span><span><svg class="sign"><use href="#s-cane"/></svg></span>
+</div>
+
+<footer class="foot">
+  <div class="foot-brand">
+    <img src="assets/wordmark-gold-sm.webp" width="480" height="234" alt="Nights of Wonder" loading="lazy" decoding="async">
+    <p class="label">Pyramid of Light</p>
+    <p>Transamerica Pyramid Center Redwood Park<br>San Francisco · December 10–27, 2026</p>
+  </div>
+  <nav class="foot-links" aria-label="Footer">
+    <a class="rv" href="#program">Programming calendar</a>
+    <a class="rv" style="--i:1" href="#participate">Vendor &amp; brand interest</a>
+    <a class="rv" style="--i:2" href="#press">Press</a>
+    <a class="rv" style="--i:3" href="https://nightsofwonder.rasa.fyi/pyramid-of-lights/nowweb" target="_blank" rel="noopener">RSVP to attend</a>
+  </nav>
+  <div class="partners">
+    <a href="https://rasaworld.com/" target="_blank" rel="noopener"><img src="assets/logo-rasa.png" width="876" height="533" alt="RASA" loading="lazy" decoding="async"></a>
+    <span aria-hidden="true">×</span>
+    <img class="wide" src="assets/logo-pyramid-center.png" width="1592" height="346" alt="Transamerica Pyramid Center" loading="lazy" decoding="async">
+  </div>
+  <div class="run foot-run gingham" data-run aria-hidden="true"></div>
+</footer>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/CustomEase.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script>
+(function(){
+  var d=document, root=d.documentElement, rc=root.classList, G=window.gsap, ST=window.ScrollTrigger;
+  var still=rc.contains('still'), reduced=rc.contains('reduced');
+  window.__now=1;
+  /* screenshot mode: every picture loads and decodes now */
+  if(still) [].slice.call(d.querySelectorAll('img[loading="lazy"]')).forEach(function(im){ im.loading='eager'; im.decoding='sync'; });
+  if(!G||!ST) rc.remove('anim','loading');
+  var motion=rc.contains('anim');            /* the moving version; false for ?still, reduced motion, or a missing library */
+  if(motion){
+    G.registerPlugin(ST);
+    /* two house eases: snap (quick start, soft landing) and swing (a door that overshoots a little and settles) */
+    if(window.CustomEase){ G.registerPlugin(CustomEase); CustomEase.create('snap','0.7,0,0.2,1'); CustomEase.create('swing','M0,0 C0.12,0.6 0.24,1.16 0.5,1.06 0.7,0.98 0.84,1 1,1'); CustomEase.create('rise','0.16,1,0.3,1'); }
+  }
+  var EZ=window.CustomEase&&motion?{snap:'snap',swing:'swing',rise:'rise'}:{snap:'power3.inOut',swing:'back.out(1.6)',rise:'expo.out'};
+  function $(s,c){return (c||d).querySelector(s)} function $$(s,c){return [].slice.call((c||d).querySelectorAll(s))}
+  function clamp(v,a,b){return v<a?a:v>b?b:v}
+  function el(t,c){var e=d.createElement(t); if(c) e.className=c; return e}
+  function COLS(){return innerWidth<=620?4:innerWidth<=1100?6:8}       /* big squares across the screen */
+  function CN(){return innerWidth<=620?12:innerWidth<=1100?24:32}       /* gingham checks across the screen */
+  var BURG='#6e1324', CREAM='#f6eedd', GOLD='#dcbb6c', GREEN='#1e5d4c', DEEP='#142826', MINT='#c4e6d5';
+  var lenis=null;
+
+  /* a square turns over; what it shows changes while it is edge-on */
+  function flip(t,mid,dur){
+    if(t._f) return; t._f=1; dur=dur||.42;
+    G.timeline({onComplete:function(){t._f=0}})
+      .to(t,{scaleY:0,duration:dur*.42,ease:'power2.in'})
+      .add(function(){mid(t)})
+      .to(t,{scaleY:1,duration:dur*.58,ease:'power3.out'});
+  }
+
+  /* a number rolls up from zero to its value */
+  function roll(n,dur,delay){
+    var to=parseInt(n.textContent,10); if(isNaN(to)) return; var o={v:0};
+    n.textContent='0';
+    G.to(o,{v:to,duration:dur||.8,delay:delay||0,ease:'power2.out',onUpdate:function(){ n.textContent=Math.round(o.v); },onComplete:function(){ n.textContent=to; }});
+  }
+
+  /* ---- headlines: wrap each word so it can rise on its own ---- */
+  var wi;
+  function split(node){
+    [].slice.call(node.childNodes).forEach(function(n){
+      if(n.nodeType===3){
+        var parts=n.nodeValue.split(/(\s+)/), f=d.createDocumentFragment();
+        parts.forEach(function(p){
+          if(!p) return;
+          if(/^\s+$/.test(p)){ f.appendChild(d.createTextNode(' ')); return; }
+          var w=el('span','w'), i=el('span','wi'); i._t=p; Array.from(p).forEach(function(ch){ var c=el('span','ci'); c.style.setProperty('--ci',wi++); c.textContent=ch; i.appendChild(c); }); w.appendChild(i); f.appendChild(w);
+        });
+        node.replaceChild(f,n);
+      } else if(n.nodeType===1){ split(n); }
+    });
+  }
+  $$('[data-split]').forEach(function(h){ wi=0; h.setAttribute('aria-label',h.textContent.replace(/\s+/g,' ').trim()); split(h); });
+
+  /* ---- watching: run something once when a block comes into view. A jump can carry blocks past the
+     observer, so after every scroll anything at or above the fold that has not run yet runs. ---- */
+  var W=[], ios={};
+  function watch(node,fn,th){ W.push({el:node,fn:fn,th:th||0}); }
+  function fire(w){ if(w.done) return; w.done=1; w.fn(w.el); }
+  function sweep(){
+    var vh=innerHeight;
+    W.forEach(function(w){ if(w.done) return; var r=w.el.getBoundingClientRect(); if(r.top<vh*(w.th?1-w.th*.8:.93)&&(r.width||r.height)) fire(w); });
+  }
+  function startWatching(){
+    if(!motion||!('IntersectionObserver' in window)){ W.forEach(fire); return; }
+    W.forEach(function(w){
+      var k=String(w.th), io=ios[k];
+      if(!io) io=ios[k]=new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting&&e.intersectionRatio>=Math.min(w.th,.99)-.001){ fire(e.target._w[k]); io.unobserve(e.target); } }); },w.th?{threshold:w.th}:{rootMargin:'0px 0px -7% 0px'});
+      (w.el._w||(w.el._w={}))[k]=w; io.observe(w.el);
+    });
+    var sw=0; addEventListener('scroll',function(){ if(!sw) sw=setTimeout(function(){ sw=0; sweep(); },160); },{passive:true});
+    setTimeout(function(){ W.forEach(function(w){ if(w.done) return; var r=w.el.getBoundingClientRect(); if(r.top<innerHeight&&r.bottom>0) fire(w); }); },5200);
+  }
+  /* once a block has risen it drops its reveal classes, so its own hover transitions work again */
+  function show(node){
+    node.classList.add('in');
+    if(node.hasAttribute('data-split')){ var n=$$('.ci',node).length; setTimeout(function(){ $$('.wi',node).forEach(function(x){ if(x._t) x.textContent=x._t; }); },motion?1000+n*22:0); }
+    if(node.classList.contains('rv')||node.classList.contains('turn')) setTimeout(function(){ node.classList.remove('rv','turn','in'); },2100+(parseFloat(node.style.getPropertyValue('--i'))||0)*90);
+  }
+  $$('.rv,.turn,[data-split]').forEach(function(n){ watch(n,show); });
+
+  /* ---- header and menu ---- */
+  var hdr=$('.hdr'), btn=$('.hdr-btn'), menu=$('.menu');
+  function setMenu(open,snap){
+    if(open){ var r=btn.getBoundingClientRect(); menu.style.setProperty('--mx',(r.left+r.width/2)+'px'); menu.style.setProperty('--my',(r.top+r.height/2)+'px'); }
+    if(snap){ rc.add('menu-snap'); setTimeout(function(){ rc.remove('menu-snap'); },80); }
+    rc.toggle('menu-open',open); btn.setAttribute('aria-expanded',open); btn.setAttribute('aria-label',open?'Close menu':'Open menu');
+    if(open) menu.removeAttribute('inert'); else menu.setAttribute('inert','');
+    if(lenis){ if(open) lenis.stop(); else lenis.start(); }
+  }
+  btn.addEventListener('click',function(){ setMenu(!rc.contains('menu-open')); });
+  menu.addEventListener('click',function(e){ if(!motion&&e.target.closest('a')) setMenu(false); });
+  addEventListener('keydown',function(e){ if(e.key==='Escape'&&rc.contains('menu-open')){ setMenu(false); btn.focus(); } });
+  var lights=$$('.on-paper'), queued=false;
+  function pass(){
+    queued=false; hdr.classList.toggle('compact',scrollY>70);
+    var mid=btn.offsetTop+btn.offsetHeight/2, light=false;
+    for(var i=0;i<lights.length;i++){ var r=lights[i].getBoundingClientRect(); if(r.top<=mid&&r.bottom>=mid){ light=true; break; } }
+    hdr.classList.toggle('on-light',light);
+  }
+  addEventListener('scroll',function(){ if(!queued){ queued=true; requestAnimationFrame(pass); } },{passive:true});
+  pass();
+
+  /* ---- what is next: 6:00 PM Pacific on each night. The countdown is a row of squares that turn over. ---- */
+  var N=[10,11,12,13,17,18,19,20,24,25,26,27], cLab=$('[data-count-label]'), cVal=$('[data-count]'), marked=null, cd=null;
+  var wall=$('.wall'), doors=$$('.door',wall);
+  function st(day){ return Date.UTC(2026,11,day+1,2,0,0); }   /* 6 PM PST */
+  function en(day){ return Date.UTC(2026,11,day+1,5,0,0); }   /* 9 PM PST */
+  function two(n){ return (n<10?'0':'')+n; }
+  function unmark(){
+    if(!marked) return; var li=marked.li; li.classList.remove('next'); var k=$('.lf-k',li); k.textContent='Night'; k.classList.remove('chip'); var c=$('.room .chip',li); if(c) c.remove(); marked=null;
+  }
+  function mark(day,text){
+    if(marked&&marked.day===day&&marked.text===text) return;
+    unmark(); var li=$('.door[data-d="'+day+'"]'); if(!li) return;
+    li.classList.add('next'); var k=$('.lf-k',li); k.textContent=text; k.classList.add('chip');
+    var c=el('span','chip'); c.textContent=text; $('.room',li).appendChild(c); marked={li:li,day:day,text:text};
+  }
+  function cdBuild(){
+    cVal.textContent=''; cVal.className='cd'; cd={};
+    ['days','hr','min','sec'].forEach(function(u){
+      var w=el('span','cu'), g=el('span','cg'), a=el('i'), b=el('i'), e=el('em'); e.textContent=u;
+      g.appendChild(a); g.appendChild(b); w.appendChild(g); w.appendChild(e); cVal.appendChild(w); cd[u]=[a,b,e,w];
+    });
+  }
+  function cdSet(u,n){
+    var s=two(n), p=cd[u];
+    [0,1].forEach(function(k){ var t=p[k], ch=s.charAt(k); if(t.textContent===ch) return;
+      if(motion&&t.textContent!=='') flip(t,function(){ t.textContent=ch; },.34); else t.textContent=ch; });
+  }
+  function count(){
+    var now=Date.now(), day=null;
+    for(var i=0;i<N.length;i++){ if(now<en(N[i])){ day=N[i]; break; } }
+    doors.forEach(function(li){ li._was=day===null||+li.dataset.d<day; });
+    if(day===null){ cd=null; cVal.className=''; cLab.textContent='Twelve nights'; cVal.textContent='December 10–27, 2026'; unmark(); return false; }
+    if(now>=st(day)){ cd=null; cVal.className=''; cLab.textContent='Open now'; cVal.textContent='Tonight until 9:00 PM'; mark(day,'Tonight'); return true; }
+    var s=Math.floor((st(day)-now)/1000), dd=Math.floor(s/86400), hh=Math.floor(s%86400/3600), mm=Math.floor(s%3600/60), ss=s%60;
+    cLab.textContent=day===10?'Opening night in':'Next night in';
+    if(!cd) cdBuild();
+    cd.days[3].style.display=dd?'':'none'; cd.days[2].textContent=dd===1?'day':'days';
+    cdSet('days',dd); cdSet('hr',hh); cdSet('min',mm); cdSet('sec',ss);
+    cVal.setAttribute('aria-label',(dd?dd+(dd===1?' day ':' days '):'')+hh+' hours '+mm+' minutes');
+    mark(day,day===10?'Opening night':'Next up');
+    return true;
+  }
+  if(count()&&!still) setInterval(count,1000);
+
+  /* ---- twelve doors ---- */
+  var seg=$('.seg'), prog=$('.prog'), allBtn=$('[data-all]'), view='doors';
+  function ang(){ return parseFloat(getComputedStyle(wall).getPropertyValue('--open'))||-76; }
+  function setDoor(li,open,quick){
+    li._open=open; li.classList.toggle('shut',!open); li._leaf.setAttribute('aria-expanded',open?'true':'false');
+    if(!motion) return;
+    G.killTweensOf(li._leaf);
+    if(open){
+      G.to(li._leaf,{rotationY:ang()-(li._pin?4:0),duration:quick?.7:.95,ease:EZ.swing});
+      G.fromTo(li._kids,{y:30},{y:0,duration:.75,ease:'expo.out',stagger:.05,overwrite:true});
+    } else G.to(li._leaf,{rotationY:0,duration:.5,ease:'power3.inOut'});
+  }
+  function syncAll(){ var all=doors.every(function(x){return x._pin}); allBtn.textContent=all?'Close the doors':'Open every door'; allBtn.setAttribute('aria-pressed',all?'true':'false'); }
+  var shutAtStart=motion||/[?&]shut\b/.test(location.search);
+  doors.forEach(function(li){
+    li._leaf=$('.leaf',li); li._kids=$$('.room > *',li); li._pin=!shutAtStart; li._open=!shutAtStart;
+    if(shutAtStart){ li.classList.add('shut'); li._leaf.setAttribute('aria-expanded','false'); }
+    if(motion) G.set(li._leaf,{transformPerspective:2400,transformOrigin:'0% 50%',rotationY:0});
+    li.addEventListener('pointerenter',function(e){ if(e.pointerType!=='mouse'||view!=='doors') return; li._hov=1; if(!li._open) setDoor(li,true,1); });
+    li.addEventListener('pointerleave',function(e){ if(e.pointerType!=='mouse') return; li._hov=0; if(!li._pin&&li._open) setDoor(li,false); });
+    li.addEventListener('click',function(){ if(view!=='doors') return; li._pin=!li._pin; setDoor(li,li._pin,1); syncAll(); });
+  });
+  syncAll();
+  allBtn.addEventListener('click',function(){
+    var open=!doors.every(function(x){return x._pin});
+    doors.forEach(function(li,i){ li._pin=open; if(motion) G.delayedCall(i*.06,function(){ setDoor(li,open); }); else setDoor(li,open); });
+    syncAll();
+  });
+  /* as the wall scrolls into view the doors open one after another, show the night, and shut again;
+     tonight's door, and the doors of nights already past, stay open */
+  var peekQ=[], peekT=0;
+  function peek(li,delay){
+    G.delayedCall(delay,function(){
+      if(li._open) return;
+      if(li._was||li.classList.contains('next')){ li._pin=true; setDoor(li,true); syncAll(); return; }
+      setDoor(li,true);
+      G.delayedCall(1.45,function(){ if(!li._pin&&!li._hov) setDoor(li,false); });
+    });
+  }
+  if(motion) doors.forEach(function(li){ watch(li,function(){
+    peekQ.push(li); clearTimeout(peekT);
+    peekT=setTimeout(function(){ peekQ.sort(function(a,b){return doors.indexOf(a)-doors.indexOf(b)}).forEach(function(x,i){ roll($('.lf-num',x),.55,i*.06); peek(x,.35+i*.13); }); peekQ=[]; },60);
+  },.55); });
+  /* doors or a plain list */
+  function setView(v){
+    view=v; seg.dataset.v=v; prog.dataset.view=v; wall.dataset.view=v; allBtn.hidden=v==='list';
+    $$('button',seg).forEach(function(b){ b.setAttribute('aria-pressed',b.dataset.v===v?'true':'false'); });
+  }
+  seg.addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b||b.dataset.v===view||seg._busy) return; var v=b.dataset.v;
+    if(!motion){ setView(v); return; }
+    seg._busy=1;
+    G.to(doors,{rotationX:90,transformPerspective:900,duration:.26,ease:'power2.in',stagger:.022,onComplete:function(){
+      setView(v);
+      G.fromTo(doors,{rotationX:-90},{rotationX:0,duration:.7,ease:'expo.out',stagger:.035,clearProps:'transform',onComplete:function(){ seg._busy=0; ST.refresh(); }});
+    }});
+  });
+
+  /* ---- gingham hems between sections ---- */
+  var edgeN=0, edgeTw=[];
+  function buildEdges(){
+    var n=CN(); if(n===edgeN) return; edgeN=n;
+    edgeTw.forEach(function(t){ if(t.scrollTrigger) t.scrollTrigger.kill(); t.kill(); }); edgeTw=[];
+    $$('.edge').forEach(function(e){ e.remove(); });
+    $$('[data-edge]').forEach(function(sec,k){
+      var e=el('div','edge'), tiles=[]; e.setAttribute('aria-hidden','true');
+      for(var c=0;c<=n;c++){ var t=el('i'); t.style.setProperty('--c',c); t.style.setProperty('--r',c%2); e.appendChild(t); tiles.push(t); }
+      sec.insertBefore(e,sec.firstChild);
+      if(motion){
+        G.set(tiles,{transformPerspective:420,transformOrigin:'50% 100%'});
+        edgeTw.push(G.fromTo(tiles,{rotationX:-90},{rotationX:0,duration:.5,ease:'power2.out',stagger:{each:.07,from:['start','end','center'][k%3]},
+          scrollTrigger:{trigger:e,start:'top bottom',end:'top 52%',scrub:.5}}));
+      }
+    });
+  }
+  buildEdges();
+
+  startWatchingSoon();
+  function startWatchingSoon(){ if(!motion) startWatching(); }
+  if(!motion){ lazyAll(); return; }
+
+  /* =====================  from here on: the moving version only  ===================== */
+
+  /* ---- smooth scrolling on desktop ---- */
+  if(window.Lenis&&matchMedia('(hover:hover) and (pointer:fine)').matches){
+    try{
+      lenis=new Lenis({lerp:.11,wheelMultiplier:1});
+      lenis.on('scroll',ST.update);
+      G.ticker.add(function(t){ lenis.raf(t*1000); });
+      G.ticker.lagSmoothing(0);
+      lenis.stop();
+    }catch(err){ lenis=null; }
+  }
+  function goTo(y){ if(lenis) lenis.scrollTo(y,{immediate:true,force:true}); else scrollTo(0,y); }
+
+  /* ---- the wall of squares ---- */
+  var veil=$('.veil'), vT=[], vC=0, vR=0, vW=0, vH=0, vBusy=false;
+  function veilBuild(){
+    var w=innerWidth, h=innerHeight; if(w===vW&&h===vH&&vT.length) return; vW=w; vH=h;
+    vC=COLS(); var s=w/vC; vR=Math.ceil(h/s-.01); veil.textContent=''; vT=[];
+    for(var r=0;r<vR;r++) for(var c=0;c<vC;c++){ var t=el('i'); t._r=r; t._c=c; t.style.cssText='left:'+(c*s).toFixed(2)+'px;bottom:'+(r*s).toFixed(2)+'px;width:'+(s+.8).toFixed(2)+'px;height:'+(s+.8).toFixed(2)+'px'; veil.appendChild(t); vT.push(t); }
+    G.set(vT,{transformPerspective:1100,rotationY:-90,transformOrigin:'0% 50%'});
+  }
+  function gingham(t){ return (t._r+t._c)%2?BURG:CREAM; }
+
+  /* arriving: the wordmark, twelve squares lighting up, then the wall turns gingham and every square opens like a door */
+  var hero=$('.hero'), heroIn=$('.hero-in'), heroImg=$('.hero-bg img'), copy=$('.hero-copy'), hins=$$('.hin'), heroRun=$('.hero-run');
+  function arrive(){
+    veilBuild();
+    vT.forEach(function(t){ t.style.background=(t._r+t._c)%2?GREEN:'#1a5245'; });
+    G.set(vT,{rotationY:0,transformOrigin:'50% 50%'});
+    var cx=(vC-1)/2, cy=(vR-1)/2, far=0;
+    vT.forEach(function(t){ t._d=Math.sqrt((t._c-cx)*(t._c-cx)+(t._r-cy)*(t._r-cy)); if(t._d>far) far=t._d; });
+    var mark=$('.ld-mark img'), lab=$('.ld .label'), sq=$$('.ld-sq i'), inDone=false, loaded=d.readyState==='complete', gone=false;
+    G.set([mark,lab],{yPercent:120}); G.set('.ld-in',{visibility:'visible'});
+    var tin=G.timeline({onComplete:function(){ inDone=true; leave(); }}), tout=null;
+    /* safety: if frames stall (a throttled or busy browser), jump every part of the arrival to its end */
+    setTimeout(function(){
+      if(rc.contains('ready')) return;
+      loaded=true; tin.progress(1); leave(); if(tout) tout.progress(1);
+      [heroImg,heroRun].concat(hins).forEach(function(x){ G.getTweensOf(x).forEach(function(tw){ tw.progress(1); }); });
+    },6500);
+    tin.to(mark,{yPercent:0,duration:.9,ease:'expo.out'},.05).to(lab,{yPercent:0,duration:.7,ease:'expo.out'},.22);
+    sq.forEach(function(s,i){ tin.to(s,{scaleY:0,duration:.09,ease:'power2.in'},.25+i*.055).set(s,{backgroundColor:i%2?CREAM:GOLD}).to(s,{scaleY:1,duration:.2,ease:'power3.out'}); });
+    addEventListener('load',function(){ loaded=true; leave(); });
+    /* the wall opens once the type and the plaza photo are ready, or after 2.4 s whatever happens */
+    if(d.fonts&&d.fonts.ready) d.fonts.ready.then(function(){ if(heroImg.complete){ loaded=true; leave(); } else heroImg.addEventListener('load',function(){ loaded=true; leave(); }); });
+    setTimeout(function(){ loaded=true; leave(); },2400);
+    function leave(){
+      if(gone||!inDone||!loaded) return; gone=true;
+      var t=tout=G.timeline(), t0=.28, t1;
+      t.to(mark,{yPercent:-120,duration:.42,ease:'power3.in'},0).to(lab,{yPercent:-130,duration:.38,ease:'power3.in'},.04)
+       .to(sq,{scaleY:0,duration:.22,ease:'power2.in',stagger:.014},0);
+      vT.forEach(function(tile){
+        var at=t0+tile._d*.075;
+        t.to(tile,{rotationX:90,duration:.15,ease:'power2.in'},at)
+         .set(tile,{rotationX:-90,backgroundColor:gingham(tile)},at+.15)
+         .to(tile,{rotationX:0,duration:.26,ease:'power3.out'},at+.15);
+      });
+      t1=t0+far*.075+.56;
+      t.add(function(){
+        G.set(vT,{transformOrigin:'0% 50%'}); veil.style.background='none';
+        rc.remove('loading'); heroEnter(); rc.add('ready'); if(lenis) lenis.start(); pass(); sweep();
+      },t1);
+      vT.forEach(function(tile){ t.to(tile,{rotationY:-90,duration:.62,ease:'power2.in'},t1+.02+tile._d*.07); });
+    }
+  }
+  function heroEnter(){
+    G.fromTo(heroImg,{scale:1.32},{scale:1.06,duration:2.8,ease:'expo.out'});
+    G.fromTo(hins,{clipPath:'inset(100% -8% -10% -8%)',y:44},{clipPath:'inset(-10% -8% -10% -8%)',y:0,duration:1.15,ease:'expo.out',stagger:.08,delay:.22,clearProps:'clipPath,transform'});
+    G.fromTo(heroRun,{yPercent:100},{yPercent:0,duration:1,ease:'expo.out',delay:.4});
+  }
+  /* jumping to a section: the wall shuts, the page moves behind it, the wall opens */
+  function jump(y,then){
+    if(vBusy) return; vBusy=true; veilBuild();
+    vT.forEach(function(t){ t.style.background=gingham(t); });
+    G.set(vT,{transformOrigin:'100% 50%',rotationY:90,rotationX:0});
+    var tl=G.timeline({onComplete:function(){ vBusy=false; }}), step=.024, last=(vC-1+vR-1)*step;
+    vT.forEach(function(t){ tl.to(t,{rotationY:0,duration:.34,ease:'power3.out'},(t._c+(vR-1-t._r))*step); });
+    tl.add(function(){ if(then) then(); goTo(y); ST.update(); pass(); sweep(); G.set(vT,{transformOrigin:'0% 50%'}); },last+.4);
+    vT.forEach(function(t){ tl.to(t,{rotationY:-90,duration:.4,ease:'power2.in'},last+.5+(t._c+(vR-1-t._r))*step); });
+    setTimeout(function(){ if(tl.progress()<1) tl.progress(1); },(tl.duration()+1.2)*1000);   /* never leave the wall shut */
+  }
+  d.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]'); if(!a) return;
+    var id=a.getAttribute('href').slice(1), t=id&&id!=='top'?d.getElementById(id):null; if(id&&id!=='top'&&!t) return;
+    e.preventDefault();
+    var y=t?Math.max(0,Math.round(t.getBoundingClientRect().top+scrollY)):0;
+    jump(y,function(){ if(rc.contains('menu-open')) setMenu(false,true); });
+  });
+
+  /* ---- hero: big squares behind the words. They shut over the photo as the hero leaves, and one shuts under the pointer. ---- */
+  var hgrid=$('.hgrid'), hA=[], hB={}, hS=0, hC=0, hR=0, heroTl=null;
+  function heroGrid(){
+    if(heroTl){ if(heroTl.scrollTrigger) heroTl.scrollTrigger.kill(); heroTl.kill(); }
+    hgrid.textContent=''; hA=[]; hB={};
+    var w=heroIn.clientWidth, h=heroIn.clientHeight, rows; hC=COLS(); hS=w/hC; rows=hR=Math.ceil(h/hS-.01);
+    for(var r=0;r<rows;r++) for(var c=0;c<hC;c++){
+      var css='left:'+(c*hS).toFixed(2)+'px;bottom:'+(r*hS).toFixed(2)+'px;width:'+(hS+.8).toFixed(2)+'px;height:'+(hS+.8).toFixed(2)+'px;';
+      var a=el('i'), b=el('i'); a._r=r; a._c=c;
+      a.style.cssText=css+'background:'+((r+c)%2?DEEP:'#193c35');
+      b.style.cssText=css+'background:'+((r+c)%2?'rgba(110,19,36,.82)':'rgba(30,93,76,.86)');
+      hgrid.appendChild(b); hgrid.appendChild(a); hA.push(a); hB[r+'_'+c]=b;
+    }
+    G.set(hgrid.children,{transformPerspective:1000,transformOrigin:'0% 50%',rotationY:-90});
+    heroTl=G.timeline({scrollTrigger:{trigger:hero,start:'top top',end:'bottom top',scrub:.35}});
+    heroTl.to(heroImg,{yPercent:9,duration:1,ease:'none'},0).to(copy,{yPercent:-14,duration:1,ease:'none'},0);
+    hA.forEach(function(t){ heroTl.to(t,{rotationY:0,duration:.2,ease:'power2.out'},.03+(t._r/rows)*.5+t._c*.012); });
+  }
+  heroGrid();
+  function knock(t,hold){
+    if(!t||t._on) return; t._on=1;
+    G.timeline({onComplete:function(){ t._on=0; }})
+      .set(t,{transformOrigin:'100% 50%',rotationY:90})
+      .to(t,{rotationY:0,duration:.3,ease:'power3.out'})
+      .set(t,{transformOrigin:'0% 50%'})
+      .to(t,{rotationY:-90,duration:.5,ease:'power2.in'},'+='+(hold||.28));
+  }
+  heroIn.addEventListener('pointermove',function(e){
+    if(e.pointerType!=='mouse'||scrollY>60) return;
+    var r=heroIn.getBoundingClientRect();
+    knock(hB[Math.floor((r.bottom-e.clientY)/hS)+'_'+Math.floor((e.clientX-r.left)/hS)]);
+  });
+  /* while the hero waits, squares near its edges blink shut and open again, a few at a time, like windows on an advent night */
+  setInterval(function(){
+    if(d.hidden||scrollY>60||!rc.contains('ready')) return;
+    var keys=Object.keys(hB), edge=keys.filter(function(k){ var c=+k.split('_')[1]; return +k.split('_')[0]<hR-1&&(c===0||c===hC-1||(hC>4&&(c===1||c===hC-2))); });
+    for(var n=0;n<2;n++) knock(hB[edge[Math.floor(Math.random()*edge.length)]],.6);
+  },700);
+
+  /* ---- rows of squares that run right to left, and now and then a wave turns them over ---- */
+  var runners=[];
+  function Runner(host){
+    var me=this, track=el('div','run-t'), tiles=[], chk=0, n=0, x=0, k=0;
+    host.classList.add('run-js'); host.appendChild(track);
+    me.on=false;
+    me.build=function(){
+      chk=host.offsetHeight/2; if(!chk) return; n=Math.ceil(host.offsetWidth/chk)+2; if(n%2) n++;
+      track.textContent=''; tiles=[]; x=0; k=0;
+      for(var r=0;r<2;r++) for(var i=0;i<n;i++){ var t=el('i'); t._i=i; t._c=(i+r)%2; t.style.cssText='left:'+(i*chk).toFixed(2)+'px;top:'+(r*chk).toFixed(2)+'px;width:'+(chk+.6).toFixed(2)+'px;height:'+(chk+.6).toFixed(2)+'px;background:'+(t._c?BURG:CREAM); track.appendChild(t); tiles.push(t); }
+    };
+    me.tick=function(dt){
+      if(!me.on||!chk) return;
+      x+=dt*chk/1300; var nk=Math.floor(x/chk);
+      if(nk!==k){
+        if(nk>=n){ x-=n*chk; nk-=n; tiles.forEach(function(t){ t.style.left=(t._i*chk).toFixed(2)+'px'; }); }
+        else tiles.forEach(function(t){ if(t._i<nk&&t._i>=k) t.style.left=((t._i+n)*chk).toFixed(2)+'px'; });
+        k=nk;
+      }
+      track.style.transform='translate3d('+(-x).toFixed(2)+'px,0,0)';
+    };
+    me.wave=function(){
+      if(!me.on||!chk) return; var kind=['gold','swap','green','gold'][Math.floor(Math.random()*4)];
+      tiles.forEach(function(t){
+        var p=(t._i<k?t._i+n:t._i)-k;
+        G.delayedCall((n-p)*.03,function(){
+          if(kind==='swap'){ flip(t,function(){ t._c^=1; t.style.background=t._c?BURG:CREAM; }); return; }
+          flip(t,function(){ t.style.background=kind==='gold'?(t._c?GOLD:DEEP):(t._c?GREEN:MINT); });
+          G.delayedCall(.62,function(){ flip(t,function(){ t.style.background=t._c?BURG:CREAM; }); });
+        });
+      });
+    };
+    me.build();
+    new IntersectionObserver(function(es){ me.on=es[0].isIntersecting; }).observe(host);
+  }
+  $$('[data-run]').forEach(function(h){ runners.push(new Runner(h)); });
+  setInterval(function(){ if(d.hidden) return; runners.forEach(function(r){ r.wave(); }); },5200);
+
+  /* ---- words that keep walking; they pick up speed from the scroll ---- */
+  var track=$('.mq-track'), set=$('.mq-set'), setW=0, mx=0, vel=0, lastY=scrollY;
+  function mqBuild(){
+    setW=set.getBoundingClientRect().width; if(!setW) return;
+    var need=Math.ceil((innerWidth*2)/setW)+1;
+    while(track.children.length<need) track.appendChild(set.cloneNode(true));
+  }
+  mqBuild();
+  G.ticker.add(function(time,delta){
+    var dt=Math.min(50,delta||16), y=scrollY, dy=y-lastY; lastY=y;
+    vel+=(clamp(Math.abs(dy),0,80)*.9-vel)*.08;
+    if(setW){ mx-=(.05+vel*.014)*dt; if(mx<-setW) mx+=setW; track.style.transform='translate3d('+mx.toFixed(1)+'px,0,0)'; }
+    for(var i=0;i<runners.length;i++) runners[i].tick(dt);
+  });
+
+  /* ---- photos: covered by squares that open like doors; the picture drifts inside its frame ---- */
+  $$('.ph[data-tiles]').forEach(function(ph){
+    var img=$('img',ph), cols=innerWidth<=620?6:8, w=ph.clientWidth, h=ph.clientHeight; if(!w||!h) return;
+    var s=w/cols, rows=Math.ceil(h/s-.02), host=el('div','ph-t'), tiles=[];
+    for(var r=0;r<rows;r++) for(var c=0;c<cols;c++){ var t=el('i'); t._d=c+r; t.style.cssText='left:'+(c*100/cols).toFixed(3)+'%;top:'+(r*s/h*100).toFixed(3)+'%;width:'+(100/cols+.25).toFixed(3)+'%;height:'+(s/h*100+.35).toFixed(3)+'%'; host.appendChild(t); tiles.push(t); }
+    ph.insertBefore(host,img.nextSibling);
+    G.set(tiles,{transformPerspective:800,transformOrigin:'0% 50%'});
+    watch(ph,function(){
+      G.to(tiles,{rotationY:-90,duration:.62,ease:'power2.in',delay:function(i,t){ return .1+t._d*.05; }});
+      G.fromTo(img,{scale:1.36},{scale:1.14,duration:2,ease:'expo.out'});
+      setTimeout(function(){ host.remove(); },2600);
+    },.3);
+    G.fromTo(img,{yPercent:-5},{yPercent:5,ease:'none',scrollTrigger:{trigger:ph,start:'top bottom',end:'bottom top',scrub:true}});
+  });
+
+  /* ---- every night: eight tiles turn over one after another ---- */
+  var nts=$$('.nt');
+  G.set(nts,{transformPerspective:900,transformOrigin:'50% 0%',rotationX:-90});
+  watch($('.nightly'),function(){ G.to(nts,{rotationX:0,duration:.95,ease:'expo.out',stagger:.07,clearProps:'transform'}); },.22);
+
+  /* ---- L'Après: six discs drop into their squares ---- */
+  var discs=$$('.disc');
+  G.set(discs,{yPercent:-135});
+  watch($('.discs'),function(){ G.to(discs,{yPercent:0,duration:1.15,ease:'bounce.out',stagger:.1,clearProps:'transform'}); $$('.disc b').forEach(function(b,i){ roll(b,.9,i*.1); }); },.6);
+  discs.forEach(function(x){ x.parentNode.addEventListener('pointerenter',function(e){ if(e.pointerType!=='mouse'||G.isTweening(x)) return; G.fromTo(x,{yPercent:0},{yPercent:-22,duration:.18,ease:'power2.out',yoyo:true,repeat:1}); }); });
+
+  /* ---- the little board in the season and the strip above the footer keep turning ---- */
+  var SIGNS=['#s-moon','#s-star','#s-tree','#s-cane'];
+  function turner(host,cells,every,pal){
+    var on=false, step=0;
+    new IntersectionObserver(function(es){ on=es[0].isIntersecting; }).observe(host);
+    setInterval(function(){
+      if(!on||d.hidden) return; step++;
+      var c=cells[Math.floor(Math.random()*cells.length)]; c._p=((c._p||0)+1)%pal.length;
+      flip(c,function(){ c.style.background=pal[c._p][0]; c.style.color=pal[c._p][1]; var u=$('use',c); if(u) u.setAttribute('href',SIGNS[(step+c._p)%4]); },.5);
+    },every);
+  }
+  var board=$('.board'); if(board) turner(board,$$('i',board),620,[[BURG,GOLD],[GOLD,DEEP],[CREAM,BURG],[GREEN,GOLD]]);
+  /* the ring around the RASA tile: a run of gold squares chases round it like marquee lights */
+  var chase=$('.chase');
+  if(chase){
+    var ring=$$('i',chase), cOn=false, ck=0;
+    new IntersectionObserver(function(es){ cOn=es[0].isIntersecting; }).observe(chase);
+    setInterval(function(){
+      if(!cOn||d.hidden) return; ck=(ck+1)%ring.length;
+      var lit=ring[ck], off=ring[(ck-3+ring.length)%ring.length];
+      flip(lit,function(){ lit.style.background=GOLD; },.32);
+      flip(off,function(){ off.style.background=''; },.32);
+    },170);
+  }
+  var strip=$('.strip');
+  if(strip){
+    var cells=$$('span',strip), sOn=false;
+    new IntersectionObserver(function(es){ sOn=es[0].isIntersecting; }).observe(strip);
+    setInterval(function(){
+      if(!sOn||d.hidden) return;
+      cells.forEach(function(c,i){ G.delayedCall(i*.07,function(){ c._p=(c._p||0)+1; flip(c,function(){ var u=$('use',c); if(u) u.setAttribute('href',SIGNS[(i+c._p)%4]); if(c._p%2){ c.style.background=i%2?GOLD:BURG; c.style.color=i%2?DEEP:CREAM; } else { c.style.background=''; c.style.color=''; } },.5); }); });
+    },3800);
+  }
+
+  /* ---- snow over the hero, only while it is on screen ---- */
+  var cv=$('.snow');
+  if(cv&&cv.getContext){
+    var cx=cv.getContext('2d'), flakes=[], SW=0, SH=0, run=false, dpr=Math.min(2,devicePixelRatio||1), pt=0;
+    function size(){ var r=heroIn.getBoundingClientRect(); SW=r.width; SH=r.height; cv.width=SW*dpr; cv.height=SH*dpr; cx.setTransform(dpr,0,0,dpr,0,0);
+      var n=Math.round(clamp(SW/13,40,130)); flakes=[]; for(var i=0;i<n;i++) flakes.push({x:Math.random()*SW,y:Math.random()*SH,r:.7+Math.random()*2.3,v:.018+Math.random()*.045,w:Math.random()*6.28,a:.45+Math.random()*.5}); }
+    function snow(t){
+      if(!run) return; var dt=Math.min(50,t-pt||16); pt=t; cx.clearRect(0,0,SW,SH);
+      for(var i=0;i<flakes.length;i++){ var f=flakes[i]; f.y+=f.v*dt*(.6+f.r*.35); f.w+=dt*.0012; f.x+=Math.sin(f.w)*.25;
+        if(f.y>SH+4){ f.y=-4; f.x=Math.random()*SW; }
+        cx.globalAlpha=f.a; cx.beginPath(); cx.arc(f.x,f.y,f.r,0,6.283); cx.fillStyle='#fff'; cx.fill(); }
+      requestAnimationFrame(snow);
+    }
+    size();
+    new IntersectionObserver(function(es){ var on=es[0].isIntersecting; if(on&&!run){ run=true; pt=0; requestAnimationFrame(snow); } else if(!on){ run=false; } }).observe(heroIn);
+  }
+
+  /* ---- magnetic buttons on desktop: they lean a few pixels toward the pointer and spring back ---- */
+  if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+    $$('.btn,.hdr-btn,.disc').forEach(function(b){
+      var mx=G.quickTo(b,'x',{duration:.45,ease:'power3.out'}), my=G.quickTo(b,'y',{duration:.45,ease:'power3.out'});
+      b.addEventListener('pointermove',function(e){ var r=b.getBoundingClientRect(); mx(clamp((e.clientX-r.left-r.width/2)*.22,-9,9)); my(clamp((e.clientY-r.top-r.height/2)*.3,-6,6)); });
+      b.addEventListener('pointerleave',function(){ G.to(b,{x:0,y:0,duration:.8,ease:'elastic.out(1,.45)',overwrite:true}); });
+    });
+  }
+
+  /* ---- scroll progress: twelve squares light up, one per twelfth of the page ---- */
+  var pmI=$$('.pm i'), pmN=-1;
+  function pm(){
+    var max=d.documentElement.scrollHeight-innerHeight, n=max>0?Math.round(clamp(scrollY/max,0,1)*12):0;
+    if(n===pmN) return; pmN=n; pmI.forEach(function(x,i){ x.classList.toggle('on',i<n); });
+  }
+  addEventListener('scroll',pm,{passive:true}); pm();
+
+  /* ---- sizes change ---- */
+  var rw=innerWidth, rt=0;
+  addEventListener('resize',function(){ clearTimeout(rt); rt=setTimeout(function(){
+    if(cv&&cv.getContext) size();
+    if(innerWidth===rw) return; rw=innerWidth;
+    heroGrid(); buildEdges(); mqBuild(); runners.forEach(function(r){ r.build(); }); ST.refresh(); pass();
+  },220); });
+  if(d.fonts&&d.fonts.ready) d.fonts.ready.then(function(){ mqBuild(); ST.refresh(); });
+  addEventListener('load',function(){ ST.refresh(); lazyAll(); });
+
+  startWatching();
+  arrive();
+
+  /* do not leave pictures to lazy loading alone: fetch the rest in small batches after load */
+  function lazyAll(){
+    function go(){ var lazy=$$('img[loading="lazy"]'), i=0; (function next(){ lazy.slice(i,i+3).forEach(function(im){ im.loading='eager'; }); i+=3; if(i<lazy.length) setTimeout(next,350); })(); }
+    if(d.readyState==='complete') go(); else addEventListener('load',go);
+  }
+})();
+</script>
+</body>
+</html>
