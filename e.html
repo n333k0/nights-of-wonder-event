@@ -16,20 +16,28 @@
 <!-- Preview link: kept out of search engines until RASA approves. Delete this line at launch. -->
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231e5d4c'/%3E%3Cpath fill='%23dcbb6c' d='M16 4c.9 7 4.9 11.1 12 12-7.1.9-11.1 4.9-12 12-.9-7.1-4.9-11.1-12-12 7.1-.9 11.1-4.9 12-12z'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,600;125,800&family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Fraunces:opsz,wght@9..144,700;9..144,900&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="assets/wordmark-gold.webp">
-<link rel="preload" as="image" href="assets/photo-plaza.webp">
+<link rel="preload" as="image" href="assets/fast/plaza-1600.webp" imagesrcset="assets/fast/plaza-960.webp 960w, assets/fast/plaza-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="assets/fast/wordmark-640.webp" imagesrcset="assets/fast/wordmark-640.webp 640w, assets/fast/wordmark-1100.webp 1100w" imagesizes="(max-width:620px) 76vw, 33rem">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/archivo-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/cormorant-garamond-italic.woff2" crossorigin>
 <script>
 /* js: scripting is on. still: ?still, everything in its final state. reduced: the visitor asked for less motion.
    anim: the moving version. loading: the wall of squares is still closed. */
 (function(){var h=document.documentElement,c=h.classList;c.add('js');
 var s=/[?&]still\b/.test(location.search),r=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
-if(s)c.add('still');if(r)c.add('reduced');if(!s&&!r)c.add('anim','loading');
-setTimeout(function(){if(!window.__now)c.remove('anim','loading');},5000);})();
+if(s)c.add('still');if(r)c.add('reduced');if(!s&&!r)c.add('anim');
+setTimeout(function(){if(!window.__now)c.remove('anim');},4000);})();
 </script>
 <style>
+/* fonts served from the site (latin only), so nothing waits on another server */
+@font-face {font-family: 'Archivo';font-style: normal;font-weight: 600;font-stretch: 125%;font-display: swap;src: url(assets/fonts/archivo-normal.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Archivo';font-style: normal;font-weight: 800;font-stretch: 125%;font-display: swap;src: url(assets/fonts/archivo-normal.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Cormorant Garamond';font-style: italic;font-weight: 400;font-display: swap;src: url(assets/fonts/cormorant-garamond-italic.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Cormorant Garamond';font-style: italic;font-weight: 500;font-display: swap;src: url(assets/fonts/cormorant-garamond-italic.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Cormorant Garamond';font-style: normal;font-weight: 500;font-display: swap;src: url(assets/fonts/cormorant-garamond-normal.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Fraunces';font-style: normal;font-weight: 700;font-display: swap;src: url(assets/fonts/fraunces-normal.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+@font-face {font-family: 'Fraunces';font-style: normal;font-weight: 900;font-display: swap;src: url(assets/fonts/fraunces-normal.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
+
 :root{
   --green:#1e5d4c; --deep:#142826; --burg:#6e1324; --cream:#f6eedd; --paper:#fbf5e6;
   --gold:#dcbb6c; --gold-lo:#b6913f; --mint:#c4e6d5; --ink:#17332d;
@@ -544,6 +552,34 @@ html:not(.js) .tools{display:none}
 @media (max-width:620px){.wordmark{width:min(76vw,34svh)}}
 /* live programme: longer titles fit the phone doors */
 @media (max-width:620px){.wall[data-view="doors"] .room h3{font-size:.96rem}}
+
+/* ---------- v012 fast ---------- */
+/* the page is there at once: no wall, nothing hidden while scripts load; the hero rises in with CSS alone */
+.veil,.ld,.pm{display:none!important}
+.js.anim:not(.ready) .hdr,.js.anim:not(.ready) .hin,.js.anim:not(.ready) .hero-run{visibility:visible}
+.js.anim .hin{animation:hinUp .85s var(--ease) both;animation-delay:calc(var(--hi,0)*70ms + 40ms)}
+.hero-copy>.hin:nth-child(2){--hi:1}.hero-copy>.hin:nth-child(3){--hi:2}.hero-copy>.hin:nth-child(4){--hi:3}.hero-copy>.hin:nth-child(5){--hi:4}.hero-copy>.hin:nth-child(6){--hi:5}
+@keyframes hinUp{from{opacity:0;translate:0 1.1rem}}
+.js.anim .hero-run{animation:runUp .9s var(--ease) .3s both}
+@keyframes runUp{from{translate:0 100%}}
+
+/* the hero photo changes: four photos from the live site crossfade and drift */
+.hb{position:absolute;inset:0}
+.hb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 56%;transform:scale(1.06)}
+.hb2,.hb3,.hb4{display:none}
+.js.anim .hb2,.js.anim .hb3,.js.anim .hb4{display:block}
+.js.anim .hb{opacity:0;animation:eslide 28s linear infinite backwards;animation-delay:calc(var(--n)*7s - 1.4s)}
+.hb1{--n:0}.hb2{--n:1}.hb3{--n:2}.hb4{--n:3}
+@keyframes eslide{0%{opacity:0;scale:1.12}5%{opacity:1}25%{opacity:1}30%{opacity:0;scale:1}100%{opacity:0;scale:1}}
+
+/* scroll progress: a ring fills round the menu circle (d.html's), gold on dark ground, burgundy on light */
+.ring{position:absolute;left:-6px;top:-6px;width:calc(100% + 12px);height:calc(100% + 12px);max-width:none;rotate:-90deg;pointer-events:none;overflow:visible}
+.ring circle{fill:none;stroke-width:1.6;stroke-linecap:round}
+.ring .r0{stroke:rgba(246,238,221,.22)}
+.ring .r1{stroke:var(--gold);stroke-dasharray:100;stroke-dashoffset:calc(100 - var(--sp,0)*100)}
+.hdr.on-light .ring .r0{stroke:rgba(23,51,45,.18)}
+.hdr.on-light .ring .r1{stroke:var(--burg)}
+.menu-open .ring{display:none}
 </style>
 </head>
 <body>
@@ -558,26 +594,16 @@ html:not(.js) .tools{display:none}
   <symbol id="a-right" viewBox="0 0 12 12"><path d="M1.500 6h9M7 2.500 10.500 6 7 9.500"/></symbol>
 </svg>
 
-<!-- the wall of squares: closed while the page loads, twelve small squares light up, then every square opens like a door -->
 <div class="veil" aria-hidden="true"></div>
-<div class="ld" aria-hidden="true">
-  <div class="ld-in">
-    <div class="ld-mark"><img src="assets/wordmark-gold-sm.webp" width="480" height="234" alt=""></div>
-    <div class="ld-sq"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-    <div class="ld-lab"><p class="label">Twelve nights · December 10–27</p></div>
-  </div>
-</div>
 
-<!-- how far down the page: twelve squares, one per night, turn gold -->
-<div class="pm" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 
 <header class="hdr">
-  <a class="hdr-logo" href="#top" aria-label="Nights of Wonder, back to the top"><img src="assets/wordmark-gold-sm.webp" width="480" height="234" alt="Nights of Wonder"></a>
+  <a class="hdr-logo" href="#top" aria-label="Nights of Wonder, back to the top"><img src="assets/fast/wordmark-320.webp" srcset="assets/fast/wordmark-320.webp 320w, assets/fast/wordmark-640.webp 640w" sizes="(max-width:620px) 6rem, 15rem" width="480" height="234" alt="Nights of Wonder"></a>
   <nav class="hdr-nav" aria-label="Sections">
     <a href="#program" style="--i:0">Programming</a><a href="#season" style="--i:1">The season</a><a href="#lapres" style="--i:2">L’Après</a><a href="#participate" style="--i:3">Vendors &amp; brands</a><a href="#press" style="--i:4">Press</a><a href="#visit" style="--i:5">Visit</a>
   </nav>
   <a class="btn gold hdr-cta" href="https://nightsofwonder.rasa.fyi/pyramid-of-lights/nowweb" target="_blank" rel="noopener"><span>RSVP<span class="xl"> to attend</span></span> <svg class="ar up" aria-hidden="true"><use href="#a-up"/></svg></a>
-  <button class="hdr-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span class="burger"><i></i><i></i></span></button>
+  <button class="hdr-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><svg class="ring" viewBox="0 0 50 50" aria-hidden="true"><circle class="r0" cx="25" cy="25" r="24"/><circle class="r1" cx="25" cy="25" r="24" pathLength="100"/></svg><span class="burger"><i></i><i></i></span></button>
 </header>
 
 <div class="menu" id="menu" inert data-lenis-prevent>
@@ -600,14 +626,19 @@ html:not(.js) .tools{display:none}
 <!-- hero: the plaza behind a green wash, the wordmark on it, snow, and two rows of gingham running along the foot -->
 <div class="hero" id="top">
   <div class="hero-in">
-    <div class="hero-bg"><img src="assets/photo-plaza.webp" width="1536" height="1024" alt="A holiday market between the redwoods at the foot of the Transamerica Pyramid, with a lit fountain and people walking between the chalets" fetchpriority="high"></div>
+    <div class="hero-bg">
+      <div class="hb hb1"><img src="assets/fast/plaza-1600.webp" srcset="assets/fast/plaza-960.webp 960w, assets/fast/plaza-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt="A holiday market between the redwoods at the foot of the Transamerica Pyramid, with a lit fountain and people walking between the chalets" fetchpriority="high"></div>
+      <div class="hb hb2"><img data-srcset="assets/fast/fountain-960.webp 960w, assets/fast/fountain-1600.webp 1600w" sizes="100vw" width="1600" height="1226" alt=""></div>
+      <div class="hb hb3"><img data-srcset="assets/fast/stage-960.webp 960w, assets/fast/stage-1600.webp 1600w" sizes="100vw" width="1600" height="1200" alt=""></div>
+      <div class="hb hb4"><img data-srcset="assets/fast/chalets-960.webp 960w, assets/fast/chalets-1600.webp 1600w" sizes="100vw" width="1600" height="1067" alt=""></div>
+    </div>
     <div class="hero-tint"></div>
     <div class="hero-wash"></div>
     <div class="hgrid" aria-hidden="true"></div>
     <canvas class="snow" aria-hidden="true"></canvas>
     <div class="hero-copy">
       <p class="label hin">San Francisco · December 10–27, 2026</p>
-      <h1 class="hin"><img class="wordmark" src="assets/wordmark-gold.webp" width="1216" height="593" alt="Nights of Wonder"></h1>
+      <h1 class="hin"><img class="wordmark" src="assets/fast/wordmark-640.webp" srcset="assets/fast/wordmark-640.webp 640w, assets/fast/wordmark-1100.webp 1100w" sizes="(max-width:620px) 76vw, 33rem" width="1216" height="593" alt="Nights of Wonder" fetchpriority="high"></h1>
       <p class="pol hin"><span>Pyramid of Light</span></p>
       <p class="tag hin">San Francisco’s new holiday tradition, right under the Pyramid.</p>
       <div class="hero-cta hin">
@@ -651,12 +682,12 @@ html:not(.js) .tools{display:none}
   </div>
   <div class="pillars">
     <article class="pillar">
-      <div class="ph" data-tiles data-par><img src="assets/photo-fountain.webp" width="1433" height="1098" alt="An illuminated Transamerica Pyramid above a festive fountain and holiday market" loading="lazy" decoding="async">
+      <div class="ph" data-tiles data-par><img src="assets/fast/fountain-960.webp" srcset="assets/fast/fountain-960.webp 960w, assets/fast/fountain-1600.webp 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1433" height="1098" alt="An illuminated Transamerica Pyramid above a festive fountain and holiday market" loading="lazy" decoding="async">
         <div class="ph-cap"><p class="label rv">01 / The market</p><h3 class="rv" style="--i:1">Little gifts. Big holiday spirit.</h3></div></div>
       <p class="rv">Holiday shopping, warm treats, Santa and festive moments.</p>
     </article>
     <article class="pillar">
-      <div class="ph" data-tiles data-par><img src="assets/photo-stage.webp" width="1448" height="1086" alt="A holiday performance stage beneath the redwoods" loading="lazy" decoding="async">
+      <div class="ph" data-tiles data-par><img src="assets/fast/stage-960.webp" srcset="assets/fast/stage-960.webp 960w, assets/fast/stage-1600.webp 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1448" height="1086" alt="A holiday performance stage beneath the redwoods" loading="lazy" decoding="async">
         <div class="ph-cap"><p class="label rv">02 / The evenings</p><h3 class="rv" style="--i:1">Something to gather around.</h3></div></div>
       <p class="rv">Tree lighting, live music, movie nights and the First Snow in San Francisco.</p>
     </article>
@@ -739,7 +770,7 @@ html:not(.js) .tools{display:none}
     <a class="btn rv" style="--i:1" href="https://www.nightsofwonder.com/participate" target="_blank" rel="noopener">Register your interest <svg class="ar up" aria-hidden="true"><use href="#a-up"/></svg></a>
   </div>
   <div class="v-side">
-    <div class="ph" data-tiles data-par><img src="assets/photo-chalets.webp" width="1536" height="1024" alt="Festive wooden market chalets beneath illuminated redwoods, seen from above" loading="lazy" decoding="async"></div>
+    <div class="ph" data-tiles data-par><img src="assets/fast/chalets-960.webp" srcset="assets/fast/chalets-960.webp 960w, assets/fast/chalets-1600.webp 1600w" sizes="(max-width:760px) 100vw, 50vw" width="1536" height="1024" alt="Festive wooden market chalets beneath illuminated redwoods, seen from above" loading="lazy" decoding="async"></div>
     <div class="roles">
       <a class="role rv" href="https://www.nightsofwonder.com/participate" target="_blank" rel="noopener"><h3>Market vendor <svg class="ar" aria-hidden="true"><use href="#a-up"/></svg></h3><p>Get your own chalet and share your products.</p></a>
       <a class="role rv" style="--i:1" href="https://www.nightsofwonder.com/participate" target="_blank" rel="noopener"><h3>Brand partner <svg class="ar" aria-hidden="true"><use href="#a-up"/></svg></h3><p>Tell us about the brand experience you have in mind.</p></a>
@@ -817,7 +848,7 @@ html:not(.js) .tools{display:none}
 
 <footer class="foot">
   <div class="foot-brand">
-    <img src="assets/wordmark-gold-sm.webp" width="480" height="234" alt="Nights of Wonder" loading="lazy" decoding="async">
+    <img src="assets/fast/wordmark-320.webp" srcset="assets/fast/wordmark-320.webp 320w, assets/fast/wordmark-640.webp 640w" sizes="(max-width:620px) 6rem, 15rem" width="480" height="234" alt="Nights of Wonder" loading="lazy" decoding="async">
     <p class="label">Pyramid of Light</p>
     <p>Transamerica Pyramid Center Redwood Park<br>San Francisco · December 10–27, 2026</p>
   </div>
@@ -835,18 +866,18 @@ html:not(.js) .tools{display:none}
   <div class="run foot-run gingham" data-run aria-hidden="true"></div>
 </footer>
 
-<script src="assets/vendor/gsap.min.js"></script>
-<script src="assets/vendor/ScrollTrigger.min.js"></script>
-<script src="assets/vendor/CustomEase.min.js"></script>
-<script src="assets/vendor/lenis.min.js"></script>
+<script defer src="assets/vendor/gsap.min.js"></script>
+<script defer src="assets/vendor/ScrollTrigger.min.js"></script>
+<script defer src="assets/vendor/CustomEase.min.js"></script>
+<script defer src="assets/vendor/lenis.min.js"></script>
 <script>
-(function(){
+addEventListener('DOMContentLoaded',function(){
   var d=document, root=d.documentElement, rc=root.classList, G=window.gsap, ST=window.ScrollTrigger;
   var still=rc.contains('still'), reduced=rc.contains('reduced');
   window.__now=1;
   /* screenshot mode: every picture loads and decodes now */
   if(still) [].slice.call(d.querySelectorAll('img[loading="lazy"]')).forEach(function(im){ im.loading='eager'; im.decoding='sync'; });
-  if(!G||!ST) rc.remove('anim','loading');
+  if(!G||!ST) rc.remove('anim');
   var motion=rc.contains('anim');            /* the moving version; false for ?still, reduced motion, or a missing library */
   if(motion){
     G.registerPlugin(ST);
@@ -1094,7 +1125,7 @@ html:not(.js) .tools{display:none}
   function gingham(t){ return (t._r+t._c)%2?BURG:CREAM; }
 
   /* arriving: the wordmark, twelve squares lighting up, then the wall turns gingham and every square opens like a door */
-  var hero=$('.hero'), heroIn=$('.hero-in'), heroImg=$('.hero-bg img'), copy=$('.hero-copy'), hins=$$('.hin'), heroRun=$('.hero-run');
+  var hero=$('.hero'), heroIn=$('.hero-in'), heroImg=$('.hero-bg'), copy=$('.hero-copy'), hins=$$('.hin'), heroRun=$('.hero-run');
   function arrive(){
     veilBuild();
     vT.forEach(function(t){ t.style.background=(t._r+t._c)%2?GREEN:'#1a5245'; });
@@ -1142,14 +1173,9 @@ html:not(.js) .tools{display:none}
   }
   /* jumping to a section: the wall shuts, the page moves behind it, the wall opens */
   function jump(y,then){
-    if(vBusy) return; vBusy=true; veilBuild();
-    vT.forEach(function(t){ t.style.background=gingham(t); });
-    G.set(vT,{transformOrigin:'100% 50%',rotationY:90,rotationX:0});
-    var tl=G.timeline({onComplete:function(){ vBusy=false; }}), step=.024, last=(vC-1+vR-1)*step;
-    vT.forEach(function(t){ tl.to(t,{rotationY:0,duration:.34,ease:'power3.out'},(t._c+(vR-1-t._r))*step); });
-    tl.add(function(){ if(then) then(); goTo(y); ST.update(); pass(); sweep(); G.set(vT,{transformOrigin:'0% 50%'}); },last+.4);
-    vT.forEach(function(t){ tl.to(t,{rotationY:-90,duration:.4,ease:'power2.in'},last+.5+(t._c+(vR-1-t._r))*step); });
-    setTimeout(function(){ if(tl.progress()<1) tl.progress(1); },(tl.duration()+1.2)*1000);   /* never leave the wall shut */
+    if(then) then();
+    if(lenis) lenis.scrollTo(y,{duration:1.1,force:true}); else scrollTo({top:y,behavior:reduced?'auto':'smooth'});
+    setTimeout(function(){ ST.update(); pass(); sweep(); },1250);
   }
   d.addEventListener('click',function(e){
     var a=e.target.closest&&e.target.closest('a[href^="#"]'); if(!a) return;
@@ -1337,11 +1363,11 @@ html:not(.js) .tools{display:none}
     });
   }
 
-  /* ---- scroll progress: twelve squares light up, one per twelfth of the page ---- */
-  var pmI=$$('.pm i'), pmN=-1;
+  /* ---- scroll progress: the ring round the menu circle fills as you read down ---- */
+  var spL=-1;
   function pm(){
-    var max=d.documentElement.scrollHeight-innerHeight, n=max>0?Math.round(clamp(scrollY/max,0,1)*12):0;
-    if(n===pmN) return; pmN=n; pmI.forEach(function(x,i){ x.classList.toggle('on',i<n); });
+    var max=d.documentElement.scrollHeight-innerHeight, p=max>0?clamp(scrollY/max,0,1):0;
+    if(Math.abs(p-spL)<.002) return; spL=p; btn.style.setProperty('--sp',p.toFixed(4));
   }
   addEventListener('scroll',pm,{passive:true}); pm();
 
@@ -1356,14 +1382,18 @@ html:not(.js) .tools{display:none}
   addEventListener('load',function(){ ST.refresh(); lazyAll(); });
 
   startWatching();
-  arrive();
+  /* ready at once: no wall of squares, the hero rises in with CSS */
+  rc.add('ready'); if(lenis) lenis.start(); pass(); sweep();
+  /* the other three hero photos load once the page has, well before their turn at 7 s */
+  function heroSlides(){ $$('.hb img[data-srcset]').forEach(function(im){ im.srcset=im.dataset.srcset; im.removeAttribute('data-srcset'); }); }
+  if(d.readyState==='complete') heroSlides(); else addEventListener('load',heroSlides);
 
   /* do not leave pictures to lazy loading alone: fetch the rest in small batches after load */
   function lazyAll(){
     function go(){ var lazy=$$('img[loading="lazy"]'), i=0; (function next(){ lazy.slice(i,i+3).forEach(function(im){ im.loading='eager'; }); i+=3; if(i<lazy.length) setTimeout(next,350); })(); }
     if(d.readyState==='complete') go(); else addEventListener('load',go);
   }
-})();
+});
 </script>
 </body>
 </html>
