@@ -580,6 +580,10 @@ html:not(.js) .tools{display:none}
 .hdr.on-light .ring .r0{stroke:rgba(23,51,45,.18)}
 .hdr.on-light .ring .r1{stroke:var(--burg)}
 .menu-open .ring{display:none}
+
+/* ---------- v013 ---------- */
+.hdr.compact .hdr-cta,.menu-open .hdr-cta{translate:calc(-1*max(3.05rem,44px) - .5rem - 8px) 0}
+@media (max-width:620px){.hdr-cta{translate:calc(-1*max(3.05rem,44px) - .5rem - 8px) 0}}
 </style>
 </head>
 <body>
@@ -814,7 +818,7 @@ html:not(.js) .tools{display:none}
   </div>
   <div class="about-body">
     <div class="chase rv"><i style="grid-area:1/1"></i><i style="grid-area:1/2"></i><i style="grid-area:1/3"></i><i style="grid-area:1/4"></i><i style="grid-area:1/5"></i><i style="grid-area:2/5"></i><i style="grid-area:3/5"></i><i style="grid-area:4/5"></i><i style="grid-area:5/5"></i><i style="grid-area:5/4"></i><i style="grid-area:5/3"></i><i style="grid-area:5/2"></i><i style="grid-area:5/1"></i><i style="grid-area:4/1"></i><i style="grid-area:3/1"></i><i style="grid-area:2/1"></i><div class="about-logo"><img src="assets/logo-rasa.png" width="876" height="533" alt="RASA" loading="lazy" decoding="async"></div></div>
-    <p class="lede rv" style="--i:1">RASA designs live brand experiences, from targeted activations to full productions, powered by our own creative playbook, production expertise, and VC-backed technology. Our mission: create moments people remember, and stay accountable for strategy, venues, execution, and ROI.</p>
+    <p class="lede rv" style="--i:1">RASA World is the experiential technology platform built to launch and scale live events. RASA creates original live entertainment and premium brand experiences to bring people together in the real world. From the Santa Monica Pier and Six Flags Magic Mountain to the Transamerica Pyramid Center, we unlock the potential of exclusive spaces, turning them into cultural destinations. All powered by our own <span style="white-space:nowrap">in-house</span> software.</p>
     <a class="btn gold rv" style="--i:2" href="https://rasaworld.com/" target="_blank" rel="noopener">Discover RASA <svg class="ar up" aria-hidden="true"><use href="#a-up"/></svg></a>
   </div>
 </section>
@@ -1300,8 +1304,18 @@ addEventListener('DOMContentLoaded',function(){
   /* ---- L'Après: six discs drop into their squares ---- */
   var discs=$$('.disc');
   G.set(discs,{yPercent:-135});
-  watch($('.discs'),function(){ G.to(discs,{yPercent:0,duration:1.15,ease:'bounce.out',stagger:.1,clearProps:'transform'}); $$('.disc b').forEach(function(b,i){ roll(b,.9,i*.1); }); },.6);
-  discs.forEach(function(x){ x.parentNode.addEventListener('pointerenter',function(e){ if(e.pointerType!=='mouse'||G.isTweening(x)) return; G.fromTo(x,{yPercent:0},{yPercent:-22,duration:.18,ease:'power2.out',yoyo:true,repeat:1}); }); });
+  watch($('.discs'),function(){
+    discs.forEach(function(x,i){ x._dropping=true; G.to(x,{yPercent:0,duration:1.15,ease:'bounce.out',delay:i*.1,overwrite:true,onComplete:function(){ x._dropping=false; }}); });
+    $$('.disc b').forEach(function(b,i){ roll(b,.9,i*.1); });
+    /* whatever happens on the way down, every disc is home within two seconds */
+    G.delayedCall(2.1,function(){ discs.forEach(function(x){ x._dropping=false; if(G.getProperty(x,'yPercent')!==0&&!G.isTweening(x)) land(x,.4); }); });
+  },.6);
+  /* a pointer over a square makes its disc hop; the landing is its own tween, so a fast pass can never leave a disc in the air */
+  function land(x,dur){ G.to(x,{yPercent:0,duration:dur||.55,ease:'bounce.out',overwrite:true}); }
+  discs.forEach(function(x){
+    x.parentNode.addEventListener('pointerenter',function(e){ if(e.pointerType!=='mouse'||x._dropping) return; G.to(x,{yPercent:-22,duration:.16,ease:'power2.out',overwrite:true,onComplete:function(){ land(x); }}); });
+    x.parentNode.addEventListener('pointerleave',function(){ if(!x._dropping) G.delayedCall(.18,function(){ if(!G.isTweening(x)&&G.getProperty(x,'yPercent')!==0) land(x,.4); }); });
+  });
 
   /* ---- the little board in the season and the strip above the footer keep turning ---- */
   var SIGNS=['#s-moon','#s-star','#s-tree','#s-cane'];
@@ -1356,7 +1370,7 @@ addEventListener('DOMContentLoaded',function(){
 
   /* ---- magnetic buttons on desktop: they lean a few pixels toward the pointer and spring back ---- */
   if(matchMedia('(hover:hover) and (pointer:fine)').matches){
-    $$('.btn,.hdr-btn,.disc').forEach(function(b){
+    $$('.btn:not(.hdr-cta)').forEach(function(b){
       var mx=G.quickTo(b,'x',{duration:.45,ease:'power3.out'}), my=G.quickTo(b,'y',{duration:.45,ease:'power3.out'});
       b.addEventListener('pointermove',function(e){ var r=b.getBoundingClientRect(); mx(clamp((e.clientX-r.left-r.width/2)*.22,-9,9)); my(clamp((e.clientY-r.top-r.height/2)*.3,-6,6)); });
       b.addEventListener('pointerleave',function(){ G.to(b,{x:0,y:0,duration:.8,ease:'elastic.out(1,.45)',overwrite:true}); });
