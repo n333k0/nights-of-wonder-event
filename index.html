@@ -594,6 +594,16 @@ html:not(.js) .tools{display:none}
   /* and on the way down the circle waits until the pill has moved aside */
   .hdr.compact .hdr-btn,.menu-open .hdr-btn{transition-delay:.2s,.2s,0s}}
 </style>
+<style>
+/* ---------- v014 scroll cue ---------- */
+.cue{display:block;position:relative;width:2.75rem;height:clamp(2.4rem,6.5svh,3.8rem);margin-top:clamp(0rem,.6svh,.4rem)}
+.cue span{position:absolute;left:50%;top:0;bottom:0;width:1px;margin-left:-.5px;background:rgba(246,238,221,.34);overflow:hidden}
+.cue span::after{content:"";position:absolute;inset:0;background:var(--gold,#dcbb6c);transform:translateY(-100%);animation:cueRun 2.4s cubic-bezier(.65,0,.35,1) 1.4s infinite}
+@keyframes cueRun{0%{transform:translateY(-100%)}55%,100%{transform:translateY(100%)}}
+.cue:focus-visible{outline:1px solid var(--gold,#dcbb6c);outline-offset:.25rem}
+@media (prefers-reduced-motion:reduce){.cue span::after{animation:none;transform:translateY(-60%)}}
+.still .cue span::after{animation:none;transform:translateY(-60%)}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -661,6 +671,7 @@ html:not(.js) .tools{display:none}
         <a class="btn line" href="#participate">Become a partner <svg class="ar" aria-hidden="true"><use href="#a-right"/></svg></a>
       </div>
       <p class="free hin">Free admission</p>
+      <a class="cue hin" href="#main" aria-label="Scroll down"><span></span></a>
     </div>
     <div class="run hero-run gingham" data-run aria-hidden="true"></div>
   </div>
